@@ -1,35 +1,83 @@
-controller.up.onEvent(ControllerButtonEvent.Pressed, function () {
+controller.right.onEvent(ControllerButtonEvent.Pressed, function () {
     animation.runImageAnimation(
     nena,
-    assets.animation`nena-animation-up`,
-    500,
-    false
+    assets.animation`maduro-right0`,
+    200,
+    true
     )
 })
 controller.left.onEvent(ControllerButtonEvent.Pressed, function () {
     animation.runImageAnimation(
     nena,
-    assets.animation`nena-animation-left`,
-    500,
-    false
+    assets.animation`maduro-left`,
+    200,
+    true
     )
 })
-controller.right.onEvent(ControllerButtonEvent.Pressed, function () {
-    animation.runImageAnimation(
-    nena,
-    assets.animation`nena-animation-right`,
-    500,
-    false
-    )
+// Boton saltar + gravetat
+function on_a_pressed () {
+    if (nena.isHittingTile(CollisionDirection.Bottom)) {
+        nena.vy = -150
+    }
+}
+sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (sprite, otherSprite) {
+    game.over(false)
 })
-controller.down.onEvent(ControllerButtonEvent.Pressed, function () {
-    animation.runImageAnimation(
-    nena,
-    assets.animation`nena-animation-down`,
-    500,
-    false
-    )
-})
+let bot_mirando_derecha = false
+let velocidad3 = 0
+let distancia3 = 0
 let nena: Sprite = null
-nena = sprites.create(assets.image`nena-front`, SpriteKind.Player)
-controller.moveSprite(nena)
+let velocidad = 0
+let distancia = 0
+let distancia2 = 0
+let velocidad2 = 0
+tiles.setCurrentTilemap(tilemap`prova`)
+let bot = sprites.create(assets.image`soldado`, SpriteKind.Enemy)
+nena = sprites.create(assets.image`maduro`, SpriteKind.Player)
+tiles.placeOnTile(nena, tiles.getTileLocation(6, 14))
+tiles.placeOnTile(bot, tiles.getTileLocation(1, 10))
+nena.ay = 350
+controller.moveSprite(nena, 100, 0)
+nena.setStayInScreen(true)
+bot.ay = 350
+controller.A.onEvent(ControllerButtonEvent.Pressed, on_a_pressed)
+controller.up.onEvent(ControllerButtonEvent.Pressed, on_a_pressed)
+scene.cameraFollowSprite(nena)
+game.onUpdate(function () {
+    distancia3 = Math.abs(nena.x - bot.x)
+    if (distancia3 > 120) {
+        velocidad3 = 300
+    } else if (distancia3 > 60) {
+        velocidad3 = 170
+    } else {
+        velocidad3 = 95
+    }
+    if (nena.x < bot.x) {
+        bot.vx = 0 - velocidad3
+        if (bot_mirando_derecha == true) {
+            animation.runImageAnimation(
+            bot,
+            assets.animation`soldado-left`,
+            200,
+            true
+            )
+            bot_mirando_derecha = false
+        }
+    } else {
+        bot.vx = velocidad3
+        if (bot_mirando_derecha == false) {
+            animation.runImageAnimation(
+            bot,
+            assets.animation`soldado-right`,
+            200,
+            true
+            )
+            bot_mirando_derecha = true
+        }
+    }
+    if (bot.isHittingTile(CollisionDirection.Left) || bot.isHittingTile(CollisionDirection.Right)) {
+        if (bot.isHittingTile(CollisionDirection.Bottom)) {
+            bot.vy = -150
+        }
+    }
+})
