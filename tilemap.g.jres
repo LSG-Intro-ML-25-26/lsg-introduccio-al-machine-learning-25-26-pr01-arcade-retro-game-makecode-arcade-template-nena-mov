@@ -1,0 +1,31 @@
+{
+    "transparency16": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true
+    },
+    "mapa1": {
+        "id": "mapa1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMDAwMTAwMDAxMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTBhMGEwYTA2MDIwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDkwMjA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwOTAyMDQwMzAzMDMwMzAzMDMwMzAzMDMwMzAzMDQwNDA5MDIwNDAzMDQwMzA0MDMwMzA0MDQwNDA0MDMwMzA0MDkwMjA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDAzMDQwOTAyMDQwNDAzMDMwNDA0MDQwNDA0MDQwNDA0MDMwNDA5MDIwMzAzMDMwMzA0MDMwMzA0MDQwNDA0MDMwMzA0MDkwMjAzMDMwMzAzMDQwNDAzMDMwMzA0MDQwMzA0MDQwOTAyMDMwMzAzMDMwNDA0MDMwMzAzMDQwNDAzMDQwNDA5MDIwMzAzMDMwMzA0MDQwNDA0MDQwNDA0MDMwNDA0MDkwMjAzMDMwMzA0MDMwNDA0MDMwMzAzMDMwMzA0MDQwOTAyMDMwMzAzMDQwNDA0MDMwMzA0MDMwMzA0MDQwNDA5MDIwMzAzMDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDkwMjA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwOTA1MDgwODA4MDgwODA4MDgwODA4MDgwODA4MDgwODA3MjIyMjIyMjIyMjIyMjIyMjAyMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDIwMDIwMDAwMDAwMDAwMDAyMDAyMDAwMDAwMDAwMDAwMjAwMjAwMDAwMDAwMDAwMDIwMjIyMjIyMjIyMjIyMjIyMg==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.purpleOuterNorthWest",
+            "sprites.dungeon.purpleOuterWest0",
+            "sprites.castle.tileDarkGrass2",
+            "sprites.castle.tileDarkGrass3",
+            "sprites.dungeon.purpleOuterSouthEast",
+            "sprites.dungeon.purpleOuterNorthEast",
+            "sprites.dungeon.purpleOuterSouthWest",
+            "sprites.dungeon.purpleOuterSouth1",
+            "sprites.dungeon.purpleOuterEast0",
+            "sprites.dungeon.purpleOuterNorth1"
+        ],
+        "displayName": "mapa"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
