@@ -3,24 +3,1469 @@ namespace myImages {
 
     helpers._registerFactory("image", function(name: string) {
         switch(helpers.stringTrim(name)) {
+            case "image4":
+            case "fondo_1":return img`
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+f f f f f f f f f f f f f f f f 
+`;
+            case "image5":
+            case "fantasma_derecha":return img`
+........................
+........................
+........................
+........................
+..........ffff..........
+........ff1111ff........
+.......fb111111bf.......
+.......fd1111111f.......
+......fdd1111111df......
+......fddd111111df......
+......fdddddd111df......
+......fbddddbfd1df......
+......fcbbbdcfddbf......
+.......fcbb11111f.......
+........fffff1b1f.......
+........fb111cfbf.......
+........ffb1b1ff........
+......f.fffbfbf.........
+......ffffffff..........
+.......fffff............
+........................
+........................
+........................
+........................
+`;
+            case "0@BV[;Z|T`^X{$1,NHxZ":
+            case "fondo_menu2":return img`
+ffffffffccfcccffffffffffffffffffffffffffffffffffffffffffffffffffccfffffffffccccccccccccccccccccccccccccccccc8ccaaaaaaaaaaaaaaacccccccccccccccccfffcffffffffffff
+ffffffffcccccccfffffffffffffffffffffffffffffffffffffffffffffffffccfffffffffccccccccccccccccccccccccccccccc8ccaaaaaaaaaaaaaaaaaaaccccccccccccccccccccfffffffffff
+ffffffffccccccacfffffffffffffffffffffffffffffffffffffffffffffffffccffffffffcccccccccccccccccccccccccc88ccccaaaaaaaaaaaaaaaaaaaaaaccccccccccccccccccccccccffffff
+ffffffffccccccacfffffffffffffffffffffffffffffffffffffffffffffffffccffffffffcccccccccccccccccccccccc8c8c8ccaaaaaaaaaaaaaaaaaaaaaaaacccccccccccccccccccccccffffff
+fffffffffcccccaccfffffffffffffffffffffffffffffffffffffffffffffffccbcffffffcccccccccccccccccccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccccccccccccccccccccccfffff
+fffffffffcccccaccffffffffffffffffffffffffffffffffffffcccfffffffcccbbffffffcccccccccccccccccccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaccccccccccccccccccccccffff
+fffffffcccccccaaacfffffffffffffffffffffffffccccfffffccccccc8ffccccccccffffcccccccccccccccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaccccccccccccccccccccfffff
+fffffffcccffcaaaaacffffffffffffffffffffffffffcccccccccc88888ccccccccccfccccccccccbccccccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaccccccccccccccccffffff
+fffffffcccffccaaaaafffffffffffffffffffffffffffccccccccc88888ccccccccccfccccccccccbccccccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccccccccccccccffffff
+fcbeecccccccccaaaaacccccfffffcccfffffccccccccccccccccccac888cccccfccccccccccccbcbeeeebebcccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaacccccccccccfffffffff
+fcbeebbbbbbbbbbbbbbaaaaacccccaccccfffcccccccccccbbebbbaaaccccccccffcccccccccccbe42224e2aaaaaaaaaaaaaaaaaaaa333333333333baaaaaaaaaaa333aaaaaaacaaacccccccfffffff
+ffceee222222222222eeba3aaaaaaacccaaacccccccccccbe42ebaaacccccccccffccccccccccee22e2e2bbaaaaaaaaaaaaaaaaaaa3333333333bb333333aaaaaaaaaaaaaaaaaaaaaac8fffffffffff
+ffcccbeee222222eee22ebaaaaaaaabccaaaacccccccaaaab22ebaaccccccccccfcbcccccbbeee222eeabaaaaaaaaaaaaaaaaaaaaa333333333beb33333333aaaaaaaaaaaaaaaaabaaccffffffcffff
+fffcccbbb422244ebce22bcaaaaaaabaccccaccccccaaaaab22ebaacccccccccffcccccccce22b422eaabaaaaaaaaaaaaaaaaaaaaaa333333db42ed33333333baaaaaaaaaaaaab24bcccffffcccffff
+ffffffcb42be44eccbb22eccaaaabbbbabccccbbbbbbbbaabe2ebbbbbaaccccfffccccccbe222b422ebbbbaaaaaaeeeaaaaaabeeaaabbb33ddb22eddbd33bbbbaaaaaaab4bbaab2cccceecfcbebffff
+ffffffcb22be44ecccb222cccbbbe2ebbbbccbeeebb224bcbe2ebb42bbaaaaafffccccbbe2222b4222eeebaaabbb22ebbbbaab22bab2eebbbbe22e4bbbbbe22ebbbaaabe22ebbeebcce22bcbe2bcfff
+ffffffbe22beb4ecccb222bcccee42222eecbb2222222eb8be2ebb22ebaaaaafffccbbe2ee222b4222eeebaaabeee2222ebbbe224be222ebbce2222ebdbee22222baabe222222eeccb422ebe22ebfff
+ffffffe22ebeb4ebbcb222bfffcebe422eeccbe22444ebccbe2eeb42ebbaaacfffccceecab222b422eaaaaaaaaebbe222baab4222eb422ebbbb224bb3db4bb4222eace22eeeeeccffcb222c4e22bfff
+ffffffb222beb4ebbb4222bfffcebc4224eccc222ebbbaacbe2ecbbeebccaccfffccbcbaaae22b422eaaaaaaaa4bab222baa3422eb3422bb33b22bd3333cb3b422ecce22ebbbecffffb222bce22bfff
+fffcee422ebeb4ebbbb422bfffceee4224eccc222ecfffcabe2ebbeebcccccffffffcbaaaae22b422eaaaaaaaabeebe22ba33b22ebd422bb33b22bbbbbbeebe222ecce222eee2ecfffb222bf422bccc
+fffb222222be44ebbbb422bfffeeee2224eccc222ecfffccbe2ebe2ebcccccffffffccaaaae22b422eaaaaaaabe4ee222ba33b22ebd422bb33b22baaaabeeee222bcce22222222bccfb222bf422bfff
+ffbeee2222beb4e4eeb222bffb24cce224effce22ecffffcbe22ee22ebccacffffffcecaaae22b422eaaaaa33e2bab222ba3db22eb3422bb33b22baaaae4bbbe22bccee22ee2222bcfb222bce2ebfff
+ffbccc222ebeb4ebccae22bcb22ecfb224effce22ecffffcb2244e22ebcaacfffffcfbaaaae22b422eaaaaa3b22babe22b33db22eb3422b333b22baaac24bab422baaabeecbb222bffb222bb22bfcff
+ffffffe22b4ee4eaaca4224cb224cfb224effce22ecffffcb22ebe42ebcaaacffcccc3aaaae22b422eaaaaa3e22babe22b33db22eb3422bb33b22baaae24baa422baaaacebcb422bccb222b42ebccff
+fffffbe2bb24422bbbb4224cb22eeb4222bcfce22ebbcffcbe2eb4422ebbaaacfeccc3aaaae22be22baaaaabe224bbe22bbbd422ebb422ebb3b22ebbbe2eebbe22bb3bb44bbb422baab222eebcccccc
+fffcbee442222222222222bcb222e4e222ebcbe222eecfffe222e44222ebaaacfeccc3aaaae22be22baaaaa3b22244222ebbbe22ebb422ebbbe22244bb22e4ee22ebbb422222222baab222ebacffcaa
+fffbee4e222222222222ebbcce22ebbe22eccbe222eccccfe2222bb22ebbaaacfeebcbaaaae224222baaaaa3be224b422eb3be22ebdbe22ebbe222eebd42ebbb22bbbe22222224bbaa42ebbcaccffcc
+ffbe44eebbbccbbbee24baaccceebcceebcccccbbecccccccbbebccbeccccccffccbbbbbabe24222baaaaaaaabebaabeeba33beebddbbbbddddbb4ddddbebaaabeaabeeaabeebaaaabecbc88cccccfc
+ffcbeebcccccccaaabbaaaaaaabbccccbccaacccbbcccccaaacbcccccfccccffccb42224bb2222ebaaaaaaaaaabbaaabbaa33dddddddbbddddddbbdddd3aaaaaabaaabbaaaabaaaabeecccccccccccc
+cccbbcccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccfcbcfffccb222222222ebbaaaaaaaaaaaaaaaaaaaaabdddddddddddddddddddd33aaaaaaaaaaaaaaaaaaaaabeeccbbbccccccc
+cccccccccccc88caaaacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacfccafffcc4e42222cbbbaaaaaaaaaaaaaaaaaaaaaaabdddddddddddddddddddd333333aaaaaaaaaaaaaaacccb2e4e2bacccccc
+ccccccccccc888888caaa8aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacffcafffffbbcbbbbfcccaaaaaaaaaaaaaaaaaaaaaaaabdddddddddddddddddddd333333aaaaaaaaaaaaaaacaabbebbc88cccca
+cccccccccccccccc88cccccaaaccaaaaaaaaaaaaaaaaaaaaaaaaaaaacffcacffffcccfcfffcccdbaaaaaaaaaaaaaaaaaaaaaaa3dddddddddddddddddddd33333baaaaaaaaaaaaaaaaaaaac8caaacccf
+caaaaaaacccccccccccfccc8cc8caaaaaaaaaaaaaaaaaaaaaaaaaaacfffcacffffcccfbcfffffcaaaaaaaaaaaaa3aaaaaaaaaaa3dddddddddddddddddddd3333baaaaaaabaaaaaaaaaaaaaaaaaccfff
+ccaaaaaccfffccccccccccaccccccaaaaaaabaaaaaaaaaaaaaaaaaacfffcaacfffccceaaccfbcaaaaaaaaaaaaaaaaaaaaaaaaaaab3dddddddddddddddddd333333aaaaaaaaaaaaaaaaaaaaaaccccfff
+ccccccccffffcfcccccccccaaacccccaaaaaaaaaaaaaaaaaaaaaaaacfffcaacffccabdaacccbcaaaaaaaaaaaaaaaaaaaaaaaaaaaa33dddddddddddddddd3aaaaaaaaaaaaaaaabaaaaaaaaa8cccccfff
+fccccfffffffcffccffccccccccccccaaaaaaaaaaaaaaaaaaaaaaaacffcccacfffcbb3aacffecaaaaaaaaaaaaaaaaaaaaaaaaaaaaa333dddddddddddd33aaaaaaaaaaaaaaaaaaaaaaaaaaaaccccccff
+ffffffffffffffffffffcccccccaaaaaccaaaaaaaaaaaaaaaaaaaaacfffcaacfffcbcdaacccccaaa3aaaaaaaaaaaaaaaaaaaaaaaaaaaab333dddd3333aaaaaaaaaaaaaaaaaaaaaaaaaaaaacccffffcc
+fffffffffffffffffffffcccccccabaccccaaaaaaaaaaaaaaaaaaacfcbccbaaffccbcdaacfcccaa33aaaaaaaaaaaa3aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaccccffffffc
+ffffffffffffffffffffffffffccccaccccaaaaaaaaaaaaaaaaaaaccbebbcccffccbcdaacfffcbaaaaa3aaaaaaaaa3aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa8ccffffffff
+fffffffffffffffffffffffffffcccccccccaaaaaaaaaaaaaaabbbe4222e4bbcffcccdaacfffabaaaaaaaaaaaaaaababbaaabbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa3aa88cccccfffffffff
+ffffffffffffffffffffffffffffccffffc88aaaaaaaaaaaaabeeb2222222eecffcccbaacfffabaaaaaabaaaaaabbbabe4422baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaacccc8cccccfffffff
+fffffffffffffffffffffffffffffffffffc8caaaaaaaaaaabeebe24eb4e2ebcffcaccccffffaccaaaaabaaaaabebbbbb222baaaaaaaaaaaaaaaaaaaaaaaaaaaaaa3aaaaaaaaaa8ccccccccccccccff
+ffffffffffffffffffffffffffffffffffffccccaaaaaaaabecbe2e4ebbbbccbcfcbbcbcffffcfccaaaabe4baabebbaaa222baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac88cccc8ccccccccccc
+fffffffffffffffffffffffffffffffffffcccccaaaaaaaa4ebb22ebecfffffcffccbbbcffffcccabbbbbe2bab22bbaaa222baaaaaaabbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa88ccccaaa888ccccccc
+ffffffffffffffffffffffffffffffffccccccccaaaaaaab2ebb22ebecffffceccbb4eebbbcfccbb2ebbbeebbe224bbba222baaaaab4eebaaaaaaaaaaa33333aaaaaaaaaaaaccaaaaaaaaaacccccccc
+ffffffffffcfffffffffffffffffffffcccccccaaaaaaaae24bb22ebecffffccccee222222bcbbe222222ebbe22222eba222aaaabce222ebaaaaaaaaaaaaa333aaaaaabaaaaaaaaaaaaaaaaaccccccc
+fffffffffcccfffffffffffffccfffffccaaaaaaaaaaaab224ab22ebecffcccccf4bb4222ecfbe2222222babb2224bbba222aaaac224e22ebaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaccccccc
+ffffffffccacccccccccffccccccccccaaaaaaaaaaaaaab224ab22ebecfccccccfbebcb22ecfb222bbbebbaaa222bfcaa222aaaae22bbe22baaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+fffffffcccaaaaaaaaaaccc8aaaaaccaaaaaaaaaaaaaaab22ebe22ebecfccfcccfbe4bb22ecfb222bbe2bbaaa222bfcba222aaaae22babe2bbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+fffffffccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab22ebe2ebbecfcacbcbbb24ee22ebbb222ee22ebaaa222bfcba222aaaae22bbbebbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+fffffffccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab222be2ecbebffffffcb2ebbe22effbe22222222baa222bfcba222baaae22eeebaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ffffffffccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab422224bcbecfcccccfe2eebb22ecfcbb22bbe22eaa222bcccb222aaaae22ebbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+fffffffccaaaaaa3aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa42222baabebfccbece22ebbb22ebffff2bcb422eaa222bcccc222bbaae22bbb3aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+fffffffccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaae22ecbbbebccbe2bb222bbb22ebfffcecbb422eaa222bcccc222baaae22baabbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+fffffffcccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab4222eee24be2ebcce22ebe2224bfb22222222eab22224bcb222ebbbb22ebbbebaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ffffffffcccaccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabe222222222ebccfb22ebb2224bbe222222ebbcb2222ebcb2222bbbb42222ebbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+fffffffffcccc8aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabee222222bbccffce2bace2ecc4eeeee2ecccbbee2eccfcb42ebaaabbe2ecbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ffffffffffccccaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaeeebeeccbcfcccbbaccecff4ecfccebbbcbbfcebccccbbeaaaaaaabeeccaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaa
+ffffffffffccccaaaaaaaaaaaa888aaaaaaaaaaaaaaaaaaaaaaaaaaccffffcccbcccbaaccccccccfcbbbccbc3fffccccbaaaaaaaaaaaaccaaaaaaaaaaaaaaaaaaaaaaaaabbaa3aaaaaaaaaaaaaaaaaa
+ffffffffffffccaaaaaaaaaaa8888aaaaaaaaaaaaaaaaaaaaaaaaaacffffffccccccbcccccffcfccccbbcccaafffcccabaaaaaaaaaaaacfcaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaa
+ffffffffffcccccaaaaaaaaaaccccaaaaaaaaaaaaaaaaaaaaaaccaacfffffffcccccccfccccccfccccabbccccffcbccabaaaaaaaaaaaacfcaaaaaaaaaaaaaaaaabaaaaaaaaaaaaab3baaaaaaaaaaaaa
+ffffffffffccccc8aaaaaaaacccccaaaaaaaaaaaaaaaaaaaaaacfcccfffccccccccccccc88cf8cccccabcccfcffccb8aaaaaaaaaaaaaaffcaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaabbaaaaaaaa
+ffffffffffccccc88aaaaaaccccccaaaaaaaaaaaaaaaaaaaaaacfcccfffccccccccccccc88cf8cccccabcccfcfffcc6aaaaaaaaaaaaacffcaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa33aaaaaaaa
+fffffffffff88888ccaaaaa8cccccaaaaaaaaaaaaaaaaaaaaaacfffffffccffcfffffffffffffffffccbcbacfffffccccaaaaaaaaaaafffcbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+fffffffffffcc88ccccaaacccccccaaaaaaaaaaaaaaaaaaaaacffffffffccffcfffffffffffffffffccbcbafffffffcccaaaaaaaaaaaffccbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ccffffffffffcccccccccccccccccccaaabaaaaaaaaaaaaaaacfffffffffcffcfffccccfcccffcfccfabccfffccccccccba333aaaaacfffccb3333aaaaaaaaaaaaaa3aaa3aaaaaaaaaaaaaaaaaaaaaa
+cccffffffffffcccccccccc8cccccccaaabaaaaaabbbaaaaabcfffffffffcffffffcfccfcccfcffcccacccfffccccccccbb333bbbbacffffccb3333aaaaaaaabbb333baaaaaaaaaaaaaaaaaaaaaaaaa
+8cccfffffffffcccccccccc8cccccccaacbbbaaaaaaaaaaabbffffcfffffccfffffcffcccccffffcccacffffffcccccccb3333333bafffffccc33333bbbbbb333333aaaaaaaaaaaaaaaaaaaaaaaaaaa
+888cfffffffffffffcccccc8cccccccaaab3333b3baaaaaaacfffffffffffcfffcfccfcccccfcccccccbcffffcccccccccb333333bcfffffcccb3333333333333333aaaabaaaaaaaaaaaaaaaaaaaaaa
+888cccfffffffffffccccccccccccccaaaa33333333aaaaaacfffffffffffcffccfceccccfcfcceccccccffffccccccccce333333bcfffffcccb3333333333333333333333aaaaaaaaaaaaaaaaaaaaa
+8888ccccffffcffffcccc8cc888aaa8aaaa33aaa33333333bbcffffffffffcffccfceccfceaffceccfcffffffffffffffccb333bcfffffccccccb33333333333333333333333aaa333bbbbbb3333333
+8888cccccfffccffcccaaacc8888aa8aaaab33aa3333333333cffffffffffcfffffccccfceaffccccfcfffffffffffffffcb333accffffccccccb333333333333333333333333bb3333333333333333
+8ac88ccccffcccffcccaaaacc8888a8aaaabb33333333333bacfffffffffffffffffffffcccffccccffffffffcfffffffffcb3aaacffffcccccb3333333333333333333333333333333333333333333
+8aaaaa8cccccaaccccaaaaaaa888888aaaaab33333333333bcfffffffffffffffffffffffffffffffffffffffbbcfcfccffccbccccffffcccccb3333333333333333333333333333333333333333333
+8aaaaa88cccccacccaaaaaaaa888888aaaaab33333333333bcffffffffffffffcfffffffffffffffffffcccffebccefcccccebccccfffccccacb3333333333333333333333333333333333333333333
+8aaaaac888ccccaaaaaaaaaaac88888aaaabb333333333babccfffffffccffffffffffffffcffffffffffffffccfccfccccbbcfcccfffcccccbb333333333333333333333333333333b3333333333aa
+8aaaaaa8888ccccaaaaaaaaac888888aaaaa333333b333bacacfffffffceefffccfffcffffcffccccffffffffcffccfccccbcffcfccffc8ccbd3333333333333333333333333333333ab333333333aa
+8aaaaaa8888ccccaaaaaaaaa8888888aaaaa33aa3bb3baaacacfffffffcbeffffffffffffffffffffffffffffccccfcccccccfcffccffcccabb3333333333333333333333333333333aa333333333aa
+caaaaaaaaa888c888aaaaaaa888888aaaaaabbaabbbbbcaacacfffffffcccfffffcfecccccccffffffffffffffffffccffccffffffccccccccb3333333333333333333333333333333aaaabbbab3aaa
+c88aaa88aa88888888aaaaaa8c8888aaaaaabbbceecbbcaccccfffffffffffffffcfcccccfcbffffffffffffffffffffcffcffffffccccccabb3333333333333333333333333333333aaccaaaa33aaa
+c888aa888aaaaa8888ccaaaa8888888aaaaaaacfcccbbcccffcfffffffffffffffcfcccccfcbcfcfccccfffffffffffcfffcffffffccffcbbbb333333333333333333333333333333aaacccaaa3aaaa
+cccc88888aaaaaa8888888aaaa88888aaaaaaaaffffccccffffffffcffccccccccccccccffccccccccccffffffcfcfffffffccffffffffcbbeb333333333333333333333333333333aaacccaaaaaaaa
+cccc888888aaaaa88a8888caaa28888aaaaaaaaffffffffffffffffcffcccccccccccccfffcccbccccbccfffffcfcffcff2fccfffffffffcceb3333333333dd333333333333333333aaacccaaaaaaaa
+fcccc88888aa8aaa8aaaa88aaa22888aaacccaaffffffffffffffffcffccccccffffccccfffffccccccccffffccfcffcff22ccffffcccffccbb33333333dddd333333333333333333aaacccaaaaaa8c
+fccfc888888a8aaa88aaaa88aa22228aaaacaaafffffffff22222222fffffffffcfcccfffffffccccccfcccffbcfcfffff2222fffffccffcccb333332222222233333333333333333a88ccccaaaa888
+fccfcc88888888aa88aaaa888a2442288aaaaaffffff222244444444222cccccccfcccffffffffffffffcbbccbccccccff24422fcfffffcffcb32222444444442223333333333babaa88ccccc888888
+fccfccc88888888aaaaaaaaaaa2444222aaaaaff222224444444444444422ffffffcbccfffffccccccccccbcccccccbbcf2444222fffffcc222224444444444444422333333333bbaa88cccc88a8888
+ffffccccc8888888aa8aaaaaaa244444222aff22224444444444444444444222fffcbccffccfccccffcffcccfffffcbbcc244444222ffc222244444444444444444442223333333aa88acccc8888888
+ffffffcccc888888aa88aaaaaa24444444222f444444444444444444444444442ffccbcffccccccfccfccccccccccfcccf244444442222444444444444444444444444442333333aaaaacccc888888c
+ffffffccccc888888a88aaaaca244444444444444444444444444422222444442ffcbbcffccfccfccccccfffccccccfcff244444444444444444444444444444444444442333333aa888cccc88888cc
+fffffffccccc88888a888aaaaa244444444444444444422244444244444244442cfcbbcffccfccfcccccffffffccccfccf244444444444444444424422244444222224442333333aa888ccbccc888cc
+fffffffccccccc8888888aaaaa244444444444442224424444442442224424442cfcbcfffcffccfccccffcfffcffccfccf24444444444444224424242442444244444244233333baa88cccacccc88cc
+fffffffccccccc8c88888aaaaa244442444422442442424444442442442424442cfcbbfffcfcccfccccffccffccffcfccc24444444244242444424242442442444244424233333b8a88ccca8ccc88cc
+ffffffffccccccccc88888aaa8244442444244242442422444442442224424442ffccbfffcfcfcfccccfcccffccffcccbb2444222424424244442224222444244242442423333bb8a88ccca8ccc8ccc
+fffffffffcccc888888888aaa8244442444244242224424444442442442424442ffccccffcfffccccccfcccffccffcccbb244442442442424224242424244424422244242333aabc888cc888ccccccc
+fccffffffcccc8888888888aa8244442444244242442424444442442224424442ffcffcffccffccfcccfcfffffccfcbccc244442442442424424242424424424424244242333aaac888cc888ccccccc
+fccffffffcc888888888888aa8244442444244242442422244444244444244442ffffccffcfffccccccfffffffcccfbcff24444244244244224444444444442444444424233aacccc8cfc88888ccccc
+fccfffffccc8888c8caaa88a88244442444244242442444444444422222444442fffffcffffffccccccfcfffffcccfccfc242442444224444444444444444442444442442333a88888ccc888c8ccccc
+fccffffffff8888cccaaa88888244442224422444444444444444444444444442ffffffffccffccccccfcfffffcccfcfff244222444444444444444444444444222224442aaaac8888ccc88888ccccc
+fccffffffff88888acaa888888244444444444444444444444444444444444442cfffffffccffccccfcfcfffffcbccffff244444444444444444444444444444444444442aaaac8888ccca8888ccccc
+fccffffffffc8888aca8888888244444444444444444442222222222244444442fffffcfffffccccccccffffffccccffff24444444444444444444222222222224444444288aaa888cccca88888cccf
+fccffffffcccc888cca8888888222224444444444442222cffffffff222224442fccfffffffffffccccffffccccfffcccf222224444444444442222cffcccccb22222444288aaa88ccccca8cc88cccf
+fffffffffccc8888ccaa888888888822244444444222ffcffffffffffff222442ffcfffffffffffccffffffffffccccfccfccf22244444444222ffc8ff8ffccb33322244288ca8888c88a88cc88ccff
+fffcfffffccccc888caa88888888888f222222222ffffffcfffffffffffff2222ffffcffffffffcffffffffffffffffffcccffff222222222ffffffcfffcfccaaa3aa2222888a88888cc88cccccccff
+fffcccffffcccccc8ca88888888888ffffff2222ffffffccffffffffffffffff2fffffffffffffffffffffffffffffffffffffffffff2222ffffffccffcacaaaaaaaaaac288cc8c88caccccccccccff
+fccccccfffcccccccc88888888888ffffffffffffffcccccffffffffffffffffffffffffffffffffffffffffffffffcffffffffffffffffffffcccccffcaaaaaaaaaacc8c8ccccccccccccffffcccff
+ffcccccccffccccccc88ccccccffffffffffffffccffffffffffffffcccccffcffffffff8ffffffffffffffffffffffcffcffffffffcfcfffffccccacfcaaaaaaaaaaccc88cc8ccccccfccfffcccfff
+ffffcaacccffccccc88cffffccffffffffffffffccffffffffffffccfcfccccccfffffffffffffffffffffffffffffcccffffffffffffcffffccccccffcaaaaaaaaccccc8888cccffcfcccfcccccfff
+ffccfcaccfffccccc8cfffffffffffffffffffffffffffffccfccccfccccccccccffffffffcffffffffffffffffcfffcfcfffffffcfff8fffcccccccffcaaaaaaaaccccc8888ccccffcaccccccccfff
+fffcffccccbfccccc8fffffffffffffffffffffffffcfffccfcffffffcfffffcccfffffffffffffffffffffffffffffffccfff8ffffffcfffcccccccffcaaaaaaacccccc8888ccc8cfccccfffcccfff
+ccfffffccfbfccccccfffffffffffffffffffffffccffccffcffffccfcffffffffffffffffffffffffffffffffffffcfcccfff8fcffffcfffcccccccffcccccccccccccc888cccccfcccccffffcccff
+ccffffffffcfccffcfffffffffffffffffffffffffffffccccfccccfccfffffffcfffffffffffffffffffffffffffffcfccfff8fcffffffffcccccccffccccccccccccccccccccccfccccccfffcccff
+fcffffffcffffffffffffffffffffffffffffffffffffcccffffffffccfffffffcfffffffffffffffffffffffffffffffccfff8fffcffcfffcccccccffcccccccccccccccccccccffccccfffffcccff
+fffffcffcffffffffffffffffffffffffffcfffffffccccffffffcccccfffffffcfffffffffffffffffffffffffffffcfccfff8fffcffcfffcccccccffcbccccccccccccccccccccfccccfffffcccff
+fffffccfcffffffffffffffffffffffffcfffffffccccfcfccccccccccfffffffffffffffc8cfffcf8fffffffffffffffccfff8ffffffcfffffcccccffcccbbbccccccccccccccccccffccfffffccff
+ffffcccffffffffffffffffffffffffccffcffffccfccccfcbacccccccfffffffffffffffccc6cfcc8fffffffffffffffccfff8ffffffffffffcffccffcbcccacccccccccccccccccfffccfffffccff
+ffffffffffccccfffffffffffffffccffccfffcfffccccfffccccaccccfffffffffffcffcccf8888c8fffffffffffffffccfff8fffcffffffffcffccffcbcccccc666bccffccccccffffccfffffcfff
+ffcffffffcccc6cffffffffffffccfffffffccffccccffffffffcaccccffffffffffffffcccccffff88ffffffffffffffcffff8fffcffffffffcffcccccccccccc6666fccccccccfffcfccfffffcfff
+ffffffffffffcccccfffffcccfcffffffffffccccccfffffffffcccfccfffffffffffffffffccfffffffffffffffffffffffff8ffffffffffffcffffcccccffcccfffffcacccccfffffffffffcccfff
+fffffffffffffccccecfccccfffffccfffcccccccccfffffffffccccacffffffffffffffffccccfffffffffffffffffffffffffffffffffffffcffcccccbcccccccffcfccbbbbcccfffffffffcccfff
+fffffffffffcccccccccfffffffcccffcccccccccccffffffffffccccfffffffffffffffffffccffffffffffffffffffcffffffffffcfffffffcffcccccccccfffcffcfcccc77bbcfffffffffcfffff
+ffffffffffffcfccffcbcfffcfcfffc8ccaaccccccfffffffffffccccffffffffffffffffffccfcffffffffffffffffc6ccffffffcf6ccfffffcccffcccccccccccffcfffccccccccffffffffcccfff
+fcfffffffffffccfffccccbcffffcffffffcccffccfffffffffffccccffffffffffffffffffcfccffffffffffffffffcccccfffffccc66cfffffffffccfffcccaacccfffcccbbcccccffcfffccfffff
+fccfffffffffffcccccaaccffcccccfffffcacccccfffffffffffccccffffffffffcfffffffffffffffffffffffffffffcccfffccccccccccfffffffcffffcccbbbbbcffcffcccccccccccfffcfffcf
+ffccccfffffccfccaccccbcfcccccfffffffccccccfcfffffffffccc8ffffffffffffffffffffffffffffffffffffffffffccffccccffcfcccffffffcccffccccccccccfffffcccccccbcccff8fffcc
+fffcccfffffffffcccccccccccccfffffffffcccccfcfffffffff8cc8fffffffffffffffffffffffffccfffffffffffffffffffffcfffcffffffffffcccffcccffcccfffffffffcccfc6fcccccffffc
+fcffcfffffffffffcaacccccccccffffffffffccccffffcffffff8cccffffffffffffcffffffffffc66fffffffffffcffffffffffffcfffcfffffffffffffcccffffffffffffffccccf8ffccccfffff
+ccfccfffffffffffcccacfcccfccffffffffffccccfffcbcfffff8cc8ffffffffffccfffffffffffcccffffffffff8fcccffffffffffffcccccffffffffffccccbbbbaaaacccffcccccf88cffccffff
+fccfcffffffffffccfcccccccfccffffffffffccccfffccffffff8cccfffffffffffccffffffffffffcccffffffff888ccffffffffffffcccccfffffffffffccccccccfffffffffcccccfffffffffff
+`;
+            case "image17":
+            case "flecha_nivel1":return img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................caaac..........
+...........................caabaac.........
+...........................cabbbac.........
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................cabbbbbbbbaac......
+.......................cabbbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cbbbbbc.......cbbbaac..
+..................ccabbbcc.........cbbbaacc
+..................caabbc............cbbbaac
+..................cabbc..............ccbbac
+..................cccc.................cccc
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+`;
+            case "image13":
+            case "flecha_nivel2":return img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................222...........
+............................24442..........
+...........................2445442.........
+...........................2455542.........
+..........................244555442........
+.........................24455555442.......
+........................2455555555442......
+.......................24555552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2555552.......2555442..
+..................22455522.........25554422
+..................244552............2555442
+..................24552..............225542
+..................2222.................2222
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+`;
+            case "image18":
+            case "flecha_nivel3":return img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................666...........
+............................67776..........
+...........................6779776.........
+...........................6799976.........
+..........................677999776........
+.........................67799999776.......
+........................6799999999776......
+.......................67999996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6999996.......6999776..
+..................66799966.........69997766
+..................677996............6999776
+..................67996..............669976
+..................6666.................6666
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+`;
+            case "image8":
+            case "fondo_perdedor":return img`
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffbbffffffffffffffffffffffffffffffffffffffbbffffffffffffffffffffffffffffffffffffffbbffffffffffffffffffffffffffffffffffffffbbffffffffffffffff
+fffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffffffbfffffffffffffffffffffffffffffffffffffffbffffffffffffffff
+fffffffffffffffffffffbbbbffffffffffffffffffffffffffffffffffffbbbbffffffffffffffffffffffffffffffffffffbbbbffffffffffffffffffffffffffffffffffffbbbbfffffffffffffff
+ffffffffffffffffffffbbbbbfffffffffffffffffffffffffffffffffffbbbbbfffffffffffffffffffffffffffffffffffbbbbbfffffffffffffffffffffffffffffffffffbbbbbfffffffffffffff
+fffffffffffffffffffbbbbbbbfffffffffffffffffffffffffffffffffbbbbbbbfffffffffffffffffffffffffffffffffbbbbbbbfffffffffffffffffffffffffffffffffbbbbbbbffffffffffffff
+fffffffffffffffffffbbbbbfbfffffffffffffffffffffffffffffffffbbbbbfbfffffffffffffffffffffffffffffffffbbbbbfbfffffffffffffffffffffffffffffffffbbbbbfbffffffffffffff
+ffffffffffffcfffffffbbbbffffffffffffffffffffffffffffcfffffffbbbbffffffffffffffffffffffffffffcfffffffbbbbffffffffffffffffffffffffffffcfffffffbbbbffffffffffffffff
+ffffffffffffcffffffbbbbbbbffffffffffffffffffffffffffcffffffbbbbbbbffffffffffffffffffffffffffcffffffbbbbbbbffffffffffffffffffffffffffcffffffbbbbbbbffffffffffffff
+ffffffffffffcfffffbbbbbbbbffffffffffffffffffffffffffcfffffbbbbbbbbffffffffffffffffffffffffffcfffffbbbbbbbbffffffffffffffffffffffffffcfffffbbbbbbbbffffffffffffff
+ffffffffffffcffffbbbbbbbbbbbffffffffffffffffffffffffcffffbbbbbbbbbbbffffffffffffffffffffffffcffffbbbbbbbbbbbffffffffffffffffffffffffcffffbbbbbbbbbbbffffffffffff
+ffbbffffffffcffbfbbbbbbbbbbbbbffffcfffffffbbffffffffcffbfbbbbbbbbbbbbbffffcfffffffbbffffffffcffbfbbbbbbbbbbbbbffffcfffffffbbffffffffcffbfbbbbbbbbbbbbbffffcfffff
+fbbbbbffffffcffbbbbbbbbbbbbbbbffffcffffffbbbbbffffffcffbbbbbbbbbbbbbbbffffcffffffbbbbbffffffcffbbbbbbbbbbbbbbbffffcffffffbbbbbffffffcffbbbbbbbbbbbbbbbffffcfffff
+bbbbbbbbffffcfffbbbbbbbbbbbbbbffffcfffffbbbbbbbbffffcfffbbbbbbbbbbbbbbffffcfffffbbbbbbbbffffcfffbbbbbbbbbbbbbbffffcfffffbbbbbbbbffffcfffbbbbbbbbbbbbbbffffcfffff
+bbbbbbbbbffffcffffbbbbbbbbbbbbffffcfffffbbbbbbbbbffffcffffbbbbbbbbbbbbffffcfffffbbbbbbbbbffffcffffbbbbbbbbbbbbffffcfffffbbbbbbbbbffffcffffbbbbbbbbbbbbffffcfffff
+fbbbbbbbbfffffcffffbbbbbbbeeeeeefccffffbfbbbbbbbbfffffcffffbbbbbbbeeeeeefccffffbfbbbbbbbbfffffcffffbbbbbbbeeeeeefccffffbfbbbbbbbbfffffcffffbbbbbbbeeeeeefccffffb
+fbbbbbbbbbfffffccbbbbbbbeeeeeeeeecffffbffbbbbbbbbbfffffccbbbbbbbeeeeeeeeecffffbffbbbbbbbbbfffffccbbbbbbbeeeeeeeeecffffbffbbbbbbbbbfffffccbbbbbbbeeeeeeeeecffffbf
+bbbbbbbbffffffffccbbbbbbbbeebeebccffffffbbbbbbbbffffffffccbbbbbbbbeebeebccffffffbbbbbbbbffffffffccbbbbbbbbeebeebccffffffbbbbbbbbffffffffccbbbbbbbbeebeebccffffff
+bbbbbbbbbffffffbbbcbbbbbbbebbbeccbfffffbbbbbbbbbbffffffbbbcbbbbbbbebbbeccbfffffbbbbbbbbbbffffffbbbcbbbbbbbebbbeccbfffffbbbbbbbbbbffffffbbbcbbbbbbbebbbeccbfffffb
+bbbbcbbffffffbbbbbbbbbbbbbbbbbccffffffbbbbbbcbbffffffbbbbbbbbbbbbbbbbbccffffffbbbbbbcbbffffffbbbbbbbbbbbbbbbbbccffffffbbbbbbcbbffffffbbbbbbbbbbbbbbbbbccffffffbb
+bbbbcbbbbfffffbbbbbbbbbbbbbbbccfffffffbbbbbbcbbbbfffffbbbbbbbbbbbbbbbccfffffffbbbbbbcbbbbfffffbbbbbbbbbbbbbbbccfffffffbbbbbbcbbbbfffffbbbbbbbbbbbbbbbccfffffffbb
+bbbbcbbcbbffffffbbbbeeeeebbbbbbfffffffbbbbbbcbbcbbffffffbbbbeeeeebbbbbbfffffffbbbbbbcbbcbbffffffbbbbeeeeebbbbbbfffffffbbbbbbcbbcbbffffffbbbbeeeeebbbbbbfffffffbb
+bbbbcbbcbbfffffbeeeeeeeeeebbbbbbbbbfffbbbbbbcbbcbbfffffbeeeeeeeeeebbbbbbbbbfffbbbbbbcbbcbbfffffbeeeeeeeeeebbbbbbbbbfffbbbbbbcbbcbbfffffbeeeeeeeeeebbbbbbbbbfffbb
+bbbbcbcbbbffffeeeeeeeeeeebbeeebbbbbfffbbbbbbcbcbbbffffeeeeeeeeeeebbeeebbbbbfffbbbbbbcbcbbbffffeeeeeeeeeeebbeeebbbbbfffbbbbbbcbcbbbffffeeeeeeeeeeebbeeebbbbbfffbb
+bbbbcccbeebfbbbeeeeeeeeeeeebeeebbbfffffbbbbbcccbeebfbbbeeeeeeeeeeeebeeebbbfffffbbbbbcccbeebfbbbeeeeeeeeeeeebeeebbbfffffbbbbbcccbeebfbbbeeeeeeeeeeeebeeebbbfffffb
+bbbbccbeebbbeeeeeeeeeeeeeeeebeeebbffffbbbbbbccbeebbbeeeeeeeeeeeeeeeebeeebbffffbbbbbbccbeebbbeeeeeeeeeeeeeeeebeeebbffffbbbbbbccbeebbbeeeeeeeeeeeeeeeebeeebbffffbb
+bbbccbbbbbeeeeeeeeeeeeeeeeeeebbbbbbbbbbbbbbccbbbbbeeeeeeeeeeeeeeeeeeebbbbbbbbbbbbbbccbbbbbeeeeeeeeeeeeeeeeeeebbbbbbbbbbbbbbccbbbbbeeeeeeeeeeeeeeeeeeebbbbbbbbbbb
+bbccbbbbeeeeeeeeeeeeeeeebccbbbbbbbbbcbbbbbccbbbbeeeeeeeeeeeeeeeebccbbbbbbbbbcbbbbbccbbbbeeeeeeeeeeeeeeeebccbbbbbbbbbcbbbbbccbbbbeeeeeeeeeeeeeeeebccbbbbbbbbbcbbb
+bbcbbbbebbbbeeebeebeebeebccbbbeebbbbcbbbbb34224db4bd24dbeebeebeebccbbbeebbbbcbbbbbcbbbbebbdbeeebeebeebeebccbbbeebbbbcbbbbbcbbbbebbbbeeebeebeebeebccbbbeebbbbcbbb
+bbcbcbbbbbbeeebeebbeeebbbccbbbceebbbcbbbbbdbd422b4342223ebbeeebbbccbbbceebbbc4dbbbcbcbbbbd2deebeebbeeebbbccbbbceebbbcbbbbbcbcbbbbbbeeebeebbeeebbbccbbbceebbbcbbb
+bccbcbbbbbbebbbebbbbbebbbccbbbcbbbbbcbbbbccbcd2232bed4223bbbbebbbccbbbcbbbbbc223bccbcbbbb33ebbbebbbbbebbbd3bbbcbbbbbcbbbbccbcbbbbbbebbbebbbbbebbbccbbbcbbbbbcbbb
+bccccbbbbbbbbebbbeebbbbbbccbbbcbbbbbbcbbbccccd2234bbbe422debbbbbbccbbbcbbbbbb4224dcccbbbbdbbbebbbeebd4bbd23bbbcbbbbbbcbbbccccbbbbbbbbebbbeebbbbbbccbbbcbbbbbbcbb
+bcccbbbbbbbbeebbeebbbbbbbccbbbcbbbbbbcbbbcccbd22d4bbeeb223bbbbbbbccbbbcbbbbbbc32223cbbbbbbbbeebbeebbd2bb423bbbcbbbbbbcbbbcccbbbbbbbbeebbeebbbbbbbccbbbcbbbbbbcbb
+bcbbbbbbbbbbebbbbbbbcbbbbccbbcbbbbbbbcccbcbb3322d4bbebb423bbcd322dcbb324b423bcc422243dbd423bebb3224443b322443cbd322dbcccbcbbbbbbbbbbebbbbbbbcbbbbccbbcbbbbbbbccc
+ccbbbbbbbbbbbbbbbbbbcbbbbcccbcbbbbbbbbbcccb4dd22d43bbb3223bb423422dc34224422bd22d3222bb3222bb32222224bb222223c423422bbbcccbbbbbbbbbbbbbbbbbbcbbbbcccbcbbbbbbbbbc
+bcbbbbbbbbbbbbbbbbbbcbbbbccccbbbbbbbbbbbbd222322d4b333b423bb423b424ccd22bb4dbd22dc322bbb223bb324b334cbbb223ccb423b424bbbbcbbbbbbbbbbbbbbbbbbcbbbbccccbbbbbbbbbbb
+bcbbbbbbbbbbbbbbbbbbcbbbbccccbbbeeebbbbbbcb32222d4bbbbb423bb423bb22dcd22eeebbd22dcd22bbb223bb324bb4bcbbb223ccb423ee22dbbbcbbbbbbbbbbbbbbbbbbcbbbbccccbbbeeebbbbb
+bceeebbeeebbbbbbbbbbcbbbbcccbbbeeebbbbbbbceed222d4d333d423bb423b34dcbd22eebbbd22dcd22bbe223bb32233223bbb223cbb423e34bbbbbceeebbeeebbbbbbbbbbcbbbbcccbbbeeebbbbbb
+eeeeeebbeeebbbbbbbbbcbbbbcccbbeeebbeeeeeeeeee322d4ebbbb423bb42343cccbd22ebbeed22ded22ebb223bbd22242223bb223cbb4234deeeeeeeeeeebbeeebbbbbbbbbcbbbbcccbbeeebbeeeee
+eeeebbbbceeebbbbbbbbcbbbbcccbbbbbeeeeeeeeeeebd22d4eebbb423bb422dbcccbd22beeeed22ded22bbb223ebbb44bb223bb223cbb422deeeeeeeeeebbbbceeebbbbbbbbcbbbbcccbbbbbeeeeeee
+eeeeeeebcbbbbbbbbcbbcbbbbcccbbbbeeeeeeeeeeeeed22d4bbbbb423bb424bbcccbd22eeeeed22ded22eeb223bbbb3dcb423bb223cbb423eeeeeeeeeeeeeebcbbbbbbbbcbbcbbbbcccbbbbeeeeeeee
+eeeeeeeeeebbbbbbbcbbcbbbbccccbeeeebeeeeeeeed3222d4243db42dbb424bbccccd22dedeed223dd22eee223bbbd4ddd423bb223ccb224ebeeeeeeeeeeeeeeebbbbbbbcbbcbbbbccccbeeeebeeeee
+eeeeebeeeebbbbbbbcbbcbbbbccceeeecebbeebeee422222d4222244dcbd4224333ce42224dbe34222424bee4223bd2222224db42224ed422433debeeeeeebeeeebbbbbbbcbbcbbbbccceeeecebbeebe
+beeebbbccbccbbbbbcbbcbbbbcccceeecbbeebbbb4443d22d4d4422dbcbbcb324cccce324dbeebbb424ebbbc323cb43d322dcbbbd44dceee424eebbbbeeebbbccbccbbbbbcbbcbbbbcccceeecbbeebbb
+bbcebbbccbcbbbbbbccbccbbbccccbbbccbbbbbbbdcebd22d4cbbdbbbccbccbdbccccbbdccbbbbbbbdcebbbccdcbbdbbbccbccbbbccccbbbcdbbbbbbbbcebbbccbcbbbbbbccbccbbbccccbbbccbbbbbb
+bbcbbbbccccbbbbbbbccccbbbccccbbbccbbbbbbbbcbbd22d4cbbbbbbbccccbbbccccbbbccbbbbbbbbcbbbbccccbbbbbbbccccbbbccccbbbccbbbbbbbbcbbbbccccbbbbbbbccccbbbccccbbbccbbbbbb
+bbcbbbbccbbbbbbbbbbcccbbbccccbbbccbbbbbbbbcbbd22d4bbbbbbbbbcccbbbccccbbbccbbbbbbbbcbbbbccbbbbbbbbbbcccbbbccccbbbccbbbbbbbbcbbbbccbbbbbbbbbbcccbbbccccbbbccbbbbbb
+bbcbbbbccbbbbbbbbbbbcccbbccccbbbccbbbbbbbbcbbbbccbbbbbbbbbbbcccbbccccbbbccbbbbbbbbcbbbbccbbbbbbbbbbbcccbbccccbbbccbbbbbbbbcbbbbccbbbbbbbbbbbcccbbccccbbbccbbbbbb
+bbbcbbbccbbbbbbbbbbbcccbbccccbbbccbbbbbbbbbcbbbccbbbbbbbbbbbcccbbccccbbbccbbbbbbbbbcbbbccbbbbbbbbbbbcccbbccccbbbccbbbbbbbbbcbbbccbbbbbbbbbbbcccbbccccbbbccbbbbbb
+bbbccbcccbbbbeebeeebbecbbccccbbbccbbcbbbbbbccbcccbbbbeebeeebbecbbccccbbbccbbcbbbbbbccbcccbbbbeebeeebbecbbccccbbbccbbcbbbbbbccbcccbbbbeebeeebbecbbccccbbbccbbcbbb
+bbbccccccbbbeeeeeeeeeeeebcccccbbccbbcbbbbbbccccccbbbeeeeeeeeeeeebcccccbbccbbcbbbbbbccccccbbbeeeeeeeeeeeebcccccbbccbbcbbbbbbccccccbbbeeeeeeeeeeeebcccccbbccbbcbbb
+bbbbcccccbbeeeeeeeeeeeeeccccccbccbbccbbbbbbbcccccbbeeeeeeeeeeeeeccccccbccbbccbbbbbbbcccccbbeeeeeeeeeeeeeccccccbccbbccbbbbbbbcccccbbeeeeeeeeeeeeeccccccbccbbccbbb
+bbbbbccccbbbeebeeeeeeebeccccccbccbbcbbbbbbbbbccccbbbeebeeeeeeebeccccccbccbbcbbbbbbbbbccccbbbeebeeeeeeebeccccccbccbbcbbbbbbbbbccccbbbeebeeeeeeebeccccccbccbbcbbbb
+bbbbbcccbbeebbeeeeeebebbccccccbccbcbbbbbbbbbbcccbbeebbeeeeeebebbccccccbccbcbbbbbbbbbbcccbbeebbeeeeeebebbccccccbccbcbbbbbbbbbbcccbbeebbeeeeeebebbccccccbccbcbbbbb
+bbbbbcccbbbbbeebbeebbebbccccccbcccbbbbbbbbbbbcccbbbbbeebbeebbebbccccccbcccbbbbbbbbbbbcccbbbbbeebbeebbebbccccccbcccbbbbbbbbbbbcccbbbbbeebbeebbebbccccccbcccbbbbbb
+bbbbbcccbbbcbebbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbebbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbebbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbebbbbbbbbbbbcccccccbbbbbbbb
+bbbbbcccbbbcbbbbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbbbbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbbbbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbbbbbbbbbbbbbcccccccbbbbbbbb
+bbbbbcccbbbcbcbbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbcccccccbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbcccccccbbbbbbbb
+bbbbbcccbbbcbcbbbbbbbbbbbccccccbbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbccccccbbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbccccccbbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbccccccbbbbbbbbb
+bbbbbcccbbbcbcbbbbbbbbbbbcccccbbbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbcccccbbbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbcccccbbbbbbbbbbbbbbbcccbbbcbcbbbbbbbbbbbcccccbbbbbbbbbb
+bbbbbccbbbbcccbbbbbbbbbbbcccccbbbbbbbbbbbbbbbccbbbbcccbbbbbbbbbbbcccccbbbbbbbbbbbbbbbccbbbbcccbbbbbbbbbbbcccccbbbbbbbbbbbbbbbccbbbbcccbbbbbbbbbbbcccccbbbbbbbbbb
+bbbbbccbbbcccbbbbbbbbbbbbcccccbbbbbbbbbbbbbbbccbbbcccbbbbbbbbbbbbcccccbbbbbbbbbbbbbbbccbbbcccbbbbbbbbbbbbcccccbbbbbbbbbbbbbbbccbbbcccbbbbbbbbbbbbcccccbbbbbbbbbb
+bbbbcccbbbcbbbbbbbbbffbbbcccccbfbbbbbbbbbbbbcccbbbcbbbbbbbbbffbbbcccccbfbbbbbbbbbbbbcccbbbcbbbbbbbbbffbbbcccccbfbbbbbbbbbbbbcccbbbcbbbbbbbbbffbbbcccccbfbbbbbbbb
+bbbbcccbbbcbbbbbbbbbbffbccccccbbffbbbbfbbbbbcccbbbcbbbbbbbbbbffbccccccbbffbbbbfbbbbbcccbbbcbbbbbbbbbbffbccccccbbffbbbbfbbbbbcccbbbcbbbbbbbbbbffbccccccbbffbbbbfb
+bbbbcccbcccbbbbbbbbbbbbbcccccccbbfbbbffbbbbbcccbcccbbbbbbbbbbbbbcccccccbbfbbbffbbbbbcccbcccbbbbbbbbbbbbbcccccccbbfbbbffbbbbbcccbcccbbbbbbbbbbbbbcccccccbbfbbbffb
+ffbbccccccbbbbbbbbfbbbbbcccccccbbbbbbfbbffbbccccccbbbbbbbbfbbbbbcccccccbbbbbbfbbffbbccccccbbbbbbbbfbbbbbcccccccbbbbbbfbbffbbccccccbbbbbbbbfbbbbbcccccccbbbbbbfbb
+bffbcccccbbffbbbbffbbbbfcccccccfbbbbbbbbbffbcccccbbffbbbbffbbbbfcccccccfbbbbbbbbbffbcccccbbffbbbbffbbbbfcccccccfbbbbbbbbbffbcccccbbffbbbbffbbbbfcccccccfbbbbbbbb
+bfffcccccbbbffbbffbbfbffcccccccfbbbfbbbbbfffcccccbbbffbbffbbfbffcccccccfbbbfbbbbbfffcccccbbbffbbffbbfbffcccccccfbbbfbbbbbfffcccccbbbffbbffbbfbffcccccccfbbbfbbbb
+bfffcccbbbbbbbbbfbbfffffcccccccffbffbbfbbfffcccbbbbbbbbbfbbfffffcccccccffbffbbfbbfffcccbbbbbbbbbfbbfffffcccccccffbffbbfbbfffcccbbbbbbbbbfbbfffffcccccccffbffbbfb
+ffffcccfbbbbbbbbbbbfffffcccccccffffbbfffffffcccfbbbbbbbbbbbfffffcccccccffffbbfffffffcccfbbbbbbbbbbbfffffcccccccffffbbfffffffcccfbbbbbbbbbbbfffffcccccccffffbbfff
+ffffcccfbbbfbbfffbbfffffcccccccfffffffffffffcccfbbbfbbfffbbfffffcccccccfffffffffffffcccfbbbfbbfffbbfffffcccccccfffffffffffffcccfbbbfbbfffbbfffffcccccccfffffffff
+ffffcccfbbfffbffffbfffffcccccccfffffffffffffcccfbbfffbffffbfffffcccccccfffffffffffffcccfbbfffbffffbfffffcccccccfffffffffffffcccfbbfffbffffbfffffcccccccfffffffff
+ffffcccfffffffffffffffffcccccccfffffffffffffcccfffffffffffffffffcccccccfffffffffffffcccfffffffffffffffffcccccccfffffffffffffcccfffffffffffffffffcccccccfffffffff
+ffffcccbffffffffffffffffcccccccfffffffffffffcccbffffffffffffffffcccccccfffffffffffffcccbffffffffffffffffcccccccfffffffffffffcccbffffffffffffffffcccccccfffffffff
+ffffcccbffffffffffffffffcccccccfffffffffffffcccbffffffffffffffffcccccccfffffffffffffcccbffffffffffffffffcccccccfffffffffffffcccbffffffffffffffffcccccccfffffffff
+ffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffff
+ffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffff
+ffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffffffffccccffffffffffffffffcccccccfffffffff
+ffffccccbfffffffffffffffcccccccfffffffffffffccccbfffffffffffffffcccccccfffffffffffffccccbfffffffffffffffcccccccfffffffffffffccccbfffffffffffffffcccccccfffffffff
+ffffcccccfffffffffffffffcccccccfffffffffffffcccccfffffffffffffffcccccccfffffffffffffcccccfffffffffffffffcccccccfffffffffffffcccccfffffffffffffffcccccccfffffffff
+ffffcccccfffffffffffffffcccccccfffffffffffffcccccfffffffffffffffcccccccfffffffffffffcccccfffffffffffffffcccccccfffffffffffffcccccfffffffffffffffcccccccfffffffff
+ffffcccccbfffffffffffffbcccccccbffffffffffffcccccbfffffffffffffbcccccccbffffffffffffcccccbfffffffffffffbcccccccbffffffffffffcccccbfffffffffffffbcccccccbffffffff
+ffffcccccbfffffffffffffccccccccbffffffffffffcccccbfffffffffffffccccccccbffffffffffffcccccbfffffffffffffccccccccbffffffffffffcccccbfffffffffffffccccccccbffffffff
+fffbccccccfffffffffffffcccccccccfffffffffffbccccccfffffffffffffcccccccccfffffffffffbccccccfffffffffffffcccccccccfffffffffffbccccccfffffffffffffcccccccccffffffff
+fffbccccccffffffffffffbcccccccccfffffffffffbccccccffffffffffffbcccccccccfffffffffffbccccccffffffffffffbcccccccccfffffffffffbccccccffffffffffffbcccccccccffffffff
+eebcccccccbfffffffffffcccccccceeeeeeeeeeeebcccccccbfffffffffffcccccccceeeeeeeeeeeebcccccccbfffffffffffcccccccceeeeeeeeeeeebcccccccbfffffffffffcccccccceeeeeeeeee
+eeeeeeeecccfffffffffbbccceeeeeeeeeeeeeeeeeeeeeeecccfffffffffbbccceeeeeeeeeeeeeeeeeeeeeeecccfffffffffbbccceeeeeeeeeeeeeeeeeeeeeeecccfffffffffbbccceeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+`;
+            case "image9":
+            case "fondo_ganador":return img`
+dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+dddddddddddddddddddddd33dddddddddddddddddddddddddddddddddddddd33dddddddddddddddddddddddddddddddddddddd33dddddddddddddddddddddddddddddddddddddd33dddddddddddddddd
+ddddddddddddddddddddddd3ddddddddddddddddddddddddddddddddddddddd3ddddddddddddddddddddddddddddddddddddddd3ddddddddddddddddddddddddddddddddddddddd3dddddddddddddddd
+ddddddddddddddddddddd3333dddddddddddddddddddddddddddddddddddd3333dddddddddddddddddddddddddddddddddddd3333dddddddddddddddddddddddddddddddddddd3333ddddddddddddddd
+dddddddddddddddddddd33333ddddddddddddddddddddddddddddddddddd33333ddddddddddddddddddddddddddddddddddd33333ddddddddddddddddddddddddddddddddddd33333ddddddddddddddd
+ddddddddddddddddddd3333333ddddddddddddddddddddddddddddddddd3333333ddddddddddddddddddddddddddddddddd3333333ddddddddddddddddddddddddddddddddd3333333dddddddddddddd
+ddddddddddddddddddd33333d3ddddddddddddddddddddddddddddddddd33333d3ddddddddddddddddddddddddddddddddd33333d3ddddddddddddddddddddddddddddddddd33333d3dddddddddddddd
+ddddddddddddbddddddd3333ddddddddddddddddddddddddddddbddddddd3333ddddddddddddddddddddddddddddbddddddd3333ddddddddddddddddddddddddddddbddddddd3333dddddddddddddddd
+ddddddddddddbdddddd3333333ddddddddddddddddddddddddddbdddddd3333333ddddddddddddddddddddddddddbdddddd3333333ddddddddddddddddddddddddddbdddddd3333333dddddddddddddd
+ddddddddddddbddddd33333333ddddddddddddddddddddddddddbddddd33333333ddddddddddddddddddddddddddbddddd33333333ddddddddddddddddddddddddddbddddd33333333dddddddddddddd
+ddddddddddddbdddd33333333333ddddddddddddddddddddddddbdddd33333333333ddddddddddddddddddddddddbdddd33333333333ddddddddddddddddddddddddbdddd33333333333dddddddddddd
+dd33ddddddddbdd3d3333333333333ddddbddddddd33ddddddddbdd3d3333333333333ddddbddddddd33ddddddddbdd3d3333333333333ddddbddddddd33ddddddddbdd3d3333333333333ddddbddddd
+d33333ddddddbdd333333333333333ddddbdddddd33333ddddddbdd333333333333333ddddbdddddd33333ddddddbdd333333333333333ddddbdddddd33333ddddddbdd333333333333333ddddbddddd
+33333333ddddbddd33333333333333ddddbddddd33333333ddddbddd33333333333333ddddbddddd33333333ddddbddd33333333333333ddddbddddd33333333ddddbddd33333333333333ddddbddddd
+333333333ddddbdddd333333333333ddddbddddd333333333ddddbdddd333333333333ddddbddddd333333333ddddbdddd333333333333ddddbddddd333333333ddddbdddd333333333333ddddbddddd
+d33333333dddddbdddd3333333444444dbbdddd3d33333333dddddbdddd3333333444444dbbdddd3d33333333dddddbdddd3333333444444dbbdddd3d33333333dddddbdddd3333333444444dbbdddd3
+d333333333dddddbb3333333444444444bdddd3dd333333333dddddbb3333333444444444bdddd3dd333333333dddddbb3333333444444444bdddd3dd333333333dddddbb3333333444444444bdddd3d
+33333333ddddddddbb33333333443443bbdddddd33333333ddddddddbb33333333443443bbdddddd33333333ddddddddbb33333333443443bbdddddd33333333ddddddddbb33333333443443bbdddddd
+333333333dddddd333b333333343334bb3ddddd3333333333dddddd333b333333343334bb3ddddd3333333333dddddd333b333333343334bb3ddddd3333333333dddddd333b333333343334bb3ddddd3
+3333b33dddddd33333333333333333bbdddddd333333b33dddddd33333333333333333bbdddddd333333b33dddddd33333333333333333bbdddddd333333b33dddddd33333333333333333bbdddddd33
+3333b3333ddddd333333333333333bbddddddd333333b3333ddddd333333333333333bbddddddd333333b3333ddddd333333333333333bbddddddd333333b3333ddddd333333333333333bbddddddd33
+3333b33b33dddddd333344444333333ddddddd333333b33b33dddddd333344444333333ddddddd333333b33b33dddddd333344444333333ddddddd333333b33b33dddddd333344444333333ddddddd33
+3333b33b33ddddd34444444444333333333ddd333333b33b33ddddd34444444444333333333ddd333333b33b33ddddd34444444444333333333ddd333333b33b33ddddd34444444444333333333ddd33
+3333b3b333dddd444444444443344433333ddd333333b3b333dddd444444444443344433333ddd333333b3b333dddd444444444443344433333ddd333333b3b333dddd444444444443344433333ddd33
+3333bbb3443d3334444444444443444333ddddd33333bbb3443d3334444444444443444333ddddd33333bbb3443d3334444444444443444333ddddd33333bbb3443d3334444444444443444333ddddd3
+3333bb3443334444444444444444344433dddd333333bb3443334444444444444444344433dddd333333bb3443334444444444444444344433dddd333333bb3443334444444444444444344433dddd33
+333bb33333444444444444444444433333333333333bb33333444444444444444444433333333333333bb33333444444444444444444433333333333333bb33333444444444444444444433333333333
+33bb333344444444444444443bb333333333b33333bb333344444444444444443bb333333333b33333bb333344444444444444443bb333333333b33333bb333344444444444444443bb333333333b333
+33b3333433334443443443443bb333443333b33333b3333433334443443443443bb333443333b33333b3333433334443443443443bb333443333b33333b3333433334443443443443bb333443333b333
+33b3b33333344434433444333bb333b44333b33333b3b33333344434433444333bb333b44333b33333b3b33333344434433444333bb333b44333b33333b3b33333344434433444333bb333b44333b333
+3bb3b33333343334333334333bb333b33333b3333bb3b33333343334333334333bb333b33333b3333bb3b33333343334333334333bb333b33333b3333bb3b33333343334333334333bb333b33333b333
+3bbbb33333333433344333333bb333b333333b333bbbb33333333433344333333bb333b333333b333bbbb33333333433344333333bb333b333333b333bbbb33333333433344333333bb333b333333b33
+3bbb333333334433443333333bb333b333333b333bbb333333334433443333333bb333b333333b333bbb333333334433443333333bb333b333333b333bbb333333334433443333333bb333b333333b33
+3b333333333343333333b3333bb33b3333333bbb3b333333333dab333333b3333bb33b3333333bbb3b333333333343333333b3333bb33b3333333bbb3b333333333343333333b3333bb33b3333333bbb
+bb333333333333333333b3333bbb3b333333333bbb33333333d8888addb3b3333bbb3b333333333bbb333333333333333333b3333bbb3b333333333bbb333333333333333333b3333bbb3b333333333b
+3b333333333333333333b3333bbbb333333333333b3333333bbdba888b33b3333bbbb333333333333b333333333333333333b3333dbbb333333333333b333333333333333333b3333bbbb33333333333
+3b333333333333333333b3333bbbb333444333333b333333a8d333dad333b3333bbbb333444333333b333333333333333333d333bbbbb333444333333b333333333333333333b3333bbbb33344433333
+3b444334443333333333b3333bbb3334443333333b4443db88d333bb3333b3333bbb3334443333333b444334443333333333ad3dabbb3334443333333b444334443333333333b3333bbb333444333333
+44444433444333333333b3333bbb33444334444444444dada8d3d8888b33b333badb3344ba344ab444444dab4443333aad33b33a8bbb3344ba34444444444433444333333333b3333bbb334443344444
+44443333b44433333333b3333bbb33333444444444443ab3a8dbbbba88b3b3bba888a33da8bdb8abb44bba888ad4dba8888ab3a8888b3dbaa8a4444444443333b44433333333b3333bbb333334444444
+44444443b33333333b33b3333bbb3333444444444444b843a88bd333d88db33d3ba8b333b8ab4b8a444dd44b8a33d8a3babdb33a8bbb3b8bda8b444444444443b33333333b33b3333bbb333344444444
+44444444443333333b33b3333bbbb344443444444444aa44a8ddd3333b8bb33d3ba8b344b8b44d8a4444b44d8a33d8a33db3b33a8bbbbb8b4da8d44444444444443333333b33b3333bbbb34444344444
+44444344443333333b33b3333bbb4444b433443444448a44a8ddb3333b8bb33abba8b444b8b34d8a4444ab4d8a33d8a33aa3b33a8bbb4b8bb4ad443444444344443333333b33b3333bbb4444b4334434
+3444333bb3bb33333b33b3333bbbb444b3344333344d8a3ba8ddddbbdbabb3bd3da8b444b8b44d8a344bb3db8abbda88ba8ad33a8bbbbb8bdbd443333444333bb3bb33333b33b3333bbbb444b3344333
+33b4333bb3b333333bb3bb333bbbb333bb33333333b488dbaabdd3333da3bdad3ba8b333b8b33d8a33bad33d8ab333b8dba8ab3a8bbbbb8abb33333333b4333bb3b333333bb3bb333bbbb333bb333333
+33b3333bbbb3333333bbbb333bbbb333bb33333333b3a8adbbbdddbbdbbbbbad3ba8b333b8b33d8a33d8d33d8ab333dd33b8ab3a8bbbbb8bbb33333333b3333bbbb3333333bbbb333bbbb333bb333333
+33b3333bb3333333333bbb333bbbb333bb33333333b3d88ab33dd333da3bba8b3ba8b333b8b33d8a33b8a33b8a3333b333b8ab3a8bbbbb8bbb33333333b3333bb3333333333bbb333bbbb333bb333333
+33b3333bb33333333333bbb33bbbb333bb33333333b33b88bd3dd33db333bb8adba8bd33a8a33d8ad3d88bdb8ad33b888ababbda8addbaaabd3d333333b3333bb33333333333bbb33bbbb333bb333333
+333b333bb33333333333bbb33bbbb333bb333333333b33da8aaaabbd3333bba8bbd8a333b8b333aad33b8b3daad3badba8bdbbdbaadbb3db8ad33333333b333bb33333333333bbb33bbbb333bb333333
+333bb3bbb3333443444334b33bbbb333bb33b333333bb3bbdbabd443444334bd3bbdb333bb33b333333bd3bbdd33d4434d4334b33dbbb333db33b333333bb3bbb3333443444334b33bbbb333bb33b333
+333bbbbbb3334444444444443bbbbb33bb33b333333bbbbbb3334444444444443bbbbb33bb33b333333bbbbbb3334444444444443bbbbb33bb33b333333bbbbbb3334444444444443bbbbb33bb33b333
+3333bbbbb334444444444444bbbbbb3bb33bb3333333bbbbb334444444444444bbbbbb3bb33bb3333333bbbbb334444444444444bbbbbb3bb33bb3333333bbbbb334444444444444bbbbbb3bb33bb333
+33333bbbb333443444444434bbbbbb3bb33b333333333bbbb333443444444434bbbbbb3bb33b333333333bbbb333443444444434bbbbbb3bb33b333333333bbbb333443444444434bbbbbb3bb33b3333
+33333bbb3344334444443433bbbbbb3bb3b3333333333bbb3344334444443433bbbbbb3bb3b3333333333bbb3344334444443433bbbbbb3bb3b3333333333bbb3344334444443433bbbbbb3bb3b33333
+33333bbb3333344334433433bbbbbb3bbb33333333333bbb3333344334433433bbbbbb3bbb33333333333bbb3333344334433433bbbbbb3bbb33333333333bbb3333344334433433bbbbbb3bbb333333
+33333bbb333b3433333333333bbbbbbb3333333333333bbb333b3433333333333bbbbbbb3333333333333bbb333b3433333333333bbbbbbb3333333333333bbb333b3433333333333bbbbbbb33333333
+33333bbb333b3333333333333bbbbbbb3333333333333bbb333b3333333333333bbbbbbb3333333333333bbb333b3333333333333bbbbbbb3333333333333bbb333b3333333333333bbbbbbb33333333
+33333bbb333b3b33333333333bbbbbbb3333333333333bbb333b3b33333333333bbbbbbb3333333333333bbb333b3b33333333333bbbbbbb3333333333333bbb333b3b33333333333bbbbbbb33333333
+33333bbb333b3b33333333333bbbbbb33333333333333bbb333b3b33333333333bbbbbb33333333333333bbb333b3b33333333333bbbbbb33333333333333bbb333b3b33333333333bbbbbb333333333
+33333bbb333b3b33333333333bbbbb333333333333333bbb333b3b33333333333bbbbb333333333333333bbb333b3b33333333333bbbbb333333333333333bbb333b3b33333333333bbbbb3333333333
+33333bb3333bbb33333333333bbbbb333333333333333bb3333bbb33333333333bbbbb333333333333333bb3333bbb33333333333bbbbb333333333333333bb3333bbb33333333333bbbbb3333333333
+33333bb333bbb333333333333bbbbb333333333333333bb333bbb333333333333bbbbb333333333333333bb333bbb333333333333bbbbb333333333333333bb333bbb333333333333bbbbb3333333333
+3333bbb333b333333333dd333bbbbb3d333333333333bbb333b333333333dd333bbbbb3d333333333333bbb333b333333333dd333bbbbb3d333333333333bbb333b333333333dd333bbbbb3d33333333
+3333bbb333b3333333333dd3bbbbbb33dd3333d33333bbb333b3333333333dd3bbbbbb33dd3333d33333bbb333b3333333333dd3bbbbbb33dd3333d33333bbb333b3333333333dd3bbbbbb33dd3333d3
+3333bbb3bbb3333333333333bbbbbbb33d333dd33333bbb3bbb3333333333333bbbbbbb33d333dd33333bbb3bbb3333333333333bbbbbbb33d333dd33333bbb3bbb3333333333333bbbbbbb33d333dd3
+dd33bbbbbb33333333d33333bbbbbbb333333d33dd33bbbbbb33333333d33333bbbbbbb333333d33dd33bbbbbb33333333d33333bbbbbbb333333d33dd33bbbbbb33333333d33333bbbbbbb333333d33
+3dd3bbbbb33dd3333dd3333dbbbbbbbd333333333dd3bbbbb33dd3333dd3333dbbbbbbbd333333333dd3bbbbb33dd3333dd3333dbbbbbbbd333333333dd3bbbbb33dd3333dd3333dbbbbbbbd33333333
+3dddbbbbb333dd33dd33d3ddbbbbbbbd333d33333dddbbbbb333dd33dd33d3ddbbbbbbbd333d33333dddbbbbb333dd33dd33d3ddbbbbbbbd333d33333dddbbbbb333dd33dd33d3ddbbbbbbbd333d3333
+3dddbbb333333333d33dddddbbbbbbbdd3dd33d33dddbbb333333333d33dddddbbbbbbbdd3dd33d33dddbbb333333333d33dddddbbbbbbbdd3dd33d33dddbbb333333333d33dddddbbbbbbbdd3dd33d3
+ddddbbbd33333333333dddddbbbbbbbdddd33dddddddbbbd33333333333dddddbbbbbbbdddd33dddddddbbbd33333333333dddddbbbbbbbdddd33dddddddbbbd33333333333dddddbbbbbbbdddd33ddd
+ddddbbbd333d33ddd33dddddbbbbbbbdddddddddddddbbbd333d33ddd33dddddbbbbbbbdddddddddddddbbbd333d33ddd33dddddbbbbbbbdddddddddddddbbbd333d33ddd33dddddbbbbbbbddddddddd
+ddddbbbd33ddd3dddd3dddddbbbbbbbdddddddddddddbbbd33ddd3dddd3dddddbbbbbbbdddddddddddddbbbd33ddd3dddd3dddddbbbbbbbdddddddddddddbbbd33ddd3dddd3dddddbbbbbbbddddddddd
+ddddbbbdddddddddddddddddbbbbbbbdddddddddddddbbbdddddddddddddddddbbbbbbbdddddddddddddbbbdddddddddddddddddbbbbbbbdddddddddddddbbbdddddddddddddddddbbbbbbbddddddddd
+ddddbbb3ddddddddddddddddbbbbbbbdddddddddddddbbb3ddddddddddddddddbbbbbbbdddddddddddddbbb3ddddddddddddddddbbbbbbbdddddddddddddbbb3ddddddddddddddddbbbbbbbddddddddd
+ddddbbb3ddddddddddddddddbbbbbbbdddddddddddddbbb3ddddddddddddddddbbbbbbbdddddddddddddbbb3ddddddddddddddddbbbbbbbdddddddddddddbbb3ddddddddddddddddbbbbbbbddddddddd
+ddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbddddddddd
+ddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbddddddddd
+ddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbdddddddddddddbbbbddddddddddddddddbbbbbbbddddddddd
+ddddbbbb3dddddddddddddddbbbbbbbdddddddddddddbbbb3dddddddddddddddbbbbbbbdddddddddddddbbbb3dddddddddddddddbbbbbbbdddddddddddddbbbb3dddddddddddddddbbbbbbbddddddddd
+ddddbbbbbdddddddddddddddbbbbbbbdddddddddddddbbbbbdddddddddddddddbbbbbbbdddddddddddddbbbbbdddddddddddddddbbbbbbbdddddddddddddbbbbbdddddddddddddddbbbbbbbddddddddd
+ddddbbbbbdddddddddddddddbbbbbbbdddddddddddddbbbbbdddddddddddddddbbbbbbbdddddddddddddbbbbbdddddddddddddddbbbbbbbdddddddddddddbbbbbdddddddddddddddbbbbbbbddddddddd
+ddddbbbbb3ddddddddddddd3bbbbbbb3ddddddddddddbbbbb3ddddddddddddd3bbbbbbb3ddddddddddddbbbbb3ddddddddddddd3bbbbbbb3ddddddddddddbbbbb3ddddddddddddd3bbbbbbb3dddddddd
+ddddbbbbb3dddddddddddddbbbbbbbb3ddddddddddddbbbbb3dddddddddddddbbbbbbbb3ddddddddddddbbbbb3dddddddddddddbbbbbbbb3ddddddddddddbbbbb3dddddddddddddbbbbbbbb3dddddddd
+ddd3bbbbbbdddddddddddddbbbbbbbbbddddddddddd3bbbbbbdddddddddddddbbbbbbbbbdddddffffff3bbbbbbdddddddddddddbbbbbbbbbddddddddddd3bbbbbbdddddddddddddbbbbbbbbbdddddddd
+ddd3bbbbbbdddddddddddd3bbbbbbbbbddddddddddd3bbbbbbdddddddddddd3bbbbbbbbbdddffeeeef2fbbbbbbdddddddddddd3bbbbbbbbbddddddddddd3bbbbbbdddddddddddd3bbbbbbbbbdddddddd
+443bbbbbbb3dddddddddddbbbbbbbb4444444444443bbbbbbb3dddddddddddbbbbbbbb4444ffeeeef222fbbbbb3dddddddf44ffffbbbbb4444444444443bbbbbbb3dddddddddddbbbbbbbb4444444444
+44444444bbbddddddddd33bbb44444444444444444444444bbbddddddddd33bbb444444444feeeffeeeef444bbbddddddf45545fbff444444444444444444444bbbddddddddd33bbb444444444444444
+44444444444444444444444444444444444444444444444444444444444444444444444444ffffee2222ef44444444444f55554e33bf44444444444444444444444444444444444fffccc44444444444
+44444444444444444444444444444444444444444444444444444444444444444444444444fe222ffffe2f44444444444fe444e3333bf44444444444444444444444444444444ff555555ff444444444
+4444444444444444444444444444444444444444444444444444444444444444444444444fffffffeeefff44444444444f3333333333f44444444444444444444444444444444f555555555f44444444
+44444444444444444444444444444444444444444444fff4fffff44444444444444444444ffe44ebf44eef4444444444f33ee3be3333f4444444444444444444444444444444f55555555555c4444444
+4444444444444444444444444444444444444444444fffffccccff4444444444444444444fee4d41fddef44444444444f33eeeff3333f4444444444444444444444444444444f55bd5555555c4444444
+4444444444444444444444444444444444444444444ffffbccccccf4444444444444444444feee4ddddf444444444444f3eeefbfbbbbf4444444444444444444444444444444f5d44b5555555f444444
+4444444444444444444444444444444444444444444fffc3ccccccf44444444444444444444ffee444ef4444444444444fe44f1ebbbbf444444444444444444fffff44444444f5b444cc55555f444444
+44444444444444444444fffffff44444444444444444f33ccccccccf444444444444444444444dde222f44444444444444f4444fbbbbff444444444444444fffffffff444444fff44cbcb555bf444444
+444444444444444444444fffffff4444444444444444fffccccc4ccf44444444444444444444edde222f44444444444444feeefffbbbbf44444444444444fffcffffff4444444ffddc1ebbbbbc444444
+444444444444444444f44ffffffff444444444444444ffffccc44eff44444444444444444444feef455f44444444444444fddde44fbbf444444444444444ffcfffcffff4444444fdddd4fbbbbc444444
+444444eeeeeee44444ffffff111fff44444444444444ff44fbf44eff444444444444444444444ffffff444444444444444fddde44eff44444444444444ffccfffccffcf4444444f444eee4bbc4444444
+4444eeeeeeeeee4444fffff11111ff444444444444444f4d41fddff44444444444444444444444fff4444444444444444fbdbdbeebf444444444444444fffffeffffccf4444444f999edd4ff44444444
+4444eeeeedddde4444fffff11ff11f444444444444444fff4ddddf4444444444444444444444444444444444444444444ff1d1d1dff4444444444444444fffeefffffff4444444f999eddef444444444
+444eeeedddffdd4444fffff111f11f4444444444444444fee444ef444444444444444444444444444444444444444444444ffbbff4444444444444444444ffeefbfeeff444444f33b3beebf444444444
+444eeeeddf1eff44444ffff11ff11f44444444444444444dde333f44444444444444444444444444444444444444444444444444444444444444444444444f44f1e4ef4444444ff3b3b3bff444444444
+4444eeeddf1efd44444fffff1111ff4444444444444444edde333f44444444444444444444444444444444444444444444444444444444444444444444444f4444efff444444444ffbbff44444444444
+4444eeedddffdd444444fffffffff44444444444444444feef666f44444444444444444444444444444444444444444444444444444444444444444444444ffeeeeef444444444444444444444444444
+44444eeeddddd44444444fffff111444444444444444444ffffff444444444444444444444444444444444444444444444444444444444444444444444444f777e44e444444444444444444444444444
+444444111111144444444ff11f1f14444444444444444444fff44444444444444444444444444444444444444444444444444444444444444444444444444f777e44e444444444444444444444444444
+44444111dd11144444444ff11ffff444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444f666feef444444444444444444444444444
+44444111dd111444444444ffffff44444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444ffffff4444444444444444444444444444
+44444888888884444444444fff444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444fff44444444444444444444444444444
+4444448888884444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444
+4444444fff444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444
+4444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444
+4444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444
+4444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444
+4444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444
+4444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444444
+`;
+            case "image11":
+            case "muercielago_izquierda":return img`
+. . f f f . . . . . . . . . . . 
+f f f c c . . . . . . . . f f f 
+f f c c . . c c . . . f c b b c 
+f f c 3 c c 3 c c f f b b b c . 
+f f b 3 b c 3 b c f b b c c c . 
+. c b b b b b b c f b c b c c . 
+. c b b b b b b c b b c b b c . 
+c b 1 b b b 1 b b b c c c b c . 
+c b b b b b b b b c c c c c . . 
+f b c b b b c b b b b f c . . . 
+f b 1 f f f 1 b b b b f c c . . 
+. f b b b b b b b b c f . . . . 
+. . f b b b b b b c f . . . . . 
+. . . f f f f f f f . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`;
+            case "image20":
+            case "myImage0":return img`
+........fffff.................
+......ff66cc6fff..............
+......fccccbcbcf..............
+....ff66cccbbc6f..............
+....fcccbbbbc66f.....ffffff...
+..ffccc2ccbbcccf...ffb6666f...
+.fcccb22ccbccccf..f6bb666f....
+.fcbcc22cccccc6f.fbbcf66f.....
+..ffcccccccccc6f.f6bf.ff......
+...dfccccccccccffcbbf.........
+..ffbccccccccccffcbbf.........
+..fcbccffccccc6ffccbcf........
+..fffffcccccc6f..f6bccff......
+......fcccccc6f..fbbcbccff....
+.....fccbbcccf....fbc6bcccf...
+.....fccbbc6f......f6cb6ccbf..
+....fbccbcc6f.......ff6ccbbbf.
+....fcbccc6f..........fcbbbbf.
+....fcbcccccf........f66cbbbf.
+....fcbccccc6ff....ffbbbbbcbf.
+....fcbccccc6bbffff6bbbccccf..
+....fccccccbbbb6bbb66ccccccf..
+.....fcccccccbb6ccccccccccf...
+.....fccccccccccccccffffff....
+......ffcccccccccfff..........
+........fffffffff.............
+`;
+            case "image19":
+            case "myImage":return img`
+.................fffff........
+..............fff6cc66ff......
+..............fcbcbccccf......
+..............f6cbbccc66ff....
+...ffffff.....f66cbbbbcccf....
+...f6666bff...fcccbbcc2cccff..
+....f666bb6f..fccccbcc22bcccf.
+.....f66fcbbf.f6cccccc22ccbcf.
+......ff.fb6f.f6ccccccccccff..
+.........fbbcffccccccccccfd...
+.........fbbcffccccccccccbff..
+........fcbccff6cccccffccbcf..
+......ffccb6f..f6ccccccfffff..
+....ffccbcbbf..f6ccccccf......
+...fcccb6cbf....fcccbbccf.....
+..fbcc6bc6f......f6cbbccf.....
+.fbbbcc6ff.......f6ccbccbf....
+.fbbbbcf..........f6cccbcf....
+.fbbbc66f........fcccccbcf....
+.fbcbbbbbff....ff6cccccbcf....
+..fccccbbb6ffffbb6cccccbcf....
+..fcccccc66bbb6bbbbccccccf....
+...fcccccccccc6bbcccccccf.....
+....ffffffccccccccccccccf.....
+..........fffcccccccccff......
+.............fffffffff........
+`;
+            case "image12":
+            case "caracol_izquierda":return img`
+.............ccfff..............
+...........ccddbcf..............
+..........ccddbbf...............
+..........fccbbcf...............
+.....fffffccccccff.........ccc..
+...ffbbbbbbbcbbbbcfff....ccbbc..
+..fbbbbbbbbcbcbbbbcccff.cdbbc...
+ffbbbbbbffbbcbcbbbcccccfcdbbf...
+fbcbbb11ff1bcbbbbbcccccffbbf....
+fbbb11111111bbbbbcccccccbbcf....
+.fb11133cc11bbbbcccccccccccf....
+..fccc31c111bbbcccccbdbffbbcf...
+...fc13c111cbbbfcddddcc..fbbf...
+....fccc111fbdbbccdcc.....fbbf..
+........ccccfcdbbcc........fff..
+.............fffff..............
+`;
+            case "image21":
+            case "myImage2":return img`
+e 4 4 4 4 4 4 4 4 
+e 4 e 4 . e 4 e 4 
+e 4 . e 4 4 . e 4 
+e 4 . e 4 4 . e 4 
+e 4 e 4 . e 4 e 4 
+e 4 4 4 4 4 4 4 4 
+. . . e 4 4 . . . 
+. . . e 4 4 . . . 
+. . . e 4 4 . . . 
+. . . e 4 4 . . . 
+e 4 4 4 4 4 . . . 
+. . . e 4 4 . . . 
+. . . e 4 4 . . . 
+e 4 4 4 4 4 . . . 
+`;
+            case "image7":
+            case "myImage1":return img`
+. e 2 2 2 . . e 2 2 2 . 
+e 2 2 3 3 2 e 2 2 3 3 2 
+e 2 2 2 2 3 2 2 2 2 2 3 
+e 2 2 2 2 2 2 2 2 2 2 2 
+e 2 2 2 2 2 2 2 2 2 2 2 
+. e 2 2 2 2 2 2 2 2 2 . 
+. . e 2 2 2 2 2 2 2 . . 
+. . . e 2 2 2 2 2 . . . 
+. . . . e 2 2 2 . . . . 
+. . . . . e 2 . . . . . 
+`;
+            case "image22":
+            case "myImage3":return img`
+. . . . . . . . . . 
+. . d d d d b b . . 
+. d d d d b b b b . 
+. b b 4 4 4 4 b b . 
+. b b 4 5 5 4 b b . 
+. b b 4 5 5 4 b b . 
+. b b 4 4 4 4 d d . 
+. b b d e e d d d . 
+. . b d e e d d . . 
+. . . . e e . . . . 
+. . . . e e . . . . 
+`;
+            case "image6":
+            case "fondo_nivel_1":return img`
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbccbbbbbbbbbcbbbbbbbbbbbbbbbbbbbbbbbbbbbbccbbbbbbbbbcbbbbbbbbbbbbbbbbbbbbbbbbbbbbccbbbbbbbbbcbbbbbbbbbbbbbbbbbbbbbbbbbbbbccbbbbbbbbbcbbbbbbbbbbbbbbbbbbbbbbbbb
+bcccbbbbbbbbbccbbbbbbbbbbbbbbbbbbbbbbbcbbcccbbbbbbbbbccbbbbbbbbbbbbbbbbbbbbbbbcbbcccbbbbbbbbbccbbbbbbbbbbbbbbbbbbbbbbbcbbcccbbbbbbbbbccbbbbbbbbbbbbbbbbbbbbbbbcb
+bbcbbccbbbccbbccbbbbccbbbbbbbbbbbbbbbbccbbcbbccbbbccbbccbbbbccbbbbbbbbbbbbbbbbccbbcbbccbbbccbbccbbbbccbbbbbbbbbbbbbbbbccbbcbbccbbbccbbccbbbbccbbbbbbbbbbbbbbbbcc
+ccccccbbcbbccbccbbcbccbbbbbbbbbbbbbbccccccccccbbcbbccbccbbcbccbbbbbbbbbbbbbbccccccccccbbcbbccbccbbcbccbbbbbbbbbbbbbbccccccccccbbcbbccbccbbcbccbbbbbbbbbbbbbbcccc
+cccccbbbccbcccccbccccbbbbbbbbbbbbbcccccccccccbbbccbcccccbccccbbbbbbbbbbbbbcccccccccccbbbccbcccccbccccbbbbbbbbbbbbbcccccccccccbbbccbcccccbccccbbbbbbbbbbbbbcccccc
+cccccbccccccccccccccbbbcbbbbbbcccbbbcccccccccbccccccccccccccbbbcbbbbbbcccbbbcccccccccbccccccccccccccbbbcbbbbbbcccbbbcccccccccbccccccccccccccbbbcbbbbbbcccbbbcccc
+ccccccccccccccccccccccccbbcccbbbccbbbcccccccccccccccccccccccccccbbcccbbbccbbbcccccccccccccccccccccccccccbbcccbbbccbbbcccccccccccccccccccccccccccbbcccbbbccbbbccc
+cccccccccccccccccccccccbbcccccbbcccccccccccccccccccccccccccccccbbcccccbbcccccccccccccccccccccccccccccccbbcccccbbcccccccccccccccccccccccccccccccbbcccccbbcccccccc
+ccbccccccccccccccccccccbcccccccbccccccccccbccccccccccccccccccccbcccccccbccccccccccbccccccccccccccccccccbcccccccbccccccccccbccccccccccccccccccccbcccccccbcccccccc
+ccbccccccccccccccccccccccbccccccccccccccccbccccccccccccccccccccccbccccccccccccccccbccccccccccccccccccccccbccccccccccccccccbccccccccccccccccccccccbcccccccccccccc
+ccbccccccccccccccccccccccbbcccccccccccccccbccccccccccccccccccccccbbcccccccccccccccbccccccccccccccccccccccbbcccccccccccccccbccccccccccccccccccccccbbccccccccccccc
+ccbcccccccfbbccccccccffccbbbccccccccccccccbcccccccfbbccccccccffccbbbccccccccccccccbcccccccfbbccccccccffccbbbccccccccccccccbcccccccfbbccccccccffccbbbcccccccccccc
+ccbccccccffcbbccccccccfcccbbccccccccccccccbccccccfffbbccccccfffcccbbccccccccccccccbccccccfffbbccccccfffcccbbccccccccccccccbccccccfffbbccccccfffcccbbcccccccccccc
+cbbcccfccffccbbbcfccccffccbbcccccccccccccbbcccfccffccbbbcfccccffccbbcccccccccccccbbcccfccffccbbbcfccccffccbbcccccccccccccbbcccfccffccbbbcfccccffccbbcccccccccccc
+cbbccccfccfccfbbbffcccffccbbbccccccccccccbbccccfccfccfbbbffcccffccbbbccccccccccccbbccccfccfccfbbbffcccffccbbbccccccccccccbbccccfccfccfbbbffcccffccbbbccccccccccc
+cbbccccffffcffcbbffcccfccccbbccccccccccccbbccccffffcffcbbffcccfccccbbccccccccccccbbccccffffcffcbbffcccfccccbbccccccccccccbbccccffffcffcbbffcccfccccbbccccccccccc
+bbbccccffffcffcbbffccffccfcbbbccfcccccccbbbccccffffcffcbbffccffccfcbbbccfcccccccbbbccccffffcffcbbffccffccfcbbbccfcccccccbbbccccffffcffcbbffccffccfcbbbccfccccccc
+bbbccccffffcfffbbbfccfffffcbbbccfffcccccbbbccccffffcfffbbbfccfffffcbbbccfffcccccbbbccccffffcfffbbbfccfffffcbbbccfffcccccbbbccccffffcfffbbbfccfffffcbbbccfffccccc
+bbbccccffffcffffbbfccffffccbbbfcffccccccbbbccccffffcffffbbfccffffccbbbfcffccccccbbbccccffffcffffbbfccffffccbbbfcffccccccbbbccccffffcffffbbfccffffccbbbfcffcccccc
+bbbccccfffcfffffbbbccffffcfbbbffffccffccbbbccccfffcfffffbbbccffffcfbbbffffccffccbbbccccfffcfffffbbbccffffcfbbbffffccffccbbbccccfffcfffffbbbccffffcfbbbffffccffcc
+bbbccccfffcffffffbbccffffcfbbbbffffcfffcbbbccccfffcffffffbbccffffcfbbbbffffcfffcbbbccccfffcffffffbbccffffcfbbbbffffcfffcbbbccccfffcffffffbbccffffcfbbbbffffcfffc
+bbfccccffccfffffffbbffffccfbbbbffffcffffbbfccccffccfffffffbbffffccfbbbbffffcffffbbfccccffccfffffffbbffffccfbbbbffffcffffbbfccccffccfffffffbbffffccfbbbbffffcffff
+bbffcccccfffffffffbbbfffcfffbbbffffcffffbbffcccccfffffffffbbbfffcfffbbbffffcffffbbffcccccfffffffffbbbfffcfffbbbffffcffffbbffcccccfffffffffbbbfffcfffbbbffffcffff
+bbffccccffffffffffcbbbbccfffbbbffffcfffbbbffccccffffffffffcbbbbccfffbbbffffcfffbbbffccccffffffffffcbbbbccfffbbbffffcfffbbbffccccffffffffffcbbbbccfffbbbffffcfffb
+bbffcccfffffffffffccbbbbffffbbbbfffcfffbbbffcccfffffffffffccbbbbffffbbbbfffcfffbbbffcccfffffffffffccbbbbffffbbbbfffcfffbbbffcccfffffffffffccbbbbffffbbbbfffcfffb
+bbffcccfffffffffffccbbbbbbffbbbbfffcfffbbbffcccfffffffffffccbbbbbbffbbbbfffcfffbbbffcccfffffffffffccbbbbbbffbbbbfffcfffbbbffcccfffffffffffccbbbbbbffbbbbfffcfffb
+bffffccffffffffffccccbbbbbbbbbbbbfffcffbbffffccffffffffffccccbbbbbbbbbbbbfffcffbbffffccffffffffffccccbbbbbbbbbbbbfffcffbbffffccffffffffffccccbbbbbbbbbbbbfffcffb
+bffffcccfffffffffccfffffbbbbbbbbbfffcffbbffffcccfffffffffccfffffbbbbbbbbbfffcffbbffffcccfffffffffccfffffbbbbbbbbbfffcffbbffffcccfffffffffccfffffbbbbbbbbbfffcffb
+bffffccccffffffffccffffffbbbbbbbbfffcfbbbffffccccffffffffccffffffbbbbbbbbfffcfbbbffffccccffffffffccffffffbbbbbbbbfffcfbbbffffccccffffffffccffffffbbbbbbbbfffcfbb
+bffffcccccffffffcccfffffffbbbbbbbfffcbbbbffffcccccffffffcccfffffffbbbbbbbfffcbbbbffffcccccffffffcccfffffffbbbbbbbfffcbbbbffffcccccffffffcccfffffffbbbbbbbfffcbbb
+ccfffffcccccffffcccfffffffffbbbbbfffbbbbccfffffcccccffffcccfffffffffbbbbbfffbbbbccfffffcccccffffcccfffffffffbbbbbfffbbbbccfffffcccccffffcccfffffffffbbbbbfffbbbb
+fcfffffcccccccfcccffffffffffbbbbbffbbbbffcfffffcccccccfcccffffffffffbbbbbffbbbbffcfffffcccccccfcccffffffffffbbbbbffbbbbffcfffffcccccccfcccffffffffffbbbbbffbbbbf
+fcffffffccccccccccffffffffffbbbbbffbbbfffcffffffccccccccccffffffffffbbbbbffbbbfffcffffffccccccccccffffffffffbbbbbffbbbfffcffffffccccccccccffffffffffbbbbbffbbbff
+fcffffffcccccccccfffffffffffbbbbbffbbffffcffffffcccccccccfffffffffffbbbbbffbbffffcffffffcccccccccfffffffffffbbbbbffbbffffcffffffcccccccccfffffffffffbbbbbffbbfff
+fccfffffcccccccfffffffffffffbbbbbffbbcfffccfffffcccccccfffffffffffffbbbbbffbbcfffccfffffcccccccfffffffffffffbbbbbffbbcfffccfffffcccccccfffffffffffffbbbbbffbbcff
+ffccffffccccccffffffffffffffbbbbbffbbcffffccffffccccccffffffffffffffbbbbbffbbcffffccffffccccccffffffffffffffbbbbbffbbcffffccffffccccccffffffffffffffbbbbbffbbcff
+ffcccfffccccccffffffffffffffbbbbbfbbbccfffcccfffccccccffffffffffffffbbbbbfbbbccfffcccfffccccccffffffffffffffbbbbbfbbbccfffcccfffccccccffffffffffffffbbbbbfbbbccf
+ffffccccccccccfffffffffffffbbbbbbfbbbfcfffffccccccccccfffffffffffffbbbbbbfbbbfcfffffccccccccccfffffffffffffbbbbbbfbbbfcfffffccccccccccfffffffffffffbbbbbbfbbbfcf
+ffffccccccccccfffffffffffffbbbbbbbbbffcfffffccccccccccfffffffffffffbbbbbbbbbffcfffffccccccccccfffffffffffffbbbbbbbbbffcfffffccccccccccfffffffffffffbbbbbbbbbffcf
+ffffffccccccccfffffffffffffbbbbbbbbbffccffffffccccccccfffffffffffffbbbbbbbbbffccffffffccccccccfffffffffffffbbbbbbbbbffccffffffccccccccfffffffffffffbbbbbbbbbffcc
+cfffffffccccccffffffffffffbbbbbbbbbffffccfffffffccccccffffffffffffbbbbbbbbbffffccfffffffccccccffffffffffffbbbbbbbbbffffccfffffffccccccffffffffffffbbbbbbbbbffffc
+ccfffffffcccccffffffffffffbbbbbbbbbfffffccfffffffcccccffffffffffffbbbbbbbbbfffffccfffffffcccccffffffffffffbbbbbbbbbfffffccfffffffcccccffffffffffffbbbbbbbbbfffff
+ccfffffffcccccffffffffffffbbbbbbbbffffffccfffffffcccccffffffffffffbbbbbbbbffffffccfffffffcccccffffffffffffbbbbbbbbffffffccfffffffcccccffffffffffffbbbbbbbbffffff
+fcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbffffff
+fcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbffffff
+fcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbffffff
+fcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbfffffffcfffffffcccccfffffffffffbbbbbbbbbffffff
+fccffffffcccccfffffffffffbbbbbbbbffffffffccffffffcccccfffffffffffbbbbbbbbffffffffccffffffcccccfffffffffffbbbbbbbbffffffffccffffffcccccfffffffffffbbbbbbbbfffffff
+fccffffffcccccfffffffffffbbbbbbbbffffffffccffffffcccccfffffffffffbbbbbbbbffffffffccffffffcccccfffffffffffbbbbbbbbffffffffccffffffcccccfffffffffffbbbbbbbbfffffff
+cccffffffcccccfffffffffffbbbbbbbbfffffffcccffffffcccccfffffffffffbbbbbbbbfffffffcccffffffcccccfffffffffffbbbbbbbbfffffffcccffffffcccccfffffffffffbbbbbbbbfffffff
+ccfffffffcccccfffffffffffbbbbbbbbfffffffccfffffffcccccfffffffffffbbbbbbbbfffffffccfffffffcccccfffffffffffbbbbbbbbfffffffccfffffffcccccfffffffffffbbbbbbbbfffffff
+ccfffffffccccccffffffffffbbbbbbbbfffffffccfffffffccccccffffffffffbbbbbbbbfffffffccfffffffccccccffffffffffbbbbbbbbfffffffccfffffffccccccffffffffffbbbbbbbbfffffff
+ccfffffffccccccffffffffffbbbbbbbbfffffffccfffffffccccccffffffffffbbbbbbbbfffffffccfffffffccccccffffffffffbbbbbbbbfffffffccfffffffccccccffffffffffbbbbbbbbfffffff
+ccfffffffccccccffffffffffbbbbbbbffffffffccfffffffccccccffffffffffbbbbbbbffffffffccfffffffccccccffffffffffbbbbbbbffffffffccfffffffccccccffffffffffbbbbbbbffffffff
+cffffffffccccccffffffffffbbbbbbbfffffffccffffffffccccccffffffffffbbbbbbbfffffffccffffffffccccccffffffffffbbbbbbbfffffffccffffffffccccccffffffffffbbbbbbbfffffffc
+cffffffffccccccffffffffffbbbbbbbffffffcccffffffffccccccffffffffffbbbbbbbffffffcccffffffffccccccffffffffffbbbbbbbffffffcccffffffffccccccffffffffffbbbbbbbffffffcc
+cffffffffccccccffffffffffbbbbbbbffffffcccffffffffccccccffffffffffbbbbbbbffffffcccffffffffccccccffffffffffbbbbbbbffffffcccffffffffccccccffffffffffbbbbbbbffffffcc
+fffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffccc
+fffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffccc
+fffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffcccfffffffffcccccccfffffffffbbbbbbbfffffccc
+fffffffffccccccccffffffffbbbbbbbffffccccfffffffffccccccccffffffffbbbbbbbffffccccfffffffffccccccccffffffffbbbbbbbffffccccfffffffffccccccccffffffffbbbbbbbffffcccc
+fffffffffccccccccffffffffbbbbbbbffffccccfffffffffccccccccffffffffbbbbbbbffffccccfffffffffccccccccffffffffbbbbbbbffffccccfffffffffccccccccffffffffbbbbbbbffffcccc
+fffffffffccccccccffffffffbbbbbbbffffcccffffffffffccccccccffffffffbbbbbbbffffcccffffffffffccccccccffffffffbbbbbbbffffcccffffffffffccccccccffffffffbbbbbbbffffcccf
+ffffffffffccccccccffffffbbbbbbbbffffcccfffffffffffccccccccffffffbbbbbbbbffffcccfffffffffffccccccccffffffbbbbbbbbffffcccfffffffffffccccccccffffffbbbbbbbbffffcccf
+cfffffffffccccccccffffffbbbbbbbbcccccccccfffffffffccccccccffffffbbbbbbbbcccccccccfffffffffccccccccffffffbbbbbbbbcccccccccfffffffffccccccccffffffbbbbbbbbcccccccc
+cccccfffffccccccccffffffbbbbbbbbbccccccccccccfffffccccccccffffffbbbbbbbbbccccccccccccfffffccccccccffffffbbbbbbbbbccccccccccccfffffccccccccffffffbbbbbbbbbccccccc
+ccccccccffcccccccccfffccbbbbbbbbbcccccccccccccccffcccccccccfffccbbbbbbbbbcccccccccccccccffcccccccccfffccbbbbbbbbbcccccccccccccccffcccccccccfffccbbbbbbbbbccccccc
+cccccccccccccccccccfccccbbbbbbbbbccccccccccccccccccccccccccfccccbbbbbbbbbccccccccccccccccccccccccccfccccbbbbbbbbbccccccccccccccccccccccccccfccccbbbbbbbbbccccccc
+ccccccccccccccccccccccccbbbbbbbbbbccccccccccccccccccccccccccccccbbbbbbbbbbccccccccccccccccccccccccccccccbbbbbbbbbbccccccccccccccccccccccccccccccbbbbbbbbbbcccccc
+ccccccccccccccccccccccccbbbbbbbbbbccccccccccccccccccccccccccccccbbbbbbbbbbccccccccccccccccccccccccccccccbbbbbbbbbbccccccccccccccccccccccccccccccbbbbbbbbbbcccccc
+cccccccccccccccccccccccbbbbbbbbbbbcccccccccccccccccccccccccccccbbbbbbbbbbbcccccccccccccccccccccccccccccbbbbbbbbbbbcccccccccccccccccccccccccccccbbbbbbbbbbbcccccc
+cccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccc
+cccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccc
+cccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccc
+cccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccccccccccccccccccccccccccbbbbbbbbbbbbccccc
+ccccccccccccccccccc8888888888bbbbbbcccccccccccccccccccccccc8888888888bbbbbbcccccccccccccccccccccccc8888888888bbbbbbcccccccccccccccccccccccc8888888888bbbbbbccccc
+cccccccccccccc88888888888888888888bccccccccccccccccccc88888888888888888888bccccccccccccccccccc88888888888888888888bccccccccccccccccccc88888888888888888888bccccc
+ccccccccccc8888888888888888888888888ccccccccccccccc8888888888888888888888888ccccccccccccccc8888888888888888888888888ccccccccccccccc8888888888888888888888888cccc
+cccccccc888888888888888888888888888888cccccccccc888888888888888888888888888888cccccccccc888888888888888888888888888888cccccccccc888888888888888888888888888888cc
+ccccc88888888888888888888888888888888888ccccc88888888888888888888888888888888888ccccc88888888888888888888888888888888888ccccc88888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888
+`;
             case "image1":
-            case "nena-front":return img`
-. f f f . f f f f . f f f . 
-f f f f f c c c c f f f f f 
-f f f f b c c c c b f f f f 
-f f f c 3 c c c c 3 c f f f 
-. f 3 3 c c c c c c 3 3 f . 
-. f c c c c 4 4 c c c c f . 
-. f f c c 4 4 4 4 c c f f . 
-. f f f b f 4 4 f b f f f . 
-. f f 4 1 f d d f 1 4 f f . 
-. . f f d d d d d d f f . . 
-. . e f e 4 4 4 4 e f e . . 
-. e 4 f b 3 3 3 3 b f 4 e . 
-. 4 d f 3 3 3 3 3 3 c d 4 . 
-. 4 4 f 6 6 6 6 6 6 f 4 4 . 
-. . . . f f f f f f . . . . 
-. . . . f f . . f f . . . . 
+            case "myImage4":return img`
+c d d d d d d d d 
+c d . c 1 1 . . d 
+c d c 1 . c 1 . d 
+c d c 1 1 1 1 . d 
+c d c 1 . c 1 . d 
+c d d d d d d d d 
+. . . c d d . . . 
+. . . c d d . . . 
+. . . c d d . . . 
+c d . c d d . . . 
+c d d d d d . . . 
+. . . c d d . . . 
+c d . c d d . . . 
+c d d d d d . . . 
+`;
+            case "image24":
+            case "myImage5":return img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................cbbbc..........
+...........................cbbdbbc.........
+...........................cbdddbc.........
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbddddddddbbc......
+.......................cbdddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cdddddc.......cdddbbc..
+..................ccbdddcc.........cdddbbcc
+..................cbbddc............cdddbbc
+..................cbddc..............ccddbc
+..................cccc.................cccc
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+`;
+            case "image23":
+            case "cityscape":return img`
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+9999999999999999999999111199999999999999999999999999999999999999999999999999999999999999999999999999999911119999999999999999999999999999999999999999999999999999
+9999999999999999999991111119999999999999999999999999999999999999999999999999999999999999999999999999999111111999999999999999999999999999999999999999999999999999
+9999999999999999999991111119911999999999999999999999999999999999999999999999999999999999999999999999999111111991199999999999999999999999999999999999999999999999
+9999999999999999991111111119111119999999999999999999999999999999999999999999999999999999999999999999111111111911111999999999999999999999999999999999999999999999
+9999999999999999911111111111111119999999999999999999999999999999999999999999999999999999999999999991111111111111111999999999999999999999999999999999999999999999
+9999999999999999111111111111111111199999999999999999999999999999999999999999999999999999999999999911111111111111111119999999999999999999999999999999999999999999
+9999999999999999111111111111111111119999999999999999999999999999999999999999999999999999999999999911111111111111111111999999999999999999999999999999999999999999
+9999999999999999911111111111111111119991199999999999999999999999999999999999999999999999999999999991111111111111111111999119999999999999999999999999999999999999
+9999999999999111191111111111111111119911111999999999999999999999999999999999999999999999999999911119111111111111111111991111199999999999999999999999999999999999
+9999999999991111119111111111111111199911111999999999999999999999999999999999999999999999999999111111911111111111111119991111199999999999999999999999999999999999
+9999999999991111111111111111111111911111111199999999999999999999999999999999999999999999999999111111111111111111111191111111119999999999999999999999999999999999
+9999999999991111111111111111111111111111111199999999999999999999999999999999999999999999999999111111111111111111111111111111119999999999999999999999999999999999
+9999999999999111111111111111111111111111111199999999999999999999999999999999999999999999999999911111111111111111111111111111119999999999999999999999999999999999
+9911199991111911111111111111111111111111111991199999999999991111999999999999999999991119999111191111111111111111111111111111199119999999999999111199999999999999
+9111119911111111111111111111111111111111111911119999999999911111199999999999999999911111991111111111111111111111111111111111191111999999999991111119999999999999
+9111119111111111111111111111111111111111111911119999999999911111191119999999999999911111911111111111111111111111111111111111191111999999999991111119111999999999
+9911111111111111111111111111111111111111111111119999999999999111111111999999999999991111111111111111111111111111111111111111111111999999999999911111111199999999
+9111111111111111111111111111111111111111111111199999999911119111111111999999999999911111111111111111111111111111111111111111111119999999991111911111111199999999
+1111111111111111111111111111111111111111111111119999999111111111111119999999999199111111111dd1111111111111111111111111111111111111999999911111111111111999999999
+1111111111111111111111111111111111111111111111111911199111111111111111111999999ddd111111111ddd111111111111111111111111111111111111191119911111111111111111199999
+1111111111111111111111111111111111111111111111111111111111111111111111111199991ddd111111111ddd111111111111111111111111111111111111111111111111111111111111119999
+11111111111111111111111111111111111111111111111111111111111111111111111111999ddddddd111111ddddd11111111111111111111111111111111111111111111111111111111111119999
+11111111111111111111111111111111111111111ddddddddd111111111111111111111111111ddddddd111111ddddd111111111111111111111111111111111111111111dddddddddd1111111111111
+11111111111111111111111111111111111111111ddddddddd111111111111111111111111111ddddddd111111ddddd111111111111111111111111111111111111111111dddddddddd1111111111111
+1111111111111111111ddd1111111111111111111d11dddddd111111111111111111111111111d11dddd11111ddddddd11111111111111111111dd1111111111111111111dd1d1ddddd1111111111111
+111111111111111111ddddd111111111111111111ddddddd1d111111111111111111111111111ddddddd11111ddddddd1111111111111111111dddd111111111111111111dddddd11dd1111111111111
+11111111111111111dddddd111111111111111111ddddddddd1111111111d11111111ddddd111d1ddddd11111ddddddd11111111111111111dddddd111111111111111111dddddddddd1111111111111
+11111111111111111ddd1d111111d111111111111ddddddddd111111111dd11111111ddddd111ddddddd11111ddddddd11111111111111111ddd1d111111dd11111111111dddd1ddddd11111111dd111
+11111111111111111dddddd11111d111111111111ddddddd1d111111111dd11111111ddddd111ddddddd11111ddddddd11111111111111111dddddd11111dd11111111111ddddddd1dd11111111dd111
+11111111ddd111111dd11d11111ddd11111111111ddddddddd11dddddd1dd11111111ddddd111ddddddd11111ddddddd111111111dd111111ddd1d11111ddd11111111111dddddddddd1ddddddddd111
+d1dd1111ddddddddddd1ddd111ddddd1111111111ddddddd1d11d11ddd1dd111111111dd1dd11ddddddd111dddddddddd1dd1111ddddddddddddd1d1111dddd1111111111dddddd11dd1d11dddddd111
+dddd11111d1dd1ddddddddd111ddddd1111111111ddddddddd11dddd1d1dd11111111dddddd11dd1dddd111ddddddddddddd1111dd1ddd1dddddddd1111dddd1111111111dddddddddd1dddd1dddd111
+dd1d11111ddd1111ddddddd111ddddd1111111111ddddddddd11dddd1dddd11111111dddddd11ddddddd111ddddddddddd1d1111dddd1d11ddddddd1111dddd1111111111dddddddddd1dddd1dddd111
+dddd1111dddddddddddddddd11dddddd11dd1dd1ddddddddddd1d11dddddd11111111dddddd11ddddddd111ddddddddddddd1111dddddddddddddddd11dddddd111d11ddddddddddddd1d11dddddd111
+dd1d1111dddddddddddddddd11dddddd11ddddddddddddddddd1ddddddddd11d11d11dddddd11ddddddd111ddddddddddd1d1111dddddddddddddddd11dddddd111dddddddddddddddd1ddddddddd111
+ddddd1dd1d1ddddddddddddd11ddddddd1dddd11ddddddddddddd11bbddddddd1ddd11dd1dd11ddddddd111ddddddddddddddd1ddd1ddddddddddddd11ddddddd111d11ddddddbddddddd11bbbddd1dd
+ddddd1dddddddddddddddddddd1dddddd1dddddddddbbbdddddddddbbbdddddd1ddd1dddddd11ddddddd111ddddddddddddddd1dddddddddddddddddddddddddd1ddddddddddbbdddddddddbbbddd1dd
+ddddd1ddddddddddddddddddddddddddd1dddddddddbbbdddddddddbbbdddddddddddddddddddddddddd111ddddddddddddddd1dddddddddddddddddddddddddd1ddddddddddbbdddddddddbbbdddddd
+ddddd1ddddddddddddddddddddddddddd1dddddddbbbbbbbddddddbbbbbddddddddddddddddddddddddddd1ddddddddddddddd1dddddddddddddddddddddddddd1d1ddddddbbbbbbbdddddbbbbbddddd
+dddddbbbbbbbbbddddddddddddddddddd1dddddddbbbbbbbddddddbbbbbddddddddddddddddddddddddddd1ddddddddddddddbbbbbbbbbbdddddddddddddddddd1ddddddddbbbbbbbdddddbbbbbddddd
+dddddbbbbbbbbbddddddddddddddddddd1dddddddbbbbbbbddddddbbbbbddddddddddddddddddddddddddd1ddddddddddddddbbbbbbbbbbdddddddddddddddddd1ddddddddbbbbbbbdddddbbbbbddddd
+dddddbddbbbbbbddddddddddddddddddd1dddddddbddbbbbdddddbbbbbbbdd111dddddddddddddddbbdddd1ddddddddddddddbbdbdbbbbbdddddddddddddddddd1ddddddddbbbbbbbddddbbbbbbbb11d
+dddddbbbbbbbdbddddddddddddddddddd1dddddddbbbbbbbdddddbbbbbbbddd11ddddddddddddddbbbbddd1ddddddddddddddbbbbbbddbbdddddddddddddddddd1ddddddddbbbbbbbddddbbbbbbbbddd
+dddddbbbbbbbbbddddddddddbddddddddbbbbbdddbdbbbbbdddddbbbbbbbddddddddddd1dddddbbbbbbddd1ddddddddddddddbbbbbbbbbbdddddddddddddddddddbbbbddddbbbdbbbddddbbbbbbbbddd
+dddddbbbbbbbbbdddddddddbbddddddddbbbbbdddbbbbbbbdddddbbbbbbbdd1ddddddddddddddbbbdbddddddbbdddddddddddbbbbdbbbbbddddddddbbdddddddddbbbbddddbbbdbbbddddbbbbbbbbd1d
+dddddbbbbbbbdbdddddddddbbddddddddbbbbbdddbbbbbbbdddddbbbbbbbdd111ddddddddddddbbbbbbdddddbbdddddddddddbbbbbbbdbbddddddddbbddddddddbbbbbbdddbbbbbbbddddbbbbbbbb11d
+dddddbbbbbbbbbddbbbbbbdbbddddddddbbbbbdddbbbbbbbdddddbbbbbbbdddddddddbb1dddddbbbdbdddddbbbdddddddddddbbbbbbbbbbdbbbbbbbbbddddddddbbbbbbdddbbbdbbbddddbbbbbbbbddd
+dddddbbbbbbbdbddbddbbbdbbdddddddddbbdbbddbbbbbbbdddbbbbbbbbbbdbbddddbbbbbbbbbbbbbdbddddbbbbddddddddddbbbbbbddbbdbddbbbbbbddddddddbbbbbbbddbbbbbbbddbbbbbbbbbbbbb
+dddddbbbbbbbbbddbbbbdbdbbddddddddbbbbbbddbbdbbbbdddbbbbbbbbbbbbbddddbbdbbbdbbbbbbbbddddbbbbddddddddddbbbbbbbbbbdbbbbdbbbbddddddddbbbbbbbddbbbbdbbddbbbbbbbbbbbbb
+dddddbbbbbbbbbddbbbbdbbbbddddddddbbbbbbddbbbbbbbdddbbbbbbbbbbbdbddddbbbbdbddbbbbbbbddddbbbbddddddddddbbbbbbbbbbdbbbbdbbbbddddddddbbbbbbbddbbbbbbbddbbbbbbbbbbbbb
+dbbdbbbbbbbbbbbdbddbbbbbbddddddddbbbbbbddbbbbbbbdddbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbddbbbbbbdddbddbbbbbbbbbbbbbdbddbbbbbbddddddddbbbbbbbddbbbbbbbddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbdbbbbbbbbbddbddbddbbbbbbddbbbbbbbdddbbbbbbbbbbbdbddddbbbbbbbbbbbbbbbbddbbbbbbdddbbbbbbbbbbbbbbbbdbbbbbbbbbdddddbddbbbbbbbddbbbbbbbddbbbbbbbbbbbbb
+bbddbbbbbbbbbbbbbddddbbbbbbbdbbbddbbdbbddbbbbbbbdddbbbbbbbbbbbbbbbdbbbdbbbbbbbbbbbbbddbbbbbbbdddbddbbbbbbbbbbbbbbddbdbbbbdbbdbbbdbbbbbbbddbbbbbbbddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbdbbbbbbddbbbbbbbdddbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbdbbbbbbbbbbbddbbbbdbbddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbdbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbddbdbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbddbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbb7bbbbbbbbbbbbbbbb7bbbbbbbbbbbbbbbbbbbbbb7bbbbbbbbbbbbbbbb7bbbbbbbbbbbbbbbbbbbbbb7bbbbbbbbbbbbbbbb7bbbbbbbbbbbbbbbbbbbbbb7bbbbbbbbbbbbbbbb7bbbbb
+bbbbbb7bbb77bbbbb77bbbb7bbb7bbbb7b77bbb7bbbbbb7bbb77bbbbb77bbbb7bbb7bbbb7b77bbb7bbbbbb7bbb77bbbbb77bbbb7bbb7bbbb7b77bbb7bbbbbb7bbb77bbbbb77bbbb7bbb7bbbb7b77bbb7
+bb7bbb77b77bb7bbb77bbb77bbb77bbb7bb77b77bb7bbb77b77bb7bbb77bbb77bbb77bbb7bb77b77bb7bbb77b77bb7bbb77bbb77bbb77bbb7bb77b77bb7bbb77b77bb7bbb77bbb77bbb77bbb7bb77b77
+bb77bb77b77bb77bbb77b77bbbb77b7b77b7777bbb77bb77b77bb77bbb77b77bbbb77b7b77b7777bbb77bb77b77bb77bbb77b77bbbb77b7b77b7777bbb77bb77b77bb77bbb77b77bbbb77b7b77b7777b
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+`;
+            case "image25":
+            case "myImage6":return img`
+................................
+................................
+..dddddddddddddddddddddddddddd..
+..dbbbbbbbbbbbbbbbbbbbbbbbbbbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddfddfbbdfffdddfffdbd..
+..dbdddddddfddfbbfdddfdfdddfbd..
+..dbdddddddfddfbbfddffdfdddfbd..
+..dbdddddddffffbbfdfdfddfffdbd..
+..dbddddddddddfbbffddfdfdddfbd..
+..dbddddddddddfbbfdddfdfdddfbd..
+..dbddddddddddfbbdfffdddfffdbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbddddddddddbbbbddddddddddbd..
+..dbdddddddddbbffbbdddddddddbd..
+..dbdddddddddbffffbdddddddddbd..
+..dbdddddddddbffffbdddddddddbd..
+..dbdddddddddbbffbbdddddddddbd..
+..dbddddddddddbffbddddddddddbd..
+..dbddddddddddbbbbddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+..dbdddddddddddbbdddddddddddbd..
+`;
+            case "image27":
+            case "myImage8":return img`
+......aaaaaaaaaa......
+....aabbbbaabbbbaa....
+...abbbaabaabaabbba...
+..abbaababaababaabba..
+.abbabbbabaababbbabba.
+.abbbabbabaababbabbba.
+abbbbbaaabaabaaabbbbba
+abbbbbbbbbaabbbbbbbbba
+abbbbbbbbbaabbbbbbbbba
+abbabbbbbbaabbbbbbabba
+abababbbbbaabbbbbababa
+ababbbbbbaaaabbbbbbaba
+ababbbbbaaffaabbbbbaba
+abbabbbbaffffabbbbabba
+abbbabbbaffffabbbabbba
+abbbabbbaaffaabbbabbba
+abbabbbbaaffaabbbbabba
+ababbbbbbaaaabbbbbbaba
+ababbbbbbbaabbbbbbbaba
+abababbbbbaabbbbbababa
+abbabbbbbbaabbbbbbabba
+abbbbbbbbbaabbbbbbbbba
+abbbbbbbbbaabbbbbbbbba
+abbabbbbbbaabbbbbbabba
+abababbbbbaabbbbbababa
+abababbbbbaabbbbbababa
+ababbabbbbaabbbbabbaba
+ababbbabbbaabbbabbbaba
+abaaaabbbbaabbbbaaaaba
+abbbbbbbbbaabbbbbbbbba
+aaaaaaaaaaaaaaaaaaaaaa
+`;
+            case "image26":
+            case "myImage7":return img`
+......4444444444......
+....44eeee44eeee44....
+...4eee44e44e44eee4...
+..4ee44e4e44e4e44ee4..
+.4ee4eee4e44e4eee4ee4.
+.4eee4ee4e44e4ee4eee4.
+4eeeee444e44e444eeeee4
+4eeeeeeeee44eeeeeeeee4
+4eeeeeeeee44eeeeeeeee4
+4ee4eeeeee44eeeeee4ee4
+4e4e4eeeee44eeeee4e4e4
+4e4eeeeee4444eeeeee4e4
+4e4eeeee44ff44eeeee4e4
+4ee4eeee4ffff4eeee4ee4
+4eee4eee4ffff4eee4eee4
+4eee4eee44ff44eee4eee4
+4ee4eeee44ff44eeee4ee4
+4e4eeeeee4444eeeeee4e4
+4e4eeeeeee44eeeeeee4e4
+4e4e4eeeee44eeeee4e4e4
+4ee4eeeeee44eeeeee4ee4
+4eeeeeeeee44eeeeeeeee4
+4eeeeeeeee44eeeeeeeee4
+4ee4eeeeee44eeeeee4ee4
+4e4e4eeeee44eeeee4e4e4
+4e4e4eeeee44eeeee4e4e4
+4e4ee4eeee44eeee4ee4e4
+4e4eee4eee44eee4eee4e4
+4e4444eeee44eeee4444e4
+4eeeeeeeee44eeeeeeeee4
+4444444444444444444444
+`;
+            case "image28":
+            case "myImage9":return img`
+......6666666666......
+....66888866888866....
+...6888668668668886...
+..688668686686866886..
+.68868886866868886886.
+.68886886866868868886.
+6888886668668666888886
+6888888888668888888886
+6888888888668888888886
+6886888888668888886886
+6868688888668888868686
+6868888886666888888686
+6868888866ff6688888686
+688688886ffff688886886
+688868886ffff688868886
+6888688866ff6688868886
+6886888866ff6688886886
+6868888886666888888686
+6868888888668888888686
+6868688888668888868686
+6886888888668888886886
+6888888888668888888886
+6888888888668888888886
+6886888888668888886886
+6868688888668888868686
+6868688888668888868686
+6868868888668888688686
+6868886888668886888686
+6866668888668888666686
+6888888888668888888886
+6666666666666666666666
+`;
+            case "image3":
+            case "player0":return img`
+. . . . . . f f f f f f . . . . 
+. . . . f f b b b b b b f . . . 
+. . . f b b b b b b b b b f . . 
+. . . f b b c c c c c c c f . . 
+. . . f b c b b c b b c b b f . 
+. . . f b c b b b c b b c b f . 
+. . f b b c b c c c c c c f . . 
+. . f b b c c 4 1 f 4 4 f . . . 
+. . f b b c 4 4 1 f 4 4 f . . . 
+. . . f b c 4 4 4 4 4 4 f . . . 
+. . . . f c c c c c c c f . . . 
+. . . . . f c c b b b b f . . . 
+. . . . . c b b c b b b f . . . 
+. . . . . c b b c b b b f . . . 
+. . . . . . c c b b f f . . . . 
+. . . . . . . f f f . . . . . . 
+`;
+            case "image2":
+            case "player":return img`
+. . . . f f f f f f . . . . . . 
+. . . f b b b b b b f f . . . . 
+. . f b b b b b b b b b f . . . 
+. . f c c c c c c c b b f . . . 
+. f b b c b b c b b c b f . . . 
+. f b c b b c b b b c b f . . . 
+. . f c c c c c c b c b b f . . 
+. . . f 4 4 f 1 4 c c b b f . . 
+. . . f 4 4 f 1 4 4 c b b f . . 
+. . . f 4 4 4 4 4 4 c b f . . . 
+. . . f c c c c c c c f . . . . 
+. . . f b b b b c c f . . . . . 
+. . . f b b b c b b c . . . . . 
+. . . f b b b c b b c . . . . . 
+. . . . f f b b c c . . . . . . 
+. . . . . . f f f . . . . . . . 
+`;
+            case "image29":
+            case "myImage10":return img`
+2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 4 
+2 2 4 4 4 4 4 2 2 2 2 2 2 2 2 2 
+2 4 4 5 5 4 4 2 2 2 4 4 4 2 2 2 
+4 5 5 5 4 4 2 2 2 4 4 5 4 4 2 2 
+4 4 4 4 4 2 2 2 2 4 5 5 5 4 2 2 
+2 4 4 4 2 2 2 4 2 4 5 5 5 4 4 2 
+2 2 2 2 2 2 4 2 2 4 4 5 5 5 4 2 
+2 2 4 2 2 2 2 2 2 2 4 4 5 5 4 2 
+2 4 4 2 2 2 2 2 2 2 4 4 4 4 4 2 
+2 2 2 2 4 4 4 4 2 2 2 4 4 4 2 2 
+2 2 2 4 4 5 4 4 2 2 2 2 2 2 2 2 
+2 2 4 4 5 5 4 4 2 2 4 4 4 2 2 2 
+2 2 4 4 4 4 4 2 2 4 4 4 4 4 2 2 
+2 2 2 4 4 4 2 2 2 4 4 4 4 4 2 2 
+4 4 2 2 2 2 2 2 2 2 2 4 4 2 2 2 
+4 4 2 2 2 2 2 2 2 2 2 2 2 2 2 2 
+`;
+            case "image15":
+            case "faraon_derecha":return img`
+................................
+................................
+................................
+................................
+..............c...c.............
+.............cbc.cbc............
+.......c....cbbbcbbbc...c.......
+......cbc...cbbbcbbbc..cbc......
+.....cbbbc.cbbbbbbbbbccbbbc.....
+....cbbbbccbbbbbbbbbbbcbbbbc....
+....cbbbbbcccbbbbbbbbbbcbbbc....
+....cbbbbbbbbbbbcbbbbcbbcbbc....
+...cbbbbbbbbbbbc2cbbc2cbcbbbc...
+...cbbbbbbbbbbbc22cc22cbcbbbc...
+...cbbbbbbbbbbbc2fccf2cbcbbbc...
+...cbbbbbbbbbbbbccccccbbcbbbc...
+...cbbbbbbbbbbbccccccccbcbbbc...
+...cbbcbcbbbbbcf1fff1fcbccbbc...
+...cbc.c.cbbbbcf1fff1fcbc.cbc...
+...cbc...cbbbbcffffffcbbc.cbc...
+....c.....cccbbc22ffcbbc...c....
+...........cbbbbccccbbc.........
+............cbbbbbbbbc..........
+.............cccccccc...........
+................................
+................................
+................................
+................................
+................................
+................................
+................................
+................................
+`;
+            case "image16":
+            case "faraon_izquierda":return img`
+................................
+................................
+................................
+................................
+.............c...c..............
+............cbc.cbc.............
+.......c...cbbbcbbbc....c.......
+......cbc..cbbbcbbbc...cbc......
+.....cbbbccbbbbbbbbbc.cbbbc.....
+....cbbbbcbbbbbbbbbbbccbbbbc....
+....cbbbcbbbbbbbbbbcccbbbbbc....
+....cbbcbbcbbbbcbbbbbbbbbbbc....
+...cbbbcbc2cbbc2cbbbbbbbbbbbc...
+...cbbbcbc22cc22cbbbbbbbbbbbc...
+...cbbbcbc2fccf2cbbbbbbbbbbbc...
+...cbbbcbbccccccbbbbbbbbbbbbc...
+...cbbbcbccccccccbbbbbbbbbbbc...
+...cbbccbcf1fff1fcbbbbbcbcbbc...
+...cbc.cbcf1fff1fcbbbbc.c.cbc...
+...cbc.cbbcffffffcbbbbc...cbc...
+....c...cbbcff22cbbccc.....c....
+.........cbbccccbbbbc...........
+..........cbbbbbbbbc............
+...........cccccccc.............
+................................
+................................
+................................
+................................
+................................
+................................
+................................
+................................
+`;
+            case "image14":
+            case "leviatan_izquierda":return img`
+................................
+................................
+..........fffff.................
+.......ffff111fff...............
+......ff11111111ff..............
+.....ff1111111111ff.............
+....ff111111111111ff............
+....f11111221111111f............
+....f11112222111111ff...........
+....f1111ff221111111f...........
+....ff111ff221111111ff..........
+.....f111122111111111f..........
+.....f111111111111111f..........
+.....f111112221111111ff.........
+.....ff222222211111111f.........
+......ff22222111111111f.........
+.......f22222111111111f.........
+.......ff2211111111111f.........
+....ffffff111f11111111ff........
+fffff111ff11ff11ff11111f........
+f11111ffff1ff11ff111111ff.......
+ff1ffff..fff11ff11111111ff......
+.fff..ffff111ff1111111111ff.....
+...ffff11111ff111111111111ff....
+...f1111111fff1111111111111fff..
+...fff11ffff.ff111111111111f....
+....f11ff.....ff11111111ffff....
+....ffff.......ff111111111ff....
+................ff111111111ff...
+.................fff11111fff....
+...................fffffff......
+................................
+`;
+            case "image10":
+            case "leviatan_derecha":return img`
+................................
+................................
+.................fffff..........
+...............fff111ffff.......
+..............ff11111111ff......
+.............ff1111111111ff.....
+............ff111111111111ff....
+............f11111112211111f....
+...........ff11111122221111f....
+...........f111111122ff1111f....
+..........ff111111122ff111ff....
+..........f111111111221111f.....
+..........f111111111111111f.....
+.........ff111111122211111f.....
+.........f111111112222222ff.....
+.........f11111111122222ff......
+.........f11111111122222f.......
+.........f1111111111122ff.......
+........ff11111111f111ffffff....
+........f11111ff11ff11ff111fffff
+.......ff111111ff11ff1ffff11111f
+......ff11111111ff11fff..ffff1ff
+.....ff1111111111ff111ffff..fff.
+....ff111111111111ff11111ffff...
+..fff1111111111111fff1111111f...
+....f111111111111ff.ffff11fff...
+....ffff11111111ff.....ff11f....
+....ff111111111ff.......ffff....
+...ff111111111ff................
+....fff11111fff.................
+......fffffff...................
+................................
+`;
+            case "1ojHGO*:7aTqzTF~U(,c":
+            case "bola_de_plasma":return img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . b d b . . . . . . 
+. . . . . . . b d b c . . . . . 
+. . . . b b c 5 5 5 c b b . . . 
+. . . . b 5 5 5 1 5 5 5 b . . . 
+. . . c c 5 5 5 1 5 5 5 c c . . 
+. . b b 5 5 5 1 1 1 5 3 5 b b . 
+. . d d 5 1 1 1 1 1 1 1 5 d d . 
+. . b b 5 5 5 1 1 1 5 5 5 b b . 
+. . . c c 5 5 5 1 5 5 5 c c . . 
+. . . . b 5 5 5 1 5 5 5 b . . . 
+. . . . b b c 5 5 5 c b b . . . 
+. . . . . . c b d b c . . . . . 
+. . . . . . . b d b . . . . . . 
+. . . . . . . . . . . . . . . . 
+`;
+            case "Ybt{fQp,6#IH|tzm]:=O":
+            case "darkys_games_pantalla":return img`
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcffffffffffffffffffffffccfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccffffffffffffffffffffccccffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccfffffffffffffffffffccccffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccffffffffffffffffcccccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccccffffffffffffffcccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccccccffffffffffffcccccccccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccccccccffffccfffffccccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccccccccffffbbbcffffcccccccccccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccccccfffcdbbdcffffcccccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccccccfffcddbbbdcffffcccccccccccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccccccfffcd1dbbbddcffffcccccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccccccfffbd1dbbbbdddcffffcccccccccccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccccccfffcdd1dbbbbddddcfffccccccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccccccffcdd1dbbbbbbddddcfffcccccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccccfffbdd11dbbbbbbbddddcfffccccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccccffbddd11bbbbbbbbdddddcfffcccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccccccffcddd111bbbbbbbbbdddddcffcccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccccffcdddd11bbbbbbbbbbddddddcffccccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccccffbdddd11dbbbbbbbbbbdddddddcffcccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccccccfbdddd11dbbbbbbbbbbbcbddddddbfcccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccccfcdddd11dccbbbbbbbbbbcfdddddddcfccccccccffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffccccccfcddddd1dcccbbbbbbbbbbcffbddddddcfccccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccfbddddd1bccfcbbbbbbbbbbcfffbddddddcfcccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccbddddd1dcccfcbbbbbbbbbbcffffbddddddbcccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffcccccdddddddccccfcbbbbbbbbbbcfffffdddddddcccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffccccdddddddcccccfcbbbbbbbbbbcffffffbddddddccccfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffccbdddddddccccccfcbbbbbbbbbbcfffffffbddddddbccfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbdddddddcccccccfcbbbbbbbbbbcffffffffbddddddbcfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffcdddddddbccccccffcbbbbbbbbbbcfffffffffdddddddcfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffbbbbbbbcccccccffcbbbbbbbbbbcfffcbdddbbbbbbbbcfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbcfffffffcbbbbbbbbbbcffffcbdbbbbbbbbbffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbfffffffcbbbbbbbbbbcfffffcbbbbbbbdbcffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbbbbbbbbffffffcbbbbbbbbbbcffffffcbbbbbdbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbfffffcbbbbbbbbbbcfffffcbbbbddbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbcffffcbbbbbbbbbbcffffcbbbbddbcfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbcfffcbbbbbbbbbbcfffcbbddddbcffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffbbbbbbbcfffbbbbbbbbbbcffcbbddddbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbcffbbbbbbbbbbcfcbbddddbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbcfbbbbbbbbbbccbbddddbcfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbcbbbbbbbbbbbbdddddbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbbbbbbbbbbddddddbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbbbbbbbbbdddddbcffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbbbbbbbbdddddcfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbbbbbbbdddddbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbbbbbbddddbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbbbbbdddbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbbbdddbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbbddbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbbbdbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbdbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbbbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffccfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffbbbbfffffffffffffffffffffffcbffffffffffffffffbffffffffffffffffbbbbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffd111fffffffffffffffffffffffb1ffffffffffffffffdffffffffffffffff111dfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffddffddfffffffffffffffffffffb1ffffffffffffffffcbfffffffffffffddffff1cfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffddffb1cfffbbbbcfffffcbbbfffb1ffffbcfcffffbcffbffffbbbbbcffffddffff1cffcbbbcfffcbbbbccbbcfffcbbbbffffcbbbbcfffffffffffffffffffffffffff
+ffffffffffffffffffffffffffddfff1bffbbcccdcffcbccccbbfb1fbbbccfdffff1bffffffbcccccfffffddfcbfcffbbccccbffc1cccdcccbcfcccccddffcccccccfffffffffffffffffffffffffff
+ffffffffffffffffffffffffffddfff1bff1cfff1cffc1ffffddfb1f111fffdffff1bffffffdffffffffffddfb1ffff1bfffc1ffc1ffcdfffbcfccfffb1ffbfffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffddfff1bff1cfff1cffc1fffffffb11cfffffdffff1bfffffff1111bfffffddffd11cf1bfffc1ffc1ffcdfffbcfc111bfffffd1111ffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffddffc1cff1cfff1cffc1fffffffb1bbccfffbcccc1bfffffffbbbbdcffffddffbb1cf1bfffc1ffc1ffcdfffbcfcdbbcccfffbbbb1cfffffffffffffffffffffffffff
+ffffffffffffffffffffffffffd1dddbfffddddddddfc1fffffffb1fddddcffdddd1bffffffddddddcffffbddddddcfddddddddbc1ffcdfffbcfcdddddbffcdddd1bfffffffffffffffffffffffffff
+ffffffffffffffffffffffffffd111ffffff1111bb1fc1fffffffb1ffff1bffffff1bffffff11111bfffffff111dffffc111bfddc1ffcdfffbcffb1111fffb11111ffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffdffff1bffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbbbb1cffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1111dfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffd1bfffffffffffffffffffffffffffffdbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffcbdbfffffffffffffffffffffffffffffdbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffc1ffccfbbbffcbbfffcbbcffbbffcbbcfc1dbbffcbbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffc1ffccbccbdfbccbfbcccffdccdfcbccbfdbccffbccdbffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffc111bfdfffff11ffffd1bff11cffccffbfdbffffbff1bffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ffffffffffffffffffffffffffffffffffffffffffffffffffffffffc1ffffdfffffbccbfcccccfbccbfccffbfbbccbfbccddffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffcffffcffffffccffccccfffccffffffcffcccfffccfccfffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 `;
         }
         return null;
@@ -28,223 +1473,1662 @@ f f f c 3 c c c c 3 c f f f
 
     helpers._registerFactory("animation", function(name: string) {
         switch(helpers.stringTrim(name)) {
-            case "nena-animation-down":
+            case "animacion_flecha_nivel1":
             case "anim1":return [img`
-. f f f . f f f f . f f f . 
-f f f f f c c c c f f f f f 
-f f f f b c c c c b f f f f 
-f f f c 3 c c c c 3 c f f f 
-. f 3 3 c c c c c c 3 3 f . 
-. f c c c c 4 4 c c c c f . 
-. f f c c 4 4 4 4 c c f f . 
-. f f f b f 4 4 f b f f f . 
-. f f 4 1 f d d f 1 4 f f . 
-. . f f d d d d d d f f . . 
-. . e f e 4 4 4 4 e f e . . 
-. e 4 f b 3 3 3 3 b f 4 e . 
-. 4 d f 3 3 3 3 3 3 c d 4 . 
-. 4 4 f 6 6 6 6 6 6 f 4 4 . 
-. . . . f f f f f f . . . . 
-. . . . f f . . f f . . . . 
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................caaac..........
+...........................caabaac.........
+...........................cabbbac.........
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................caabbbbbbbaac......
+.......................caabbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cabbbbc.......cbbbaac..
+..................ccaabbcc...ccc...cbbbaacc
+..................caabbc....caaac...cbbbaac
+..................cabbc....caabaac...cbbbac
+..................cccc.....cabbbac....ccccc
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................caabbbbbbbaac......
+.......................caabbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cabbbbc.......cbbbaac..
+..................ccaabbcc.........cbbbaacc
+..................caabbc............cbbbaac
+..................cabbc..............cbbbac
+..................cccc................ccccc
 `, img`
-. . . . . . . . . . . . . . 
-. f f f . f f f f . f f f . 
-f f f f f c c c c f f f f f 
-f f f f b c c c c b f f f f 
-f f f c 3 c c c c 3 c f f f 
-. f 3 3 c c c c c c 3 3 f . 
-. f c c c c 4 4 c c c c f . 
-. f f c c 4 4 4 4 c c f f . 
-. f f f b f 4 4 f b f f f . 
-. f f 4 1 f d d f 1 4 f f . 
-. . f f d d d d d 4 e f e . 
-. f e f f b b b e d d 4 e . 
-. e 4 f b 3 3 3 e d d e . . 
-. . . f 6 6 6 6 f e e . . . 
-. . . f f f f f f f . . . . 
-. . . f f f . . . . . . . . 
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................caaac..........
+...........................caabaac.........
+...........................cabbbac.........
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................caabbbbbbbaac......
+.......................caabbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cabbbbc.......cbbbaac..
+..................ccaabbcc...ccc...cbbbaacc
+..................caabbc....caaac...cbbbaac
+..................cabbc....caabaac...cbbbac
+..................cccc.....cabbbac....ccccc
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................caabbbbbbbaac......
+.......................caabbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cabbbbc.......cbbbaac..
+..................ccaabbcc.........cbbbaacc
+..................caabbc............cbbbaac
+..................cabbc..............cbbbac
+..................cccc................ccccc
+...........................................
+...........................................
 `, img`
-. . . . . . . . . . . . . . 
-. f f f . f f f f . f f f . 
-f f f f f c c c c f f f f f 
-f f f f b c c c c b f f f f 
-f f f c 3 c c c c 3 c f f f 
-. f 3 3 c c c c c c 3 3 f . 
-. f c c c c 4 4 c c c c f . 
-. f f c c 4 4 4 4 c c f f . 
-. f f f b f 4 4 f b f f f . 
-. f f 4 1 f d d f 1 4 f f . 
-. e f e 4 d d d d d f f . . 
-. e 4 d d e b b b f f e f . 
-. . e d d e 3 3 b e f 4 e . 
-. . . e e f 6 6 6 6 f . . . 
-. . . . f f f f f f f . . . 
-. . . . . . . . f f f . . . 
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................caaac..........
+...........................caabaac.........
+...........................cabbbac.........
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................caabbbbbbbaac......
+.......................caabbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cabbbbc.......cbbbaac..
+..................ccaabbcc...ccc...cbbbaacc
+..................caabbc....caaac...cbbbaac
+..................cabbc....caabaac...cbbbac
+..................cccc.....cabbbac....ccccc
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................caabbbbbbbaac......
+.......................caabbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cabbbbc.......cbbbaac..
+..................ccaabbcc.........cbbbaacc
+..................caabbc............cbbbaac
+..................cabbc..............cbbbac
+..................cccc................ccccc
+...........................................
+...........................................
+...........................................
+...........................................
+`, img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................caaac..........
+...........................caabaac.........
+...........................cabbbac.........
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................caabbbbbbbaac......
+.......................caabbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cabbbbc.......cbbbaac..
+..................ccaabbcc...ccc...cbbbaacc
+..................caabbc....caaac...cbbbaac
+..................cabbc....caabaac...cbbbac
+..................cccc.....cabbbac....ccccc
+..........................caabbbaac........
+.........................caabbbbbaac.......
+........................caabbbbbbbaac......
+.......................caabbbbcbbbbac......
+......................caabbbbc.cbbbaac.....
+.....................caabbbbc...cbbbaac....
+....................caabbbbc.....cbbbaac...
+....................cabbbbc.......cbbbaac..
+..................ccaabbcc.........cbbbaacc
+..................caabbc............cbbbaac
+..................cabbc..............cbbbac
+..................cccc................ccccc
+...........................................
+...........................................
 `];
-            case "nena-animation-left":
-            case "anim2":return [img`
-. . . . f f f f f . f f f . 
-. . . f f c c c c f f f f f 
-. . f c c c c c c b f f f f 
-. . f c c c c c c 3 c f f f 
-. f c c c c c c c c 3 3 f . 
-. f c c 4 c c c c c f f f . 
-. f f e 4 4 c c c f f f f . 
-. f f e 4 4 f b f 4 4 f f . 
-. . f f d d f 1 4 d 4 f . . 
-. . . f d d d d 4 f f f . . 
-. . . f e 4 4 4 e e f . . . 
-. . . f 3 3 3 e d d 4 . . . 
-. . . f 3 3 3 e d d e . . . 
-. . . f 6 6 6 f e e f . . . 
-. . . . f f f f f f . . . . 
-. . . . . . f f f . . . . . 
+            case "animacion_flecha_nivel2":
+            case "anim6":return [img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................222...........
+............................24442..........
+...........................2445442.........
+...........................2455542.........
+..........................244555442........
+.........................24455555442.......
+........................2445555555442......
+.......................24455552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2455552.......2555442..
+..................22445522...222...25554422
+..................244552....24442...2555442
+..................24552....2445442...255542
+..................2222.....2455542....22222
+..........................244555442........
+.........................24455555442.......
+........................2445555555442......
+.......................24455552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2455552.......2555442..
+..................22445522.........25554422
+..................244552............2555442
+..................24552..............255542
+..................2222................22222
 `, img`
-. . . . . . . . . . . . . . 
-. . . . f f f f f . f f f . 
-. . . f f c c c c f f f f f 
-. . f c c c c c c b f f f f 
-. . f c c c c c c 3 c f f f 
-. f c c c c c c c c 3 3 f . 
-. f c c 4 c c c c c f f f . 
-. f f c 4 4 c c c f f f f . 
-. f f f 4 4 f b f 4 4 f f . 
-. . f f d d f 1 4 d 4 f . . 
-. . . f d d d e e f f f . . 
-. . . f e 4 e d d 4 f . . . 
-. . . f 3 3 e d d e f . . . 
-. . f f 6 6 f e e f f f . . 
-. . f f f f f f f f f f . . 
-. . . f f f . . . f f . . . 
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................222...........
+............................24442..........
+...........................2445442.........
+...........................2455542.........
+..........................244555442........
+.........................24455555442.......
+........................2445555555442......
+.......................24455552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2455552.......2555442..
+..................22445522...222...25554422
+..................244552....24442...2555442
+..................24552....2445442...255542
+..................2222.....2455542....22222
+..........................244555442........
+.........................24455555442.......
+........................2445555555442......
+.......................24455552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2455552.......2555442..
+..................22445522.........25554422
+..................244552............2555442
+..................24552..............255542
+..................2222................22222
+...........................................
+...........................................
 `, img`
-. . . . . . . . . . . . . . 
-. . . . f f f f f . f f f . 
-. . . f f c c c c f f f f f 
-. . f c c c c c c b f f f f 
-. . f c c c c c c 3 c f f f 
-. f c c c c c c c c 3 3 f . 
-. f c c 4 c c c c c f f f . 
-. f f c 4 4 c c c f f f f . 
-. f f f 4 4 f b f 4 4 f f . 
-. . f c d d f 1 4 d 4 f f . 
-. . . f d d d d 4 f f f . . 
-. . . f e 4 4 4 e d d 4 . . 
-. . . f 3 3 3 3 e d d e . . 
-. . f f 6 6 6 6 f e e f . . 
-. . f f f f f f f f f f . . 
-. . . f f f . . . f f . . . 
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................222...........
+............................24442..........
+...........................2445442.........
+...........................2455542.........
+..........................244555442........
+.........................24455555442.......
+........................2445555555442......
+.......................24455552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2455552.......2555442..
+..................22445522...222...25554422
+..................244552....24442...2555442
+..................24552....2445442...255542
+..................2222.....2455542....22222
+..........................244555442........
+.........................24455555442.......
+........................2445555555442......
+.......................24455552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2455552.......2555442..
+..................22445522.........25554422
+..................244552............2555442
+..................24552..............255542
+..................2222................22222
+...........................................
+...........................................
+...........................................
+...........................................
+`, img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................222...........
+............................24442..........
+...........................2445442.........
+...........................2455542.........
+..........................244555442........
+.........................24455555442.......
+........................2445555555442......
+.......................24455552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2455552.......2555442..
+..................22445522...222...25554422
+..................244552....24442...2555442
+..................24552....2445442...255542
+..................2222.....2455542....22222
+..........................244555442........
+.........................24455555442.......
+........................2445555555442......
+.......................24455552555542......
+......................24455552.2555442.....
+.....................24455552...2555442....
+....................24455552.....2555442...
+....................2455552.......2555442..
+..................22445522.........25554422
+..................244552............2555442
+..................24552..............255542
+..................2222................22222
+...........................................
+...........................................
 `];
-            case "nena-animation-up":
-            case "anim3":return [img`
-. f f f . f f f f . f f f . 
-f f f f f c c c c f f f f f 
-f f f f b c c c c b f f f f 
-f f f c 3 c c c c 3 c f f f 
-. f 3 3 c c c c c c 3 3 f . 
-. f c c c c c c c c c c f . 
-. f f c c c c c c c c f f . 
-. f f f c c c c c c f f f . 
-. f f f f f f f f f f f f . 
-. . f f f f f f f f f f . . 
-. . e f f f f f f f f e . . 
-. e 4 f f f f f f f f 4 e . 
-. 4 d f 3 3 3 3 3 3 c d 4 . 
-. 4 4 f 6 6 6 6 6 6 f 4 4 . 
-. . . . f f f f f f . . . . 
-. . . . f f . . f f . . . . 
+            case "animacion_flecha_nivel3":
+            case "anim9":return [img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................666...........
+............................67776..........
+...........................6779776.........
+...........................6799976.........
+..........................677999776........
+.........................67799999776.......
+........................6779999999776......
+.......................67799996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6799996.......6999776..
+..................66779966...666...69997766
+..................677996....67776...6999776
+..................67996....6779776...699976
+..................6666.....6799976....66666
+..........................677999776........
+.........................67799999776.......
+........................6779999999776......
+.......................67799996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6799996.......6999776..
+..................66779966.........69997766
+..................677996............6999776
+..................67996..............699976
+..................6666................66666
 `, img`
-. . . . . . . . . . . . . . 
-. f f f . f f f f . f f f . 
-f f f f f c c c c f f f f f 
-f f f f b c c c c b f f f f 
-f f f c 3 c c c c 3 c f f f 
-. f 3 3 c c c c c c 3 3 f . 
-. f c c c c c c c c c f f . 
-. f f c c c c c c c c f f . 
-. f f c c c c c c f f f f . 
-. f f f f f f f f f f f f . 
-. . f f f f f f f f f f . . 
-. . e f f f f f f f f e . . 
-. . e f f f f f f f f 4 e . 
-. . 4 f 3 3 3 3 3 e d d 4 . 
-. . e f f f f f f e e 4 . . 
-. . . f f f . . . . . . . . 
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................666...........
+............................67776..........
+...........................6779776.........
+...........................6799976.........
+..........................677999776........
+.........................67799999776.......
+........................6779999999776......
+.......................67799996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6799996.......6999776..
+..................66779966...666...69997766
+..................677996....67776...6999776
+..................67996....6779776...699976
+..................6666.....6799976....66666
+..........................677999776........
+.........................67799999776.......
+........................6779999999776......
+.......................67799996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6799996.......6999776..
+..................66779966.........69997766
+..................677996............6999776
+..................67996..............699976
+..................6666................66666
+...........................................
+...........................................
 `, img`
-. . . . . . . . . . . . . . 
-. f f f . f f f f . f f f . 
-f f f f f c c c c f f f f f 
-f f f f b c c c c b f f f f 
-f f f c 3 c c c c 3 c f f f 
-. f 3 3 c c c c c c 3 3 f . 
-. f f c c c c c c c c c f . 
-. f f c c c c c c c c f f . 
-. f f f f c c c c c c f f . 
-. f f f f f f f f f f f f . 
-. . f f f f f f f f f f . . 
-. . e f f f f f f f f e . . 
-. e 4 f f f f f f f f e . . 
-. 4 d d e 3 3 3 3 3 f 4 . . 
-. . 4 e e f f f f f f e . . 
-. . . . . . . . f f f . . . 
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................666...........
+............................67776..........
+...........................6779776.........
+...........................6799976.........
+..........................677999776........
+.........................67799999776.......
+........................6779999999776......
+.......................67799996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6799996.......6999776..
+..................66779966...666...69997766
+..................677996....67776...6999776
+..................67996....6779776...699976
+..................6666.....6799976....66666
+..........................677999776........
+.........................67799999776.......
+........................6779999999776......
+.......................67799996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6799996.......6999776..
+..................66779966.........69997766
+..................677996............6999776
+..................67996..............699976
+..................6666................66666
+...........................................
+...........................................
+...........................................
+...........................................
+`, img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................666...........
+............................67776..........
+...........................6779776.........
+...........................6799976.........
+..........................677999776........
+.........................67799999776.......
+........................6779999999776......
+.......................67799996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6799996.......6999776..
+..................66779966...666...69997766
+..................677996....67776...6999776
+..................67996....6779776...699976
+..................6666.....6799976....66666
+..........................677999776........
+.........................67799999776.......
+........................6779999999776......
+.......................67799996999976......
+......................67799996.6999776.....
+.....................67799996...6999776....
+....................67799996.....6999776...
+....................6799996.......6999776..
+..................66779966.........69997766
+..................677996............6999776
+..................67996..............699976
+..................6666................66666
+...........................................
+...........................................
 `];
-            case "nena-animation-right":
+            case "derecha_fantasma":
             case "anim4":return [img`
-. . . . . . . . . . . . . . 
-. f f f . f f f f f . . . . 
-f f f f f c c c c f f . . . 
-f f f f b c c c c c c f . . 
-f f f c 3 c c c c c c f . . 
-. f 3 3 c c c c c c c c f . 
-. f f f c c c c c 4 c c f . 
-. f f f f c c c 4 4 c f f . 
-. f f 4 4 f b f 4 4 f f f . 
-. f f 4 d 4 1 f d d c f . . 
-. . f f f 4 d d d d f . . . 
-. . 4 d d e 4 4 4 e f . . . 
-. . e d d e 3 3 3 3 f . . . 
-. . f e e f 6 6 6 6 f f . . 
-. . f f f f f f f f f f . . 
-. . . f f . . . f f f . . . 
+f f f . . . . . . . . f f f . . 
+c b b c f . . . . . . c c f f . 
+. c b b c f . . . . . . c c f f 
+. c c c b f . . . . . . c f c f 
+. c c b b c f . c c . c c f f f 
+. c b b c b f c c 3 c c 3 c f f 
+. c b c c b f c b 3 c b 3 b f f 
+. . c c c b b c b b b b b b c . 
+. . . c c c c b b 1 b b b 1 c . 
+. . . . c c b b b b b b b b b c 
+. . . . f b b b b c b b b c b c 
+. . . c f b b b b 1 f f f 1 b f 
+. . c c f b b b b b b b b b b f 
+. . . . f c b b b b b b b b f . 
+. . . . . f c b b b b b b f . . 
+. . . . . . f f f f f f f . . . 
 `, img`
-. . . . . . . . . . . . . . 
-. f f f . f f f f f . . . . 
-f f f f f c c c c f f . . . 
-f f f f b c c c c c c f . . 
-f f f c 3 c c c c c c f . . 
-. f 3 3 c c c c c c c c f . 
-. f f f c c c c c 4 c c f . 
-. f f f f c c c 4 4 c f f . 
-. f f 4 4 f b f 4 4 f f f . 
-. . f 4 d 4 1 f d d f f . . 
-. . f f f e e d d d f . . . 
-. . . f 4 d d e 4 e f . . . 
-. . . f e d d e 3 3 f . . . 
-. . f f f e e f 6 6 f f . . 
-. . f f f f f f f f f f . . 
-. . . f f . . . f f f . . . 
+. . . . . . . . . . . f f f . . 
+f f f . . . . . . . . c c f f f 
+c b b c f . . . c c . . c c f f 
+. c b b b f f c c 3 c c 3 c f f 
+. c c c b b f c b 3 c b 3 b f f 
+. c c b c b f c b b b b b b c . 
+. c b b c b b c b b b b b b c . 
+. c b c c c b b b 1 b b b 1 b c 
+. . c c c c c b b b b b b b b c 
+. . . c f b b b b c b b b c b f 
+. . c c f b b b b 1 f f f 1 b f 
+. . . . f c b b b b b b b b f . 
+. . . . . f c b b b b b b f . . 
+. . . . . . f f f f f f f . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
 `, img`
-. f f f . f f f f f . . . . 
-f f f f f c c c c f f . . . 
-f f f f b c c c c c c f . . 
-f f f c 3 c c c c c c f . . 
-. f 3 3 c c c c c c c c f . 
-. f f f c c c c c 4 c c f . 
-. f f f f c c c 4 4 e f f . 
-. f f 4 4 f b f 4 4 e f f . 
-. . f 4 d 4 1 f d d f f . . 
-. . f f f 4 d d d d f . . . 
-. . . f e e 4 4 4 e f . . . 
-. . . 4 d d e 3 3 3 f . . . 
-. . . e d d e 3 3 3 f . . . 
-. . . f e e f 6 6 6 f . . . 
-. . . . f f f f f f . . . . 
-. . . . . f f f . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . c c . . c c . . 
+. . . . . . c c c 3 c c 3 c . . 
+. . . . . c c c b 3 c b 3 b c . 
+. . . . f f b b b b b b b b c . 
+. . . . f f b b b b b b b b c c 
+. . . f f f c b b 1 b b b 1 b c 
+. . . f f f f b b b b b b b b c 
+. . . b b b c c b c b b b c b f 
+. . . c c c c f b 1 f f f 1 b f 
+. . . c c b b f b b b b b b f . 
+. . . c b b c c b b b b b f c c 
+. . c b b c c f f f f f f c c c 
+. c c c c c . . . . . . c c c . 
+c c c c . . . . . . . c c c . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. f f f . . . . . . . . f f f . 
+. c b b c f . . . . . . . c f f 
+. . c b b c f . . . . . . c c f 
+. . c c c b f . . . . . . . f c 
+. . c c b b f f . . . . . f f c 
+. . c b b c b f c c . c c f f f 
+. . c b c c b f c c c c c f f f 
+. . . c c c b c b 3 c c 3 c f . 
+. . . c c c c b b 3 c b 3 b c . 
+. . . . c c b b b b b b b b c c 
+. . . c f b b b b 1 b b b 1 b c 
+. . c c f b b b b b b b b b b f 
+. . . . f b b b b c b b b c b f 
+. . . . f c b b b 1 f f f 1 f . 
+. . . . . f c b b b b b b f . . 
+. . . . . . f f f f f f f . . . 
+`];
+            case "murcielago_animacion_izquierda":
+            case "5w7xlNCgdfv4`JN}i(wS":return [img`
+. . f f f . . . . . . . . f f f 
+. f f c c . . . . . . f c b b c 
+f f c c . . . . . . f c b b c . 
+f c f c . . . . . . f b c c c . 
+f f f c c . c c . f c b b c c . 
+f f c 3 c c 3 c c f b c b b c . 
+f f b 3 b c 3 b c f b c c b c . 
+. c b b b b b b c b b c c c . . 
+. c 1 b b b 1 b b c c c c . . . 
+c b b b b b b b b b c c . . . . 
+c b c b b b c b b b b f . . . . 
+f b 1 f f f 1 b b b b f c . . . 
+f b b b b b b b b b b f c c . . 
+. f b b b b b b b b c f . . . . 
+. . f b b b b b b c f . . . . . 
+. . . f f f f f f f . . . . . . 
+`, img`
+. . f f f . . . . . . . . . . . 
+f f f c c . . . . . . . . f f f 
+f f c c . . c c . . . f c b b c 
+f f c 3 c c 3 c c f f b b b c . 
+f f b 3 b c 3 b c f b b c c c . 
+. c b b b b b b c f b c b c c . 
+. c b b b b b b c b b c b b c . 
+c b 1 b b b 1 b b b c c c b c . 
+c b b b b b b b b c c c c c . . 
+f b c b b b c b b b b f c . . . 
+f b 1 f f f 1 b b b b f c c . . 
+. f b b b b b b b b c f . . . . 
+. . f b b b b b b c f . . . . . 
+. . . f f f f f f f . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . c c . . c c . . . . . . . . 
+. . c 3 c c 3 c c c . . . . . . 
+. c b 3 b c 3 b c c c . . . . . 
+. c b b b b b b b b f f . . . . 
+c c b b b b b b b b f f . . . . 
+c b 1 b b b 1 b b c f f f . . . 
+c b b b b b b b b f f f f . . . 
+f b c b b b c b c c b b b . . . 
+f b 1 f f f 1 b f c c c c . . . 
+. f b b b b b b f b b c c . . . 
+c c f b b b b b c c b b c . . . 
+c c c f f f f f f c c b b c . . 
+. c c c . . . . . . c c c c c . 
+. . c c c . . . . . . . c c c c 
+. . . . . . . . . . . . . . . . 
+`, img`
+. f f f . . . . . . . . f f f . 
+f f c . . . . . . . f c b b c . 
+f c c . . . . . . f c b b c . . 
+c f . . . . . . . f b c c c . . 
+c f f . . . . . f f b b c c . . 
+f f f c c . c c f b c b b c . . 
+f f f c c c c c f b c c b c . . 
+. f c 3 c c 3 b c b c c c . . . 
+. c b 3 b c 3 b b c c c c . . . 
+c c b b b b b b b b c c . . . . 
+c b 1 b b b 1 b b b b f c . . . 
+f b b b b b b b b b b f c c . . 
+f b c b b b c b b b b f . . . . 
+. f 1 f f f 1 b b b c f . . . . 
+. . f b b b b b b c f . . . . . 
+. . . f f f f f f f . . . . . . 
+`];
+            case "myAnim":
+            case "anim11":return [img`
+. . . . . . . . . . . . . . . . 
+. . . . e 4 4 4 4 4 4 4 4 . . . 
+. . . . e 4 e 4 . e 4 e 4 . . . 
+. . . . e 4 . e 4 4 . e 4 . . . 
+. . . . e 4 . e 4 4 . e 4 . . . 
+. . . . e 4 e 4 . e 4 e 4 . . . 
+. . . . e 4 4 4 4 4 4 4 4 . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . e 4 4 4 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . e 4 4 4 4 4 . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . e 4 4 4 4 4 4 4 4 . . . 
+. . . . e 4 e 4 . e 4 e 4 . . . 
+. . . . e 4 . e 4 4 . e 4 . . . 
+. . . . e 4 . e 4 4 . e 4 . . . 
+. . . . e 4 e 4 . e 4 e 4 . . . 
+. . . . e 4 4 4 4 4 4 4 4 . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . e 4 4 4 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . e 4 4 4 4 4 . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . e 4 4 4 4 4 4 4 4 . . . 
+. . . . e 4 e 4 . e 4 e 4 . . . 
+. . . . e 4 . e 4 4 . e 4 . . . 
+. . . . e 4 . e 4 4 . e 4 . . . 
+. . . . e 4 e 4 . e 4 e 4 . . . 
+. . . . e 4 4 4 4 4 4 4 4 . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . e 4 4 4 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . e 4 4 4 4 4 . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . e 4 4 4 4 4 4 4 4 . . . 
+. . . . e 4 e 4 . e 4 e 4 . . . 
+. . . . e 4 . e 4 4 . e 4 . . . 
+. . . . e 4 . e 4 4 . e 4 . . . 
+. . . . e 4 e 4 . e 4 e 4 . . . 
+. . . . e 4 4 4 4 4 4 4 4 . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . e 4 4 4 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . . . . e 4 4 . . . . . . 
+. . . . e 4 4 4 4 4 . . . . . . 
+`];
+            case "myAnim0":
+            case "anim12":return [img`
+. . . . . . . . . . . . 
+. e 2 2 2 . . e 2 2 2 . 
+e 2 2 3 3 2 e 2 2 3 3 2 
+e 2 2 2 2 3 2 2 2 2 2 3 
+e 2 2 2 2 2 2 2 2 2 2 2 
+e 2 2 2 2 2 2 2 2 2 2 2 
+. e 2 2 2 2 2 2 2 2 2 . 
+. . e 2 2 2 2 2 2 2 . . 
+. . . e 2 2 2 2 2 . . . 
+. . . . e 2 2 2 . . . . 
+. . . . . e 2 . . . . . 
+. . . . . . . . . . . . 
+`, img`
+. e 2 2 2 . . e 2 2 2 . 
+e 2 2 3 3 2 e 2 2 3 3 2 
+e 2 2 2 2 3 2 2 2 2 2 3 
+e 2 2 2 2 2 2 2 2 2 2 2 
+e 2 2 2 2 2 2 2 2 2 2 2 
+. e 2 2 2 2 2 2 2 2 2 . 
+. . e 2 2 2 2 2 2 2 . . 
+. . . e 2 2 2 2 2 . . . 
+. . . . e 2 2 2 . . . . 
+. . . . . e 2 . . . . . 
+. . . . . . . . . . . . 
+. . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . 
+. e 2 2 2 . . e 2 2 2 . 
+e 2 2 3 3 2 e 2 2 3 3 2 
+e 2 2 2 2 3 2 2 2 2 2 3 
+e 2 2 2 2 2 2 2 2 2 2 2 
+e 2 2 2 2 2 2 2 2 2 2 2 
+. e 2 2 2 2 2 2 2 2 2 . 
+. . e 2 2 2 2 2 2 2 . . 
+. . . e 2 2 2 2 2 . . . 
+. . . . e 2 2 2 . . . . 
+. . . . . e 2 . . . . . 
+. . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . 
+. . . . . . . . . . . . 
+. e 2 2 2 . . e 2 2 2 . 
+e 2 2 3 3 2 e 2 2 3 3 2 
+e 2 2 2 2 3 2 2 2 2 2 3 
+e 2 2 2 2 2 2 2 2 2 2 2 
+e 2 2 2 2 2 2 2 2 2 2 2 
+. e 2 2 2 2 2 2 2 2 2 . 
+. . e 2 2 2 2 2 2 2 . . 
+. . . e 2 2 2 2 2 . . . 
+. . . . e 2 2 2 . . . . 
+. . . . . e 2 . . . . . 
+`];
+            case "myAnim2":
+            case "anim14":return [img`
+. . . . . . . . . . . . . . . . 
+. . . . c d d d d d d d d . . . 
+. . . . c d . c 1 1 . . d . . . 
+. . . . c d c 1 . c 1 . d . . . 
+. . . . c d c 1 1 1 1 . d . . . 
+. . . . c d c 1 . c 1 . d . . . 
+. . . . c d d d d d d d d . . . 
+. . . . . . . c d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . c d . c d d . . . . . . 
+. . . . c d d d d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . c d . c d d . . . . . . 
+. . . . c d d d d d . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . c d d d d d d d d . . . 
+. . . . c d . c 1 1 . . d . . . 
+. . . . c d c 1 . c 1 . d . . . 
+. . . . c d c 1 1 1 1 . d . . . 
+. . . . c d c 1 . c 1 . d . . . 
+. . . . c d d d d d d d d . . . 
+. . . . . . . c d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . c d . c d d . . . . . . 
+. . . . c d d d d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . c d . c d d . . . . . . 
+. . . . c d d d d d . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . c d d d d d d d d . . . 
+. . . . c d . c 1 1 . . d . . . 
+. . . . c d c 1 . c 1 . d . . . 
+. . . . c d c 1 1 1 1 . d . . . 
+. . . . c d c 1 . c 1 . d . . . 
+. . . . c d d d d d d d d . . . 
+. . . . . . . c d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . c d . c d d . . . . . . 
+. . . . c d d d d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . c d . c d d . . . . . . 
+. . . . c d d d d d . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . c d d d d d d d d . . . 
+. . . . c d . c 1 1 . . d . . . 
+. . . . c d c 1 . c 1 . d . . . 
+. . . . c d c 1 1 1 1 . d . . . 
+. . . . c d c 1 . c 1 . d . . . 
+. . . . c d d d d d d d d . . . 
+. . . . . . . c d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . c d . c d d . . . . . . 
+. . . . c d d d d d . . . . . . 
+. . . . . . . c d d . . . . . . 
+. . . . c d . c d d . . . . . . 
+. . . . c d d d d d . . . . . . 
+`];
+            case "myAnim1":
+            case "anim13":return [img`
+. . . . . . . . . . 
+. . d d d d b b . . 
+. d d d d b b b b . 
+. b b 4 4 4 4 b b . 
+. b b 4 5 5 4 b b . 
+. b b 4 5 5 4 b b . 
+. b b 4 4 4 4 d d . 
+. b b d e e d d d . 
+. . b d e e d d . . 
+. . . . e e . . . . 
+. . . . e e . . . . 
+`, img`
+. . . d 4 d b . . . 
+. d 4 d d d 4 b b . 
+. d 4 d 4 4 b b 4 . 
+b b b 4 4 4 4 b 4 b 
+b b 4 4 5 5 4 4 b b 
+b b 4 4 5 5 4 4 b b 
+. b b 4 4 4 4 d d . 
+. b b d e e d d d . 
+. . . d e e d . . . 
+. . . . e e . . . . 
+. . . . e e . . . . 
+`, img`
+. . 4 d d d 4 b . . 
+. d 4 d d d b b 4 . 
+d d d d 4 4 b b 4 b 
+b b b 4 5 5 4 b b b 
+b b 4 5 5 5 5 4 b b 
+b b 4 5 5 5 5 4 b b 
+b b b 4 5 5 4 d d d 
+. b b d e e d d d . 
+. . b d e e d d . . 
+. . . . e e . . . . 
+. . . . e e . . . . 
+`, img`
+. . 4 d d d b . . . 
+. d d d d d b b 4 . 
+. d d d 4 4 b b b . 
+b b b 4 4 4 4 b b b 
+b b 4 4 5 5 4 4 b b 
+b b 4 4 5 5 4 4 b b 
+. b b 4 4 4 4 d d . 
+. b b d e e d d d . 
+. . . d e e d . . . 
+. . . . e e . . . . 
+. . . . e e . . . . 
+`];
+            case "animacion_flecha_nivel0":
+            case "anim15":return [img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................cbbbc..........
+...........................cbbdbbc.........
+...........................cbdddbc.........
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbbdddddddbbc......
+.......................cbbddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cbddddc.......cdddbbc..
+..................ccbbddcc...ccc...cdddbbcc
+..................cbbddc....cbbbc...cdddbbc
+..................cbddc....cbbdbbc...cdddbc
+..................cccc.....cbdddbc....ccccc
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbbdddddddbbc......
+.......................cbbddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cbddddc.......cdddbbc..
+..................ccbbddcc.........cdddbbcc
+..................cbbddc............cdddbbc
+..................cbddc..............cdddbc
+..................cccc................ccccc
+`, img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................cbbbc..........
+...........................cbbdbbc.........
+...........................cbdddbc.........
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbbdddddddbbc......
+.......................cbbddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cbddddc.......cdddbbc..
+..................ccbbddcc...ccc...cdddbbcc
+..................cbbddc....cbbbc...cdddbbc
+..................cbddc....cbbdbbc...cdddbc
+..................cccc.....cbdddbc....ccccc
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbbdddddddbbc......
+.......................cbbddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cbddddc.......cdddbbc..
+..................ccbbddcc.........cdddbbcc
+..................cbbddc............cdddbbc
+..................cbddc..............cdddbc
+..................cccc................ccccc
+...........................................
+...........................................
+`, img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................cbbbc..........
+...........................cbbdbbc.........
+...........................cbdddbc.........
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbbdddddddbbc......
+.......................cbbddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cbddddc.......cdddbbc..
+..................ccbbddcc...ccc...cdddbbcc
+..................cbbddc....cbbbc...cdddbbc
+..................cbddc....cbbdbbc...cdddbc
+..................cccc.....cbdddbc....ccccc
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbbdddddddbbc......
+.......................cbbddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cbddddc.......cdddbbc..
+..................ccbbddcc.........cdddbbcc
+..................cbbddc............cdddbbc
+..................cbddc..............cdddbc
+..................cccc................ccccc
+...........................................
+...........................................
+...........................................
+...........................................
+`, img`
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+...........................................
+.............................ccc...........
+............................cbbbc..........
+...........................cbbdbbc.........
+...........................cbdddbc.........
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbbdddddddbbc......
+.......................cbbddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cbddddc.......cdddbbc..
+..................ccbbddcc...ccc...cdddbbcc
+..................cbbddc....cbbbc...cdddbbc
+..................cbddc....cbbdbbc...cdddbc
+..................cccc.....cbdddbc....ccccc
+..........................cbbdddbbc........
+.........................cbbdddddbbc.......
+........................cbbdddddddbbc......
+.......................cbbddddcddddbc......
+......................cbbddddc.cdddbbc.....
+.....................cbbddddc...cdddbbc....
+....................cbbddddc.....cdddbbc...
+....................cbddddc.......cdddbbc..
+..................ccbbddcc.........cdddbbcc
+..................cbbddc............cdddbbc
+..................cbddc..............cdddbc
+..................cccc................ccccc
+...........................................
+...........................................
+`];
+            case "player_right_animated":
+            case "anim5":return [img`
+. . . . . . f f f f f f . . . . 
+. . . . f f b b b b b b f . . . 
+. . . f b b b b b b b b b f . . 
+. . . f b b c c c c c c c f . . 
+. . . f b c b b c b b c b b f . 
+. . . f b c b b b c b b c b f . 
+. . f b b c b c c c c c c f . . 
+. . f b b c c 4 1 f 4 4 f . . . 
+. . f b b c 4 4 1 f 4 4 f . . . 
+. . . f b c 4 4 4 4 4 4 f . . . 
+. . . . f c c c c c c c f . . . 
+. . . . . f c c b b b b f . . . 
+. . . . . c b b c b b b f . . . 
+. . . . . c b b c b b b f . . . 
+. . . . . . c c b b f f . . . . 
+. . . . . . . f f f . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . . . f f f f f f . . . . 
+. . . . f f b b b b b b f . . . 
+. . . f b b b b b b b b b f . . 
+. . . f b b c c c c c c c f . . 
+. . . f b c b b c b b c b b f . 
+. . . f b c b b b c b b c b f . 
+. . f b b c b c c c c c c f . . 
+. . f b b c c 4 1 f 4 4 f . . . 
+. . f b b c 4 4 1 f 4 4 f . . . 
+. . . f b c 4 4 4 4 4 4 f . . . 
+. . . . f c c c c c c c f . . . 
+. . . . . f c b b c b b f . . . 
+. . . . . f c b b c b b f f . . 
+. . . . . f f c c f f f f f . . 
+. . . . . f f . . . f f f . . . 
+`, img`
+. . . . . . f f f f f f . . . . 
+. . . . f f b b b b b b f . . . 
+. . . f b b b b b b b b b f . . 
+. . . f b b c c c c c c c f . . 
+. . . f b c b b c b b c b b f . 
+. . . f b c b b b c b b c b f . 
+. . f b b c b c c c c c c f . . 
+. . f b b c c 4 1 f 4 4 f . . . 
+. . f b b c 4 4 1 f 4 4 f . . . 
+. . . f b c 4 4 4 4 4 4 f . . . 
+. . . . f c c c c c c c f . . . 
+. . . . . f c c b b b b f . . . 
+. . . . . c b b c b b b f . . . 
+. . . . . c b b c b b b f . . . 
+. . . . . . c c b b f f . . . . 
+. . . . . . . f f f . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . . . f f f f f f . . . . 
+. . . . f f b b b b b b f . . . 
+. . . f b b b b b b b b b f . . 
+. . . f b b c c c c c c c f . . 
+. . . f b c b b c b b c b b f . 
+. . . f b c b b b c b b c b f . 
+. . f b b c b c c c c c c f . . 
+. . f b b c c 4 1 f 4 4 f . . . 
+. . f b b c 4 4 1 f 4 4 f . . . 
+. . . f b c 4 4 4 4 4 4 f . . . 
+. . . . f c c c c c c c f . . . 
+. . . . c b b c b b b b f . . . 
+. . . . c b b c b b b b f f . . 
+. . . . . c c f f f f f f f . . 
+. . . . . f f . . . f f f . . . 
+`];
+            case "player_left_animated":
+            case "anim2":return [img`
+. . . . f f f f f f . . . . . . 
+. . . f b b b b b b f f . . . . 
+. . f b b b b b b b b b f . . . 
+. . f c c c c c c c b b f . . . 
+. f b b c b b c b b c b f . . . 
+. f b c b b c b b b c b f . . . 
+. . f c c c c c c b c b b f . . 
+. . . f 4 4 f 1 4 c c b b f . . 
+. . . f 4 4 f 1 4 4 c b b f . . 
+. . . f 4 4 4 4 4 4 c b f . . . 
+. . . f c c c c c c c f . . . . 
+. . . f b b b b c c f . . . . . 
+. . . f b b b c b b c . . . . . 
+. . . f b b b c b b c . . . . . 
+. . . . f f b b c c . . . . . . 
+. . . . . . f f f . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . f f f f f f . . . . . . 
+. . . f b b b b b b f f . . . . 
+. . f b b b b b b b b b f . . . 
+. . f c c c c c c c b b f . . . 
+. f b b c b b c b b c b f . . . 
+. f b c b b c b b b c b f . . . 
+. . f c c c c c c b c b b f . . 
+. . . f 4 4 f 1 4 c c b b f . . 
+. . . f 4 4 f 1 4 4 c b b f . . 
+. . . f 4 4 4 4 4 4 c b f . . . 
+. . . f c c c c c c c f . . . . 
+. . . f b b c b b c f . . . . . 
+. . f f b b c b b c f . . . . . 
+. . f f f f f c c f f . . . . . 
+. . . f f f . . . f f . . . . . 
+`, img`
+. . . . f f f f f f . . . . . . 
+. . . f b b b b b b f f . . . . 
+. . f b b b b b b b b b f . . . 
+. . f c c c c c c c b b f . . . 
+. f b b c b b c b b c b f . . . 
+. f b c b b c b b b c b f . . . 
+. . f c c c c c c b c b b f . . 
+. . . f 4 4 f 1 4 c c b b f . . 
+. . . f 4 4 f 1 4 4 c b b f . . 
+. . . f 4 4 4 4 4 4 c b f . . . 
+. . . f c c c c c c c f . . . . 
+. . . f b b b b c c f . . . . . 
+. . . f b b b c b b c . . . . . 
+. . . f b b b c b b c . . . . . 
+. . . . f f b b c c . . . . . . 
+. . . . . . f f f . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . f f f f f f . . . . . . 
+. . . f b b b b b b f f . . . . 
+. . f b b b b b b b b b f . . . 
+. . f c c c c c c c b b f . . . 
+. f b b c b b c b b c b f . . . 
+. f b c b b c b b b c b f . . . 
+. . f c c c c c c b c b b f . . 
+. . . f 4 4 f 1 4 c c b b f . . 
+. . . f 4 4 f 1 4 4 c b b f . . 
+. . . f 4 4 4 4 4 4 c b f . . . 
+. . . f c c c c c c c f . . . . 
+. . . f b b b b c b b c . . . . 
+. . f f b b b b c b b c . . . . 
+. . f f f f f f f c c . . . . . 
+. . . f f f . . . f f . . . . . 
+`];
+            case "atacar_izquierda":
+            case "anim8":return [img`
+. . . . . . . f f f f f f . . . . 
+. . . . . . f b b b b b b f f . . 
+. . . . . f b b b b b b b b b f . 
+c c . . . f c c c c c c c b b f . 
+c d c . f b b c b b c b b c b f . 
+c d d c f b c b b c b b b c b f . 
+. c d d c f c c c c c c b c b b f 
+. . c d d c f 4 4 f 1 4 c c b b f 
+. . . c d c f 4 4 f 1 4 4 c b b f 
+. . . c c c f 4 4 4 4 4 4 c b f . 
+. . . . c b c c c c c c c c f . . 
+. . . . . c f b b b b b b f . . . 
+. . . . . . f b b b b b b f . . . 
+. . . . . . f b b b b b b f . . . 
+. . . . . . . f f b b b f . . . . 
+. . . . . . . . . f f f . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . . 
+. . . . . f f f f f f f . . . . . 
+. . . . f b b b b b b b f f . . . 
+. . . f b b b b b b b b b b f . . 
+. . f c c c c c c c c c b b f . . 
+. . f b b b c b b c b b c b f . . 
+. . f b b c b b c b b b c b f . . 
+. . . f f c c c c c c b c b b f . 
+. . . . f 4 4 f 1 4 4 c c b b f . 
+. . . . f 4 4 f 1 4 4 4 c b b f . 
+. . . c f 4 4 4 4 4 4 4 c b f . . 
+c c c c . c c c c c c c c f . . . 
+d d d c c b b c b b b b f . . . . 
+c c c c c b b c b b b b f . . . . 
+. . . c . c c f f f f f f f . . . 
+. . . . . . . f f . . f f f . . . 
+`, img`
+. . . . . . . f f f f f f . . . . 
+. . . . . . f b b b b b b f f . . 
+. . . . . f b b b b b b b b b f . 
+. . . . . f c c c c c c c b b f . 
+. . . . f b b c b b c b b c b f . 
+. . . . f b c b b c b b b c b f . 
+. . . . . f c c c c c c b c b b f 
+. . . . . . f 4 4 f 1 4 c c b b f 
+. . . . . . f 4 4 f 1 4 4 c b b f 
+. . . . . . f 4 4 4 4 4 4 c b f . 
+. . . . . . f c c c c c c c f . . 
+. . . . . . f b b b b c c f . . . 
+. . . . . . f b b b c b b c . . . 
+. . . . . . f b b b c b b c . . . 
+. . . . . . . f f b b c c . . . . 
+. . . . . . . . . f f f . . . . . 
+`];
+            case "atacar_derecha":
+            case "anim7":return [img`
+. . . . f f f f f f . . . . . . . 
+. . f f b b b b b b f . . . . . . 
+. f b b b b b b b b b f . . . . . 
+. f b b c c c c c c c f . . . c c 
+. f b c b b c b b c b b f . c d c 
+. f b c b b b c b b c b f c d d c 
+f b b c b c c c c c c f c d d c . 
+f b b c c 4 1 f 4 4 f c d d c . . 
+f b b c 4 4 1 f 4 4 f c d c . . . 
+. f b c 4 4 4 4 4 4 f c c c . . . 
+. . f c c c c c c c c b c . . . . 
+. . . f b b b b b b f c . . . . . 
+. . . f b b b b b b f . . . . . . 
+. . . f b b b b b b f . . . . . . 
+. . . . f b b b f f . . . . . . . 
+. . . . . f f f . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . . 
+. . . . . f f f f f f f . . . . . 
+. . . f f b b b b b b b f . . . . 
+. . f b b b b b b b b b b f . . . 
+. . f b b c c c c c c c c c f . . 
+. . f b c b b c b b c b b b f . . 
+. . f b c b b b c b b c b b f . . 
+. f b b c b c c c c c c f f . . . 
+. f b b c c 4 4 1 f 4 4 f . . . . 
+. f b b c 4 4 4 1 f 4 4 f . . . . 
+. . f b c 4 4 4 4 4 4 4 f c . . . 
+. . . f c c c c c c c c . c c c c 
+. . . . f b b b b c b b c c d d d 
+. . . . f b b b b c b b c c c c c 
+. . . f f f f f f f c c . c . . . 
+. . . f f f . . f f . . . . . . . 
+`, img`
+. . . . f f f f f f . . . . . . . 
+. . f f b b b b b b f . . . . . . 
+. f b b b b b b b b b f . . . . . 
+. f b b c c c c c c c f . . . . . 
+. f b c b b c b b c b b f . . . . 
+. f b c b b b c b b c b f . . . . 
+f b b c b c c c c c c f . . . . . 
+f b b c c 4 1 f 4 4 f . . . . . . 
+f b b c 4 4 1 f 4 4 f . . . . . . 
+. f b c 4 4 4 4 4 4 f . . . . . . 
+. . f c c c c c c c f . . . . . . 
+. . . f c c b b b b f . . . . . . 
+. . . c b b c b b b f . . . . . . 
+. . . c b b c b b b f . . . . . . 
+. . . . c c b b f f . . . . . . . 
+. . . . . f f f . . . . . . . . . 
+`];
+            case "myAnim4":
+            case "anim17":return [img`
+. . . . . . f f f f f f . . . . 
+. . . . f f b b b b b b f . . . 
+. . . f b b b b b b b b b f . . 
+. . . f b b c c c c c c c f . . 
+. . . f b c b b c b b c b b f . 
+. . . f b c b b b c b b c b f . 
+. . f b b c b c c c c c c f . . 
+. . f b b c c 4 1 f 4 4 f . . . 
+. . f b b c 4 4 1 f 4 4 f . . . 
+. . . f b c 4 4 4 4 4 4 f . . . 
+. . . . f c c c c c c c f . . . 
+. . . . . f c c b b b b f . . . 
+. . . . . c b b c b b b f . . . 
+. . . . . c b b c b b b f . . . 
+. . . . . . c c b b f f . . . . 
+. . . . . . . f f f . . . . . . 
+`];
+            case "myAnim3":
+            case "anim16":return [img`
+. . . . f f f f f f . . . . . . 
+. . . f b b b b b b f f . . . . 
+. . f b b b b b b b b b f . . . 
+. . f c c c c c c c b b f . . . 
+. f b b c b b c b b c b f . . . 
+. f b c b b c b b b c b f . . . 
+. . f c c c c c c b c b b f . . 
+. . . f 4 4 f 1 4 c c b b f . . 
+. . . f 4 4 f 1 4 4 c b b f . . 
+. . . f 4 4 4 4 4 4 c b f . . . 
+. . . f c c c c c c c f . . . . 
+. . . f b b b b c c f . . . . . 
+. . . f b b b c b b c . . . . . 
+. . . f b b b c b b c . . . . . 
+. . . . f f b b c c . . . . . . 
+. . . . . . f f f . . . . . . . 
+`];
+            case "izquierda_fantasma":
+            case "anim3":return [img`
+........................
+........................
+........................
+........................
+.........fffff..........
+........f11111ff........
+.......f11111111f.......
+.......f111111111f......
+......f1111111111f......
+......f1111111111f......
+......f1111111111f......
+......f11ff111111f......
+......f111f111111f......
+.....f111ff11111f.......
+.....ffff1111fff........
+....f111111f111ff.......
+....f11111f11111f.ff....
+....f1f1ff.f11111ff.....
+.....f.f....f11111f.....
+.............f111f......
+..............fff.......
+........................
+........................
+........................
+`, img`
+........................
+........................
+........................
+..........ffff..........
+........ff1111ff........
+.......f11111111f.......
+.......f111111111f......
+......f1111111111f......
+......f1111111111f......
+......f1111111111f......
+......f1111111111f......
+......f11ff111111f......
+......f111f11111ff......
+......f11ff11111f.......
+.....ffff1111ffff.......
+....f111111f1f11f.......
+....f11111f111111f......
+....f1f1ff.ff11111fff...
+.....f.f.....ffffff.....
+........................
+........................
+........................
+........................
+........................
+`];
+            case "derecha_fantasma0":
+            case "anim10":return [img`
+........................
+........................
+........................
+........................
+..........fffff.........
+........ff11111f........
+.......f11111111f.......
+......f111111111f.......
+......f1111111111f......
+......f1111111111f......
+......f1111111111f......
+......f111111ff11f......
+......f111111f111f......
+.......f11111ff111f.....
+........fff1111ffff.....
+.......ff111f111111f....
+....ff.f11111f11111f....
+.....ff11111f.ff1f1f....
+.....f11111f....f.f.....
+......f111f.............
+.......fff..............
+........................
+........................
+........................
+`, img`
+........................
+........................
+........................
+..........ffff..........
+........ff1111ff........
+.......f11111111f.......
+......f111111111f.......
+......f1111111111f......
+......f1111111111f......
+......f1111111111f......
+......f1111111111f......
+......f111111ff11f......
+......ff11111f111f......
+.......f11111ff11f......
+.......ffff1111ffff.....
+.......f11f1f111111f....
+......f111111f11111f....
+...fff11111ff.ff1f1f....
+.....ffffff.....f.f.....
+........................
+........................
+........................
+........................
+........................
+`];
+            case "pez_animacion_derecha":
+            case "+}wN_07c04!k?#hzG[s]":return [img`
+................................
+................................
+................................
+..........................ffff..
+.....fffff..............ffcccf..
+...ffccc6cff.....ffff..f6cc22cf.
+..ff6cccccc6ff..ffccff.fccc2fcf.
+.ffccccccccccffffcccc6fcccccccf.
+ff6cccfffffcc6ccc6cccccccd1d1df.
+fccccff...ffcccccccccccccffffff.
+ffccff.....fcccccffffccccfffff..
+.ffff.......fcccff..ffccccfff...
+............fffff....ffffff.....
+................................
+................................
+................................
+`, img`
+................................
+................................
+................................
+................................
+........................ffffff..
+.....fffff.............f6cccccf.
+..fffccc6cff.....ffff..fccc22cf.
+.fff6cccccc6ffffffccfffcccc2fcf.
+ff6cccccccccc6ccc6ccc6ccccccccf.
+fcccccfffffccccccccccccccd1d1df.
+ffcccff...ffcccccccccccccfffff..
+.fffff.....fcccccffffcccccfff...
+............ffffff..fffffff.....
+................................
+................................
+................................
+`, img`
+................................
+................................
+................................
+................................
+........................ffffff..
+.......................f6cccccf.
+..fff..................fccccccf.
+.ffc6fffff..fffff....ffcccc22cf.
+ff6ccccc6cffc6cccffff6ccccc2fcf.
+fcccccccccc6ccccc6ccccccccccccf.
+ffcccccccccccccccccccccccd1d1df.
+.ffffffffffccccccccccccccfffff..
+..........fffffffccccffffff.....
+.................ffff...........
+................................
+................................
+`, img`
+................................
+................................
+................................
+................................
+........................ffffff..
+.....fffff.............f6cccccf.
+..fffccc6cff.....ffff..fccc22cf.
+.fff6cccccc6ffffffccfffcccc2fcf.
+ff6cccccccccc6ccc6ccc6ccccccccf.
+fcccccfffffccccccccccccccd1d1df.
+ffcccff...ffcccccccccccccfffff..
+.fffff.....fcccccffffcccccfff...
+............ffffff..fffffff.....
+................................
+................................
+................................
+`];
+            case "pez_animacion_izquierda":
+            case "4]=V-@pJ90*qyp,d3nTc":return [img`
+................................
+................................
+................................
+..ffff..........................
+..fcccff..............fffff.....
+.fc22cc6f..ffff.....ffc6cccff...
+.fcf2cccf.ffccff..ff6cccccc6ff..
+.fcccccccf6ccccffffccccccccccff.
+.fd1d1dccccccc6ccc6ccfffffccc6ff
+.ffffffcccccccccccccff...ffccccf
+..fffffccccffffcccccf.....ffccff
+...fffccccff..ffcccf.......ffff.
+.....ffffff....fffff............
+................................
+................................
+................................
+`, img`
+................................
+................................
+................................
+................................
+..ffffff........................
+.fccccc6f.............fffff.....
+.fc22cccf..ffff.....ffc6cccfff..
+.fcf2ccccfffccffffff6cccccc6fff.
+.fcccccccc6ccc6ccc6cccccccccc6ff
+.fd1d1dccccccccccccccfffffcccccf
+..fffffcccccccccccccff...ffcccff
+...fffcccccffffcccccf.....fffff.
+.....fffffff..ffffff............
+................................
+................................
+................................
+`, img`
+................................
+................................
+................................
+................................
+..ffffff........................
+.fccccc6f.......................
+.fccccccf..................fff..
+.fc22ccccff....fffff..fffff6cff.
+.fcf2ccccc6ffffccc6cffc6ccccc6ff
+.fcccccccccccc6ccccc6ccccccccccf
+.fd1d1dcccccccccccccccccccccccff
+..fffffccccccccccccccffffffffff.
+.....ffffffccccfffffff..........
+...........ffff.................
+................................
+................................
+`, img`
+................................
+................................
+................................
+................................
+..ffffff........................
+.fccccc6f.............fffff.....
+.fc22cccf..ffff.....ffc6cccfff..
+.fcf2ccccfffccffffff6cccccc6fff.
+.fcccccccc6ccc6ccc6cccccccccc6ff
+.fd1d1dccccccccccccccfffffcccccf
+..fffffcccccccccccccff...ffcccff
+...fffcccccffffcccccf.....fffff.
+.....fffffff..ffffff............
+................................
+................................
+................................
+`];
+            case "bola_de_plasma_animado":
+            case "))Qlfn-P`8Dowzr*Dc=s":return [img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . b . . . . . . . 
+. . . . . . . b d b . . . . . . 
+. . . . . . . c d c . . . . . . 
+. . . . . . . c 5 c . . . . . . 
+. . . . . . c d 5 d c . . . . . 
+. . . b c c d 5 5 5 d c c b . . 
+. . b d d 5 5 5 5 5 5 5 d d b . 
+. . . b c c d 5 5 5 d c c b . . 
+. . . . . . c d 5 d c . . . . . 
+. . . . . . . c 5 c . . . . . . 
+. . . . . . . c d c . . . . . . 
+. . . . . . . b d b . . . . . . 
+. . . . . . . . b . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . b d b . . . . . . 
+. . . . . . . b d b c . . . . . 
+. . . . b b c 5 5 5 c b b . . . 
+. . . . b 5 5 5 1 5 5 5 b . . . 
+. . . c c 5 5 5 1 5 5 5 c c . . 
+. . b b 5 5 5 1 1 1 5 5 5 b b . 
+. . d d 5 1 1 1 1 1 1 1 5 d d . 
+. . b b 5 5 5 1 1 1 5 5 5 b b . 
+. . . c c 5 5 5 1 5 5 5 c c . . 
+. . . . b 5 5 5 1 5 5 5 b . . . 
+. . . . b b c 5 5 5 c b b . . . 
+. . . . . . c b d b c . . . . . 
+. . . . . . . b d b . . . . . . 
+. . . . . . . . . . . . . . . . 
+`, img`
+. . . . . . . . . . . . . . . . 
+. . . . . 1 . . . . . . . . . . 
+. . 1 1 . . . 1 1 1 . . . . . . 
+. . 1 1 . 1 1 1 1 1 1 1 . . . . 
+. . . . 1 1 1 1 1 1 1 1 1 . . . 
+. . . 1 1 1 1 1 1 1 1 1 1 1 . . 
+. . . 1 1 1 1 1 1 1 1 1 1 1 . . 
+. . 1 1 1 1 1 1 1 1 1 1 1 1 1 . 
+. . 1 1 1 1 1 1 1 1 1 1 1 1 1 . 
+. . 1 1 1 1 1 1 1 1 1 1 1 1 1 . 
+. . . 1 1 1 1 1 1 1 1 1 1 1 . . 
+. . . 1 1 1 1 1 1 1 1 1 1 1 . . 
+. . . . 1 1 1 1 1 1 1 1 1 . . . 
+. . 1 . . 1 1 1 1 1 1 1 . . . . 
+. . . . . . . 1 1 1 . . . . 1 . 
+. . . . . . . . . . . . . . . . 
 `];
         }
         return null;
     })
 
     helpers._registerFactory("song", function(name: string) {
+        switch(helpers.stringTrim(name)) {
+            case "song1":
+            case "ashes":return hex`0090010408010109010e02026400000403780000040a000301000000640001c80000040100000000640001640000040100000000fa0004af00000401c80000040a00019600000414000501006400140005010000002c0104dc00000401fa0000040a0001c8000004140005d0076400140005d0070000c800029001f40105c201f4010a0005900114001400039001000005c201f4010500058403050032000584030000fa00049001000005c201f4010500058403c80032000584030500640005840300009001049001000005c201f4010500058403c80064000584030500c8000584030000f40105ac0d000404a00f00000a0004ac0d2003010004a00f0000280004ac0d9001010004a00f0000280002d00700040408070f0064000408070000c80003c800c8000e7d00c80019000e64000f0032000e78000000fa00032c01c8000ee100c80019000ec8000f0032000edc000000fa0003f401c8000ea901c80019000e90010f0032000ea4010000fa0001c8000004014b000000c800012c01000401c8000000c8000190010004012c010000c80002c800000404c8000f0064000496000000c80002c2010004045e010f006400042c010000640002c409000404c4096400960004f6090000f40102b80b000404b80b64002c0104f40b0000f401022003000004200300040a000420030000ea01029001000004900100040a000490010000900102d007000410d0076400960010d0070000c8001e00000001000104020003000105040005000106060007000107080009000108`;
+            case "song6":
+            case "muerte_prota":return hex`0090010408020104001c00100500640000041e000004000000000000000000000000000a000004120000000800011d080010000119100018000119`;
+            case "song3":
+            case "Cancion1":return hex`0046000408040205001c000f0a006400f4010a0000040000000000000000000000000000000002d8000100020001220b000c0001220d000e0001220f00100001241100120001251b001c0001221d001e0001221f00200001292100220001272400250001252700280001222b002c0001222d002e0001222f003000012431003200012535003600012439003a0001223d003e0001204100420001224b004c0001224d004e0001224f00500001245100520001255b005c0001225d005e0001255f006000012460006100012761006200012a6b006c0001246c006d0001276d006e00012a6f007000012a71007200012975007600012779007a0001257d007e00012009010e02026400000403780000040a000301000000640001c80000040100000000640001640000040100000000fa0004af00000401c80000040a00019600000414000501006400140005010000002c0104dc00000401fa0000040a0001c8000004140005d0076400140005d0070000c800029001f40105c201f4010a0005900114001400039001000005c201f4010500058403050032000584030000fa00049001000005c201f4010500058403c80032000584030500640005840300009001049001000005c201f4010500058403c80064000584030500c8000584030000f40105ac0d000404a00f00000a0004ac0d2003010004a00f0000280004ac0d9001010004a00f0000280002d00700040408070f0064000408070000c80003c800c8000e7d00c80019000e64000f0032000e78000000fa00032c01c8000ee100c80019000ec8000f0032000edc000000fa0003f401c8000ea901c80019000e90010f0032000ea4010000fa0001c8000004014b000000c800012c01000401c8000000c8000190010004012c010000c80002c800000404c8000f0064000496000000c80002c2010004045e010f006400042c010000640002c409000404c4096400960004f6090000f40102b80b000404b80b64002c0104f40b0000f401022003000004200300040a000420030000ea01029001000004900100040a000490010000900102d007000410d0076400960010d0070000c8009000010002000111040005000111070008000113110012000111140015000111170018000113210022000111240025000111270028000113310032000111340035000111370038000113410042000111440045000111470048000113510052000111540055000111570058000113610062000111640065000111670068000113710072000111740075000111770078000113`;
+            case "song4":
+            case "Cancion0":return hex`0046000408040205001c000f0a006400f4010a00000400000000000000000000000000000000028a0000000800012508000c0001220c001000011d10001400011e1400180001221c002000011d20002400012224002800012928003000012530003800012438004000012540004400012244004800011d48004c00011e4c005000012254005600012256005800012458005c00012560006400011d68006c0001226c007000012470007400012274007800012008001c000e050046006603320000040a002d0000006400140001000002000002800100000100010d02000300010d04000500010d06000700010d08000900010d0a000b00010d0c000d00010d0e000f00010d10001100010d12001300010d14001500010d16001700010d18001900010d1a001b00010d1c001d00010d1e001f00010d20002100010d22002300010d24002500010d26002700010d28002900010d2a002b00010d2c002d00010d2e002f00010d30003100010d32003300010d34003500010d36003700010d38003900010d3a003b00010d3c003d00010d3e003f00010d40004100010d42004300010d44004500010d46004700010d48004900010d4a004b00010d4c004d00010d4e004f00010d50005100010d52005300010d54005500010d56005700010d58005900010d5a005b00010d5c005d00010d5e005f00010d60006100010d62006300010d64006500010d66006700010d68006900010d6a006b00010d6c006d00010d6e006f00010d70007100010d72007300010d74007500010d76007700010d78007900010d7a007b00010d7c007d00010d7e007f00010d`;
+            case "song5":
+            case "cancion_vacia":return hex`00780004080200`;
+            case "song7":
+            case "Cancion3":return hex`0046000408040205001c000f0a006400f4010a0000040000000000000000000000000000000002800101000200011603000400011605000600011607000800011609000a0001160b000c0001160d000e0001160f001000011611001200011613001400011615001600011617001800011619001a0001161b001c0001161d001e0001161f002000011621002200011623002400011625002600011627002800011629002a0001162b002c0001162d002e0001162f003000011631003200011633003400011635003600011637003800011639003a0001163b003c0001163d003e0001163f004000011641004200011643004400011645004600011647004800011649004a0001164b004c0001164d004e0001164f005000011651005200011653005400011655005600011657005800011659005a0001165b005c0001165d005e0001165f006000011661006200011663006400011665006600011667006800011669006a0001166b006c0001166d006e0001166f007000011671007200011673007400011675007600011677007800011679007a0001167b007c0001167d007e0001167f008000011607001c00020a006400f4016400000400000000000000000000000000000000038a000100020001160d000e0001181100120001191d001e00011b21002200011d2d002e00011d31003200011b35003600011939003a0001143d003e0001194100420001164d004e0001185100520001195d005e00011b61006200011d63006400011e65006600011d6f007000011d71007200011e73007400011d75007600011b79007a0001147d007e000119`;
+            case "song8":
+            case "Cancion4":return hex`0064000408040107001c00020a006400f401640000040000000000000000000000000000000003740100000100010a02000300010a04000500010a06000700010a08000900010a0a000b00010a0c000d00010c0e000f00010a10001100010d12001300010a14001500010a16001700010a18001900010a1a001b00010a1c001d00010f1e001f00010a20002100011122002300010a24002500010a26002700010a28002900010a2a002b00010a2c002d0001112e002f00010a30003100010f32003300010a34003500010d36003700010a3800390001083a003b00010a3c003e00010d40004100010a42004300010a44004500010a46004700010a48004900010a4a004b00010a4c004d00010c4e004f00010a50005100010d52005300010a54005500010a56005700010a58005900010a5a005b00010a5c005d00010f5e005f00010a60006100011162006300011264006500011166006700010a68006900010a6a006b00010a6c006d0001116e006f00010a70007100011272007300010a74007500010f76007700010a7800790001087a007b00010a7c007e00010d`;
+            case "song2":
+            case "Cancion2":return hex`0046000408040205001c000f0a006400f4010a0000040000000000000000000000000000000002900000000800012508000c0001220c001000011d10001400011e1400180001221c002000011d20002400012224002800012928003000012530003800012438004000012540004400012244004800011d48004c00011e4c005000012254005600012256005800012458005c00012560006400011d68006c0001226c007000012470007400012274007800012078007c00012208001c000e050046006603320000040a002d0000006400140001000002000002800100000100010d02000300010d04000500010d06000700010d08000900010d0a000b00010d0c000d00010d0e000f00010d10001100010d12001300010d14001500010d16001700010d18001900010d1a001b00010d1c001d00010d1e001f00010d20002100010d22002300010d24002500010d26002700010d28002900010d2a002b00010d2c002d00010d2e002f00010d30003100010d32003300010d34003500010d36003700010d38003900010d3a003b00010d3c003d00010d3e003f00010d40004100010d42004300010d44004500010d46004700010d48004900010d4a004b00010d4c004d00010d4e004f00010d50005100010d52005300010d54005500010d56005700010d58005900010d5a005b00010d5c005d00010d5e005f00010d60006100010d62006300010d64006500010d66006700010d68006900010d6a006b00010d6c006d00010d6e006f00010d70007100010d72007300010d74007500010d76007700010d78007900010d7a007b00010d7c007d00010d7e007f00010d`;
+        }
+        return null;
+    })
+
+    helpers._registerFactory("json", function(name: string) {
         switch(helpers.stringTrim(name)) {
 
         }
